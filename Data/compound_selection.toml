@@ -218,7 +218,7 @@
 
 [2026]
 # Source
-# https://press.pirelli.com/the-compound-selection-for-austin-mexico-city-and-so-paulo/
+# https://press.pirelli.com/tyre-compounds-selected-for-the-final-three-races-of-the-season/
 
 1  = ["C3","C4","C5"]
 2  = ["C2","C3","C4"]
@@ -240,3 +240,6 @@
 18 = ["C2","C3","C4"]
 19 = ["C3","C4","C5"]
 20 = ["C3","C4","C5"]
+21 = ["C3","C4","C5"]
+22 = ["C1","C2","C3"]
+23 = ["C3","C4","C5"]
