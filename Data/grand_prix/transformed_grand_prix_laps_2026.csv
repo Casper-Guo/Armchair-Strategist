@@ -24572,3 +24572,1143 @@ Time,Driver,DriverNumber,LapTime,LapNumber,Stint,PitOutTime,PitInTime,IsPersonal
 0 days 02:21:58.601000,BEA,87,97.53,48.0,2.0,,,False,SOFT,29.0,False,Haas F1 Team,12,12.0,True,21,Las Vegas Grand Prix,True,C5,False,-0.935,-0.95,1.939,2.028,0.034,0.035,100.632
 0 days 02:23:37.841000,BEA,87,99.24,49.0,2.0,,,False,SOFT,30.0,False,Haas F1 Team,1,12.0,True,21,Las Vegas Grand Prix,True,C5,True,0.775,0.787,3.649,3.817,2.321,2.395,102.408
 0 days 02:25:17.083000,BEA,87,99.242,50.0,2.0,,,False,SOFT,31.0,False,Haas F1 Team,1,13.0,True,21,Las Vegas Grand Prix,True,C5,True,0.777,0.789,3.651,3.819,1.706,1.749,102.476
+0 days 00:58:28.712000,ANT,12,89.279,1.0,1.0,,,False,MEDIUM,1.0,True,Mercedes,1,2.0,False,22,Qatar Grand Prix,True,C2,False,0.362,0.407,3.872,4.534,-7.239,-7.5,89.279
+0 days 00:59:56.611000,ANT,12,87.899,2.0,1.0,,,True,MEDIUM,2.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-1.018,-1.145,2.492,2.918,-3.089,-3.395,87.957
+0 days 01:01:24.273000,ANT,12,87.662,3.0,1.0,,,True,MEDIUM,3.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-1.255,-1.411,2.255,2.64,-2.798,-3.093,87.778
+0 days 01:02:53.632000,ANT,12,89.359,4.0,1.0,,,False,MEDIUM,4.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,0.442,0.497,3.952,4.627,-0.945,-1.046,89.533
+0 days 01:04:21.786000,ANT,12,88.154,5.0,1.0,,,False,MEDIUM,5.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-0.763,-0.858,2.747,3.216,-2.255,-2.494,88.386
+0 days 01:05:49.969000,ANT,12,88.183,6.0,1.0,,,False,MEDIUM,6.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-0.734,-0.825,2.776,3.25,-2.409,-2.659,88.472
+0 days 01:07:18.173000,ANT,12,88.204,7.0,1.0,,,False,MEDIUM,7.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-0.713,-0.802,2.797,3.275,-2.282,-2.522,88.551
+0 days 01:08:46.155000,ANT,12,87.982,8.0,1.0,,,False,MEDIUM,8.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-0.935,-1.052,2.575,3.015,-2.575,-2.844,88.387
+0 days 01:10:14.255000,ANT,12,88.1,9.0,1.0,,,False,MEDIUM,9.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-0.817,-0.919,2.693,3.153,-2.379,-2.629,88.563
+0 days 01:11:42.375000,ANT,12,88.12,10.0,1.0,,,False,MEDIUM,10.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-0.797,-0.896,2.713,3.177,-2.148,-2.38,88.641
+0 days 01:13:21.706000,ANT,12,99.331,11.0,1.0,,0 days 01:13:17.639000,False,MEDIUM,11.0,True,Mercedes,16,2.0,False,22,Qatar Grand Prix,True,C2,False,10.414,11.712,13.924,16.303,-2.267,-2.231,99.91
+0 days 01:15:18.511000,ANT,12,116.805,12.0,2.0,0 days 01:13:51.857000,,False,HARD,1.0,True,Mercedes,671,5.0,False,22,Qatar Grand Prix,True,C1,False,27.888,31.364,31.398,36.763,26.233,28.964,117.442
+0 days 01:16:47.934000,ANT,12,89.423,13.0,2.0,,,False,HARD,2.0,True,Mercedes,1,5.0,True,22,Qatar Grand Prix,True,C1,True,0.506,0.569,4.016,4.702,-0.187,-0.209,90.118
+0 days 01:18:15.134000,ANT,12,87.2,14.0,2.0,,,True,HARD,3.0,True,Mercedes,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.717,-1.931,1.793,2.099,-2.493,-2.779,87.953
+0 days 01:19:42.096000,ANT,12,86.962,15.0,2.0,,,True,HARD,4.0,True,Mercedes,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.955,-2.199,1.555,1.821,-2.782,-3.1,87.773
+0 days 01:21:09.413000,ANT,12,87.317,16.0,2.0,,,False,HARD,5.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.6,-1.799,1.91,2.236,-3.14,-3.471,88.185
+0 days 01:22:36.724000,ANT,12,87.311,17.0,2.0,,,False,HARD,6.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.606,-1.806,1.904,2.229,-2.229,-2.489,88.237
+0 days 01:24:04.048000,ANT,12,87.324,18.0,2.0,,,False,HARD,7.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.593,-1.792,1.917,2.245,-2.018,-2.259,88.308
+0 days 01:25:31.307000,ANT,12,87.259,19.0,2.0,,,False,HARD,8.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.658,-1.865,1.852,2.168,-2.239,-2.502,88.301
+0 days 01:26:59.083000,ANT,12,87.776,20.0,2.0,,,False,HARD,9.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.141,-1.283,2.369,2.774,-1.706,-1.907,88.876
+0 days 01:28:26.552000,ANT,12,87.469,21.0,2.0,,,False,HARD,10.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.448,-1.628,2.062,2.414,-1.901,-2.127,88.627
+0 days 01:29:54.659000,ANT,12,88.107,22.0,2.0,,,False,HARD,11.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-0.81,-0.911,2.7,3.161,-1.385,-1.548,89.323
+0 days 01:31:22.341000,ANT,12,87.682,23.0,2.0,,,False,HARD,12.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.235,-1.389,2.275,2.664,-1.759,-1.967,88.956
+0 days 01:32:50.154000,ANT,12,87.813,24.0,2.0,,,False,HARD,13.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.104,-1.242,2.406,2.817,-1.579,-1.766,89.145
+0 days 01:34:17.662000,ANT,12,87.508,25.0,2.0,,,False,HARD,14.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.409,-1.585,2.101,2.46,-2.012,-2.248,88.897
+0 days 01:35:45.084000,ANT,12,87.422,26.0,2.0,,,False,HARD,15.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.495,-1.681,2.015,2.359,-2.013,-2.251,88.869
+0 days 01:37:12.727000,ANT,12,87.643,27.0,2.0,,,False,HARD,16.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.274,-1.433,2.236,2.618,-1.785,-1.996,89.148
+0 days 01:38:40.555000,ANT,12,87.828,28.0,2.0,,,False,HARD,17.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.089,-1.225,2.421,2.835,-1.51,-1.69,89.391
+0 days 01:40:08.052000,ANT,12,87.497,29.0,2.0,,,False,HARD,18.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.42,-1.597,2.09,2.447,-1.783,-1.997,89.118
+0 days 01:41:36.175000,ANT,12,88.123,30.0,2.0,,,False,HARD,19.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-0.794,-0.893,2.716,3.18,-1.16,-1.299,89.802
+0 days 01:43:04.468000,ANT,12,88.293,31.0,2.0,,,False,HARD,20.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-0.624,-0.702,2.886,3.379,-0.653,-0.734,90.03
+0 days 01:44:32.053000,ANT,12,87.585,32.0,2.0,,,False,HARD,21.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.332,-1.498,2.178,2.55,-1.334,-1.5,89.38
+0 days 01:45:59.847000,ANT,12,87.794,33.0,2.0,,,False,HARD,22.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.123,-1.263,2.387,2.795,-0.814,-0.919,89.647
+0 days 01:47:27.544000,ANT,12,87.697,34.0,2.0,,,False,HARD,23.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.22,-1.372,2.29,2.681,-1.014,-1.143,89.608
+0 days 01:48:58.600000,ANT,12,91.056,35.0,2.0,,0 days 01:48:54.512000,False,HARD,24.0,True,Mercedes,1,1.0,False,22,Qatar Grand Prix,True,C1,False,2.139,2.406,5.649,6.614,2.82,3.196,93.024
+0 days 01:50:47.451000,ANT,12,108.851,36.0,3.0,0 days 01:49:22.432000,,False,HARD,1.0,True,Mercedes,1,2.0,False,22,Qatar Grand Prix,True,C1,False,19.934,22.419,23.444,27.45,20.559,23.285,110.877
+0 days 01:52:12.858000,ANT,12,85.407,37.0,3.0,,,True,HARD,2.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-3.51,-3.948,0.0,0.0,-3.038,-3.435,87.491
+0 days 01:53:39.366000,ANT,12,86.508,38.0,3.0,,,False,HARD,3.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.409,-2.709,1.101,1.289,-1.945,-2.199,88.65
+0 days 01:55:05.237000,ANT,12,85.871,39.0,3.0,,,False,HARD,4.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-3.046,-3.426,0.464,0.543,-2.075,-2.359,88.071
+0 days 01:56:31.499000,ANT,12,86.262,40.0,3.0,,,False,HARD,5.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.655,-2.986,0.855,1.001,-1.746,-1.984,88.52
+0 days 01:57:57.514000,ANT,12,86.015,41.0,3.0,,,False,HARD,6.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.902,-3.264,0.608,0.712,-1.936,-2.201,88.331
+0 days 01:59:23.621000,ANT,12,86.107,42.0,3.0,,,False,HARD,7.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.81,-3.16,0.7,0.82,-2.229,-2.523,88.481
+0 days 02:00:49.885000,ANT,12,86.264,43.0,3.0,,,False,HARD,8.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.653,-2.984,0.857,1.003,-1.74,-1.977,88.696
+0 days 02:02:16.910000,ANT,12,87.025,44.0,3.0,,,False,HARD,9.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.892,-2.128,1.618,1.894,-1.069,-1.213,89.514
+0 days 02:03:42.959000,ANT,12,86.049,45.0,3.0,,,False,HARD,10.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.868,-3.225,0.642,0.752,-1.864,-2.12,88.596
+0 days 02:05:09.403000,ANT,12,86.444,46.0,3.0,,,False,HARD,11.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.473,-2.781,1.037,1.214,-1.305,-1.487,89.049
+0 days 02:06:35.512000,ANT,12,86.109,47.0,3.0,,,False,HARD,12.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.808,-3.158,0.702,0.822,-2.143,-2.428,88.772
+0 days 02:08:01.538000,ANT,12,86.026,48.0,3.0,,,False,HARD,13.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.891,-3.251,0.619,0.725,-1.567,-1.789,88.747
+0 days 02:09:27.376000,ANT,12,85.838,49.0,3.0,,,False,HARD,14.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-3.079,-3.463,0.431,0.505,-2.214,-2.514,88.617
+0 days 02:10:53.374000,ANT,12,85.998,50.0,3.0,,,False,HARD,15.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.919,-3.283,0.591,0.692,-2.161,-2.451,88.835
+0 days 02:12:20.419000,ANT,12,87.045,51.0,3.0,,,False,HARD,16.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.872,-2.105,1.638,1.918,-0.964,-1.095,89.94
+0 days 02:13:47.176000,ANT,12,86.757,52.0,3.0,,,False,HARD,17.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.16,-2.429,1.35,1.581,-1.078,-1.227,89.71
+0 days 02:15:13.402000,ANT,12,86.226,53.0,3.0,,,False,HARD,18.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.691,-3.026,0.819,0.959,-1.835,-2.084,89.237
+0 days 02:16:39.053000,ANT,12,85.651,54.0,3.0,,,False,HARD,19.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-3.266,-3.673,0.244,0.286,-2.368,-2.69,88.719
+0 days 02:18:06.053000,ANT,12,87.0,55.0,3.0,,,False,HARD,20.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.917,-2.156,1.593,1.865,-0.998,-1.134,90.126
+0 days 02:19:31.843000,ANT,12,85.79,56.0,3.0,,,False,HARD,21.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-3.127,-3.517,0.383,0.448,-1.574,-1.802,88.974
+0 days 02:20:57.642000,ANT,12,85.799,57.0,3.0,,,False,HARD,22.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-3.118,-3.507,0.392,0.459,-1.17,-1.345,89.041
+0 days 00:58:27.863000,RUS,63,88.43,1.0,1.0,,,False,MEDIUM,1.0,True,Mercedes,1,1.0,False,22,Qatar Grand Prix,True,C2,False,-0.487,-0.548,3.023,3.54,-8.088,-8.38,88.43
+0 days 00:59:55.884000,RUS,63,88.021,2.0,1.0,,,True,MEDIUM,2.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.896,-1.008,2.614,3.061,-2.967,-3.261,88.079
+0 days 01:01:23.738000,RUS,63,87.854,3.0,1.0,,,True,MEDIUM,3.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-1.063,-1.195,2.447,2.865,-2.606,-2.881,87.97
+0 days 01:02:52.762000,RUS,63,89.024,4.0,1.0,,,False,MEDIUM,4.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,0.107,0.12,3.617,4.235,-1.28,-1.417,89.198
+0 days 01:04:21.070000,RUS,63,88.308,5.0,1.0,,,False,MEDIUM,5.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.609,-0.685,2.901,3.397,-2.101,-2.324,88.54
+0 days 01:05:49.286000,RUS,63,88.216,6.0,1.0,,,False,MEDIUM,6.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.701,-0.788,2.809,3.289,-2.376,-2.623,88.505
+0 days 01:07:17.341000,RUS,63,88.055,7.0,1.0,,,False,MEDIUM,7.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.862,-0.969,2.648,3.1,-2.431,-2.687,88.402
+0 days 01:08:45.383000,RUS,63,88.042,8.0,1.0,,,False,MEDIUM,8.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.875,-0.984,2.635,3.085,-2.515,-2.777,88.447
+0 days 01:10:13.393000,RUS,63,88.01,9.0,1.0,,,False,MEDIUM,9.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.907,-1.02,2.603,3.048,-2.469,-2.729,88.473
+0 days 01:11:41.602000,RUS,63,88.209,10.0,1.0,,,False,MEDIUM,10.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.708,-0.796,2.802,3.281,-2.059,-2.281,88.73
+0 days 01:13:19.893000,RUS,63,98.291,11.0,1.0,,0 days 01:13:15.824000,False,MEDIUM,11.0,True,Mercedes,16,1.0,False,22,Qatar Grand Prix,True,C2,False,9.374,10.542,12.884,15.085,-3.307,-3.255,98.87
+0 days 01:15:11.641000,RUS,63,111.748,12.0,2.0,0 days 01:13:44.768000,,False,HARD,1.0,True,Mercedes,671,3.0,False,22,Qatar Grand Prix,True,C1,False,22.831,25.677,26.341,30.842,21.176,23.38,112.385
+0 days 01:16:39.341000,RUS,63,87.7,13.0,2.0,,,True,HARD,2.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.217,-1.369,2.293,2.685,-1.91,-2.131,88.395
+0 days 01:18:06.193000,RUS,63,86.852,14.0,2.0,,,True,HARD,3.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-2.065,-2.322,1.445,1.692,-2.841,-3.167,87.605
+0 days 01:19:33.360000,RUS,63,87.167,15.0,2.0,,,False,HARD,4.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.75,-1.968,1.76,2.061,-2.577,-2.872,87.978
+0 days 01:21:00.691000,RUS,63,87.331,16.0,2.0,,,False,HARD,5.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.586,-1.784,1.924,2.253,-3.126,-3.456,88.199
+0 days 01:22:28.206000,RUS,63,87.515,17.0,2.0,,,False,HARD,6.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.402,-1.577,2.108,2.468,-2.025,-2.262,88.441
+0 days 01:23:55.854000,RUS,63,87.648,18.0,2.0,,,False,HARD,7.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.269,-1.427,2.241,2.624,-1.694,-1.896,88.632
+0 days 01:25:23.530000,RUS,63,87.676,19.0,2.0,,,False,HARD,8.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.241,-1.396,2.269,2.657,-1.822,-2.036,88.718
+0 days 01:26:51.571000,RUS,63,88.041,20.0,2.0,,,False,HARD,9.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.876,-0.985,2.634,3.084,-1.441,-1.61,89.141
+0 days 01:28:19.965000,RUS,63,88.394,21.0,2.0,,,False,HARD,10.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.523,-0.588,2.987,3.497,-0.976,-1.092,89.552
+0 days 01:29:48.421000,RUS,63,88.456,22.0,2.0,,,False,HARD,11.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.461,-0.518,3.049,3.57,-1.036,-1.158,89.672
+0 days 01:31:16.692000,RUS,63,88.271,23.0,2.0,,,False,HARD,12.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.646,-0.727,2.864,3.353,-1.17,-1.308,89.545
+0 days 01:32:45.291000,RUS,63,88.599,24.0,2.0,,,False,HARD,13.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.318,-0.358,3.192,3.737,-0.793,-0.887,89.931
+0 days 01:34:13.559000,RUS,63,88.268,25.0,2.0,,,False,HARD,14.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.649,-0.73,2.861,3.35,-1.252,-1.399,89.657
+0 days 01:35:41.734000,RUS,63,88.175,26.0,2.0,,,False,HARD,15.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.742,-0.834,2.768,3.241,-1.26,-1.409,89.622
+0 days 01:37:10.327000,RUS,63,88.593,27.0,2.0,,,False,HARD,16.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.324,-0.364,3.186,3.73,-0.835,-0.934,90.098
+0 days 01:38:38.624000,RUS,63,88.297,28.0,2.0,,,False,HARD,17.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.62,-0.697,2.89,3.384,-1.041,-1.165,89.86
+0 days 01:40:07.219000,RUS,63,88.595,29.0,2.0,,,False,HARD,18.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.322,-0.362,3.188,3.733,-0.685,-0.767,90.216
+0 days 01:41:35.721000,RUS,63,88.502,30.0,2.0,,,False,HARD,19.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-0.415,-0.467,3.095,3.624,-0.781,-0.875,90.181
+0 days 01:43:03.636000,RUS,63,87.915,31.0,2.0,,,False,HARD,20.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.002,-1.127,2.508,2.937,-1.031,-1.159,89.652
+0 days 01:44:31.499000,RUS,63,87.863,32.0,2.0,,,False,HARD,21.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.054,-1.185,2.456,2.876,-1.056,-1.188,89.658
+0 days 01:45:59.267000,RUS,63,87.768,33.0,2.0,,,False,HARD,22.0,True,Mercedes,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.149,-1.292,2.361,2.764,-0.84,-0.948,89.621
+0 days 01:47:31.259000,RUS,63,91.992,34.0,2.0,,0 days 01:47:27.239000,False,HARD,23.0,True,Mercedes,1,2.0,False,22,Qatar Grand Prix,True,C1,False,3.075,3.458,6.585,7.71,3.281,3.699,93.903
+0 days 01:49:28.789000,RUS,63,117.53,35.0,3.0,0 days 01:48:03.068000,,False,HARD,1.0,True,Mercedes,1,4.0,False,22,Qatar Grand Prix,True,C1,False,28.613,32.179,32.123,37.612,29.294,33.2,119.498
+0 days 01:50:55.962000,RUS,63,87.173,36.0,3.0,,,False,HARD,2.0,True,Mercedes,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.744,-1.961,1.766,2.068,-1.119,-1.267,89.199
+0 days 01:52:22.406000,RUS,63,86.444,37.0,3.0,,,True,HARD,3.0,True,Mercedes,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-2.473,-2.781,1.037,1.214,-2.001,-2.262,88.528
+0 days 01:53:48.989000,RUS,63,86.583,38.0,3.0,,,False,HARD,4.0,True,Mercedes,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-2.334,-2.625,1.176,1.377,-1.87,-2.114,88.725
+0 days 01:55:15.969000,RUS,63,86.98,39.0,3.0,,,False,HARD,5.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.937,-2.178,1.573,1.842,-0.966,-1.098,89.18
+0 days 01:56:42.915000,RUS,63,86.946,40.0,3.0,,,False,HARD,6.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.971,-2.217,1.539,1.802,-1.062,-1.207,89.204
+0 days 01:58:10.029000,RUS,63,87.114,41.0,3.0,,,False,HARD,7.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.803,-2.028,1.707,1.999,-0.837,-0.952,89.43
+0 days 01:59:37.420000,RUS,63,87.391,42.0,3.0,,,False,HARD,8.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.526,-1.716,1.984,2.323,-0.945,-1.07,89.765
+0 days 02:01:04.599000,RUS,63,87.179,43.0,3.0,,,False,HARD,9.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.738,-1.955,1.772,2.075,-0.825,-0.937,89.611
+0 days 02:02:31.771000,RUS,63,87.172,44.0,3.0,,,False,HARD,10.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.745,-1.963,1.765,2.067,-0.922,-1.047,89.661
+0 days 02:03:58.898000,RUS,63,87.127,45.0,3.0,,,False,HARD,11.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.79,-2.013,1.72,2.014,-0.786,-0.894,89.674
+0 days 02:05:26.166000,RUS,63,87.268,46.0,3.0,,,False,HARD,12.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.649,-1.855,1.861,2.179,-0.481,-0.548,89.873
+0 days 02:06:53.820000,RUS,63,87.654,47.0,3.0,,,False,HARD,13.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.263,-1.42,2.247,2.631,-0.598,-0.678,90.317
+0 days 02:08:21.286000,RUS,63,87.466,48.0,3.0,,,False,HARD,14.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.451,-1.632,2.059,2.411,-0.127,-0.145,90.187
+0 days 02:09:48.902000,RUS,63,87.616,49.0,3.0,,,False,HARD,15.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.301,-1.463,2.209,2.586,-0.436,-0.495,90.395
+0 days 02:11:16.650000,RUS,63,87.748,50.0,3.0,,,False,HARD,16.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.169,-1.315,2.341,2.741,-0.411,-0.466,90.585
+0 days 02:12:44.287000,RUS,63,87.637,51.0,3.0,,,False,HARD,17.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.28,-1.44,2.23,2.611,-0.372,-0.423,90.532
+0 days 02:14:11.482000,RUS,63,87.195,52.0,3.0,,,False,HARD,18.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.722,-1.937,1.788,2.094,-0.64,-0.729,90.148
+0 days 02:15:38.992000,RUS,63,87.51,53.0,3.0,,,False,HARD,19.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.407,-1.582,2.103,2.462,-0.551,-0.626,90.521
+0 days 02:17:06.332000,RUS,63,87.34,54.0,3.0,,,False,HARD,20.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.577,-1.774,1.933,2.263,-0.679,-0.771,90.408
+0 days 02:18:33.968000,RUS,63,87.636,55.0,3.0,,,False,HARD,21.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.281,-1.441,2.229,2.61,-0.362,-0.411,90.762
+0 days 02:20:01.377000,RUS,63,87.409,56.0,3.0,,,False,HARD,22.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.508,-1.696,2.002,2.344,0.045,0.052,90.593
+0 days 02:21:29.118000,RUS,63,87.741,57.0,3.0,,,False,HARD,23.0,True,Mercedes,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.176,-1.323,2.334,2.733,0.772,0.888,90.983
+0 days 00:58:29.827000,PIA,81,90.394,1.0,1.0,,,False,MEDIUM,1.0,True,McLaren,1,3.0,False,22,Qatar Grand Prix,True,C2,False,1.477,1.661,4.987,5.839,-6.124,-6.345,90.394
+0 days 00:59:58.765000,PIA,81,88.938,2.0,1.0,,,True,MEDIUM,2.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,0.021,0.024,3.531,4.134,-2.05,-2.253,88.996
+0 days 01:01:27.410000,PIA,81,88.645,3.0,1.0,,,True,MEDIUM,3.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-0.272,-0.306,3.238,3.791,-1.815,-2.006,88.761
+0 days 01:02:56.390000,PIA,81,88.98,4.0,1.0,,,False,MEDIUM,4.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,0.063,0.071,3.573,4.183,-1.324,-1.466,89.154
+0 days 01:04:25.133000,PIA,81,88.743,5.0,1.0,,,False,MEDIUM,5.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-0.174,-0.196,3.336,3.906,-1.666,-1.843,88.975
+0 days 01:05:53.874000,PIA,81,88.741,6.0,1.0,,,False,MEDIUM,6.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-0.176,-0.198,3.334,3.904,-1.851,-2.043,89.03
+0 days 01:07:22.547000,PIA,81,88.673,7.0,1.0,,,False,MEDIUM,7.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-0.244,-0.274,3.266,3.824,-1.813,-2.004,89.02
+0 days 01:08:51.316000,PIA,81,88.769,8.0,1.0,,,False,MEDIUM,8.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-0.148,-0.166,3.362,3.936,-1.788,-1.974,89.174
+0 days 01:10:20.249000,PIA,81,88.933,9.0,1.0,,,False,MEDIUM,9.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,0.016,0.018,3.526,4.128,-1.546,-1.709,89.396
+0 days 01:11:49.084000,PIA,81,88.835,10.0,1.0,,,False,MEDIUM,10.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-0.082,-0.092,3.428,4.014,-1.433,-1.587,89.356
+0 days 01:13:27.952000,PIA,81,98.868,11.0,1.0,,0 days 01:13:23.922000,False,MEDIUM,11.0,True,McLaren,16,3.0,False,22,Qatar Grand Prix,True,C2,False,9.951,11.191,13.461,15.761,-2.73,-2.687,99.447
+0 days 01:15:20.255000,PIA,81,112.303,12.0,2.0,0 days 01:13:52.255000,,False,HARD,1.0,True,McLaren,671,7.0,False,22,Qatar Grand Prix,True,C1,False,23.386,26.301,26.896,31.492,21.731,23.993,112.94
+0 days 01:16:48.757000,PIA,81,88.502,13.0,2.0,,,True,HARD,2.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.415,-0.467,3.095,3.624,-1.108,-1.236,89.197
+0 days 01:18:18.141000,PIA,81,89.384,14.0,2.0,,,False,HARD,3.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,0.467,0.525,3.977,4.657,-0.309,-0.345,90.137
+0 days 01:19:46.375000,PIA,81,88.234,15.0,2.0,,,True,HARD,4.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.683,-0.768,2.827,3.31,-1.51,-1.683,89.045
+0 days 01:21:14.046000,PIA,81,87.671,16.0,2.0,,,True,HARD,5.0,True,McLaren,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.246,-1.401,2.264,2.651,-2.786,-3.08,88.539
+0 days 01:22:41.780000,PIA,81,87.734,17.0,2.0,,,False,HARD,6.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-1.183,-1.33,2.327,2.725,-1.806,-2.017,88.66
+0 days 01:24:09.549000,PIA,81,87.769,18.0,2.0,,,False,HARD,7.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-1.148,-1.291,2.362,2.766,-1.573,-1.761,88.753
+0 days 01:25:37.499000,PIA,81,87.95,19.0,2.0,,,False,HARD,8.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.967,-1.088,2.543,2.978,-1.548,-1.73,88.992
+0 days 01:27:05.623000,PIA,81,88.124,20.0,2.0,,,False,HARD,9.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.793,-0.892,2.717,3.181,-1.358,-1.518,89.224
+0 days 01:28:33.753000,PIA,81,88.13,21.0,2.0,,,False,HARD,10.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.787,-0.885,2.723,3.188,-1.24,-1.387,89.288
+0 days 01:30:01.953000,PIA,81,88.2,22.0,2.0,,,False,HARD,11.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.717,-0.806,2.793,3.27,-1.292,-1.444,89.416
+0 days 01:31:30.535000,PIA,81,88.582,23.0,2.0,,,False,HARD,12.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.335,-0.377,3.175,3.717,-0.859,-0.96,89.856
+0 days 01:32:58.933000,PIA,81,88.398,24.0,2.0,,,False,HARD,13.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.519,-0.584,2.991,3.502,-0.994,-1.112,89.73
+0 days 01:34:27.887000,PIA,81,88.954,25.0,2.0,,,False,HARD,14.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,0.037,0.042,3.547,4.153,-0.566,-0.632,90.343
+0 days 01:35:56.349000,PIA,81,88.462,26.0,2.0,,,False,HARD,15.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.455,-0.512,3.055,3.577,-0.973,-1.088,89.909
+0 days 01:37:24.242000,PIA,81,87.893,27.0,2.0,,,False,HARD,16.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-1.024,-1.152,2.486,2.911,-1.535,-1.716,89.398
+0 days 01:38:52.265000,PIA,81,88.023,28.0,2.0,,,False,HARD,17.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.894,-1.005,2.616,3.063,-1.315,-1.472,89.586
+0 days 01:40:20.511000,PIA,81,88.246,29.0,2.0,,,False,HARD,18.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.671,-0.755,2.839,3.324,-1.034,-1.158,89.867
+0 days 01:41:48.201000,PIA,81,87.69,30.0,2.0,,,False,HARD,19.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-1.227,-1.38,2.283,2.673,-1.593,-1.784,89.369
+0 days 01:43:16.182000,PIA,81,87.981,31.0,2.0,,,False,HARD,20.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.936,-1.053,2.574,3.014,-0.965,-1.085,89.718
+0 days 01:44:43.995000,PIA,81,87.813,32.0,2.0,,,False,HARD,21.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-1.104,-1.242,2.406,2.817,-1.106,-1.244,89.608
+0 days 01:46:16.409000,PIA,81,92.414,33.0,2.0,,0 days 01:46:12.398000,False,HARD,22.0,True,McLaren,1,3.0,False,22,Qatar Grand Prix,True,C1,False,3.497,3.933,7.007,8.204,3.806,4.295,94.267
+0 days 01:48:06.206000,PIA,81,109.797,34.0,3.0,0 days 01:46:40.540000,,False,MEDIUM,1.0,True,McLaren,1,5.0,False,22,Qatar Grand Prix,True,C2,False,20.88,23.483,24.39,28.557,21.086,23.769,111.708
+0 days 01:49:32.739000,PIA,81,86.533,35.0,3.0,,,True,MEDIUM,2.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.384,-2.681,1.126,1.318,-1.703,-1.93,88.501
+0 days 01:50:59.291000,PIA,81,86.552,36.0,3.0,,,False,MEDIUM,3.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.365,-2.66,1.145,1.341,-1.74,-1.971,88.578
+0 days 01:52:26.256000,PIA,81,86.965,37.0,3.0,,,False,MEDIUM,4.0,True,McLaren,1,4.0,True,22,Qatar Grand Prix,True,C2,True,-1.952,-2.195,1.558,1.824,-1.48,-1.673,89.049
+0 days 01:53:53.240000,PIA,81,86.984,38.0,3.0,,,False,MEDIUM,5.0,True,McLaren,1,4.0,True,22,Qatar Grand Prix,True,C2,True,-1.933,-2.174,1.577,1.846,-1.469,-1.661,89.126
+0 days 01:55:20.120000,PIA,81,86.88,39.0,3.0,,,False,MEDIUM,6.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-2.037,-2.291,1.473,1.725,-1.066,-1.212,89.08
+0 days 01:56:47.015000,PIA,81,86.895,40.0,3.0,,,False,MEDIUM,7.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-2.022,-2.274,1.488,1.742,-1.113,-1.265,89.153
+0 days 01:58:14.076000,PIA,81,87.061,41.0,3.0,,,False,MEDIUM,8.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.856,-2.087,1.654,1.937,-0.89,-1.012,89.377
+0 days 01:59:41.738000,PIA,81,87.662,42.0,3.0,,,False,MEDIUM,9.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.255,-1.411,2.255,2.64,-0.674,-0.763,90.036
+0 days 02:01:09.173000,PIA,81,87.435,43.0,3.0,,,False,MEDIUM,10.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.482,-1.667,2.028,2.375,-0.569,-0.647,89.867
+0 days 02:02:36.547000,PIA,81,87.374,44.0,3.0,,,False,MEDIUM,11.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.543,-1.735,1.967,2.303,-0.72,-0.817,89.863
+0 days 02:04:03.836000,PIA,81,87.289,45.0,3.0,,,False,MEDIUM,12.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.628,-1.831,1.882,2.204,-0.624,-0.71,89.836
+0 days 02:05:31.312000,PIA,81,87.476,46.0,3.0,,,False,MEDIUM,13.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.441,-1.621,2.069,2.423,-0.273,-0.311,90.081
+0 days 02:06:58.872000,PIA,81,87.56,47.0,3.0,,,False,MEDIUM,14.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.357,-1.526,2.153,2.521,-0.692,-0.784,90.223
+0 days 02:08:26.465000,PIA,81,87.593,48.0,3.0,,,False,MEDIUM,15.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.324,-1.489,2.186,2.56,0.0,0.0,90.314
+0 days 02:09:53.880000,PIA,81,87.415,49.0,3.0,,,False,MEDIUM,16.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.502,-1.689,2.008,2.351,-0.637,-0.723,90.194
+0 days 02:11:21.217000,PIA,81,87.337,50.0,3.0,,,False,MEDIUM,17.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.58,-1.777,1.93,2.26,-0.822,-0.932,90.174
+0 days 02:12:48.403000,PIA,81,87.186,51.0,3.0,,,False,MEDIUM,18.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.731,-1.947,1.779,2.083,-0.823,-0.935,90.081
+0 days 02:14:15.347000,PIA,81,86.944,52.0,3.0,,,False,MEDIUM,19.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.973,-2.219,1.537,1.8,-0.891,-1.014,89.897
+0 days 02:15:42.325000,PIA,81,86.978,53.0,3.0,,,False,MEDIUM,20.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.939,-2.181,1.571,1.839,-1.083,-1.23,89.989
+0 days 02:17:09.190000,PIA,81,86.865,54.0,3.0,,,False,MEDIUM,21.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-2.052,-2.308,1.458,1.707,-1.154,-1.311,89.933
+0 days 02:18:35.973000,PIA,81,86.783,55.0,3.0,,,False,MEDIUM,22.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-2.134,-2.4,1.376,1.611,-1.215,-1.381,89.909
+0 days 02:20:03.177000,PIA,81,87.204,56.0,3.0,,,False,MEDIUM,23.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.713,-1.927,1.797,2.104,-0.16,-0.183,90.388
+0 days 02:21:30.659000,PIA,81,87.482,57.0,3.0,,,False,MEDIUM,24.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C2,True,-1.435,-1.614,2.075,2.43,0.513,0.59,90.724
+0 days 00:58:31.300000,VER,3,91.867,1.0,1.0,,,False,MEDIUM,1.0,True,Red Bull Racing,1,5.0,False,22,Qatar Grand Prix,True,C2,False,2.95,3.318,6.46,7.564,-4.651,-4.819,91.867
+0 days 01:00:00.671000,VER,3,89.371,2.0,1.0,,,True,MEDIUM,2.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,0.454,0.511,3.964,4.641,-1.617,-1.777,89.429
+0 days 01:01:29.224000,VER,3,88.553,3.0,1.0,,,True,MEDIUM,3.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-0.364,-0.409,3.146,3.684,-1.907,-2.108,88.669
+0 days 01:02:58.198000,VER,3,88.974,4.0,1.0,,,False,MEDIUM,4.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,0.057,0.064,3.567,4.176,-1.33,-1.473,89.148
+0 days 01:04:27.338000,VER,3,89.14,5.0,1.0,,,False,MEDIUM,5.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,0.223,0.251,3.733,4.371,-1.269,-1.404,89.372
+0 days 01:05:56.437000,VER,3,89.099,6.0,1.0,,,False,MEDIUM,6.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,0.182,0.205,3.692,4.323,-1.493,-1.648,89.388
+0 days 01:07:25.203000,VER,3,88.766,7.0,1.0,,,False,MEDIUM,7.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,-0.151,-0.17,3.359,3.933,-1.72,-1.901,89.113
+0 days 01:08:54.101000,VER,3,88.898,8.0,1.0,,,False,MEDIUM,8.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,-0.019,-0.021,3.491,4.087,-1.659,-1.832,89.303
+0 days 01:10:23.029000,VER,3,88.928,9.0,1.0,,,False,MEDIUM,9.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,0.011,0.012,3.521,4.123,-1.551,-1.714,89.391
+0 days 01:11:51.854000,VER,3,88.825,10.0,1.0,,,False,MEDIUM,10.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,-0.092,-0.103,3.418,4.002,-1.443,-1.599,89.346
+0 days 01:13:31.164000,VER,3,99.31,11.0,1.0,,0 days 01:13:27.119000,False,MEDIUM,11.0,True,Red Bull Racing,167,4.0,False,22,Qatar Grand Prix,True,C2,False,10.393,11.688,13.903,16.279,-2.288,-2.252,99.889
+0 days 01:15:23.269000,VER,3,112.105,12.0,2.0,0 days 01:13:55.998000,,False,HARD,1.0,True,Red Bull Racing,71,8.0,False,22,Qatar Grand Prix,True,C1,False,23.188,26.078,26.698,31.26,21.533,23.774,112.742
+0 days 01:16:51.266000,VER,3,87.997,13.0,2.0,,,True,HARD,2.0,True,Red Bull Racing,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-0.92,-1.035,2.59,3.033,-1.613,-1.8,88.692
+0 days 01:18:19.603000,VER,3,88.337,14.0,2.0,,,False,HARD,3.0,True,Red Bull Racing,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-0.58,-0.652,2.93,3.431,-1.356,-1.512,89.09
+0 days 01:19:47.269000,VER,3,87.666,15.0,2.0,,,True,HARD,4.0,True,Red Bull Racing,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.251,-1.407,2.259,2.645,-2.078,-2.315,88.477
+0 days 01:21:15.257000,VER,3,87.988,16.0,2.0,,,False,HARD,5.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.929,-1.045,2.581,3.022,-2.469,-2.729,88.856
+0 days 01:22:43.224000,VER,3,87.967,17.0,2.0,,,False,HARD,6.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.95,-1.068,2.56,2.997,-1.573,-1.757,88.893
+0 days 01:24:11.381000,VER,3,88.157,18.0,2.0,,,False,HARD,7.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.76,-0.855,2.75,3.22,-1.185,-1.326,89.141
+0 days 01:25:39.744000,VER,3,88.363,19.0,2.0,,,False,HARD,8.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.554,-0.623,2.956,3.461,-1.135,-1.268,89.405
+0 days 01:27:08.421000,VER,3,88.677,20.0,2.0,,,False,HARD,9.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.24,-0.27,3.27,3.829,-0.805,-0.9,89.777
+0 days 01:28:37.031000,VER,3,88.61,21.0,2.0,,,False,HARD,10.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.307,-0.345,3.203,3.75,-0.76,-0.85,89.768
+0 days 01:30:05.882000,VER,3,88.851,22.0,2.0,,,False,HARD,11.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.066,-0.074,3.444,4.032,-0.641,-0.716,90.067
+0 days 01:31:34.877000,VER,3,88.995,23.0,2.0,,,False,HARD,12.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,0.078,0.088,3.588,4.201,-0.446,-0.499,90.269
+0 days 01:33:03.862000,VER,3,88.985,24.0,2.0,,,False,HARD,13.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,0.068,0.076,3.578,4.189,-0.407,-0.455,90.317
+0 days 01:34:32.771000,VER,3,88.909,25.0,2.0,,,False,HARD,14.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.008,-0.009,3.502,4.1,-0.611,-0.683,90.298
+0 days 01:36:01.766000,VER,3,88.995,26.0,2.0,,,False,HARD,15.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,0.078,0.088,3.588,4.201,-0.44,-0.492,90.442
+0 days 01:37:30.337000,VER,3,88.571,27.0,2.0,,,False,HARD,16.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.346,-0.389,3.164,3.705,-0.857,-0.958,90.076
+0 days 01:38:58.842000,VER,3,88.505,28.0,2.0,,,False,HARD,17.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.412,-0.463,3.098,3.627,-0.833,-0.932,90.068
+0 days 01:40:27.215000,VER,3,88.373,29.0,2.0,,,False,HARD,18.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.544,-0.612,2.966,3.473,-0.907,-1.016,89.994
+0 days 01:41:55.638000,VER,3,88.423,30.0,2.0,,,False,HARD,19.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.494,-0.556,3.016,3.531,-0.86,-0.963,90.102
+0 days 01:43:28.515000,VER,3,92.877,31.0,2.0,,0 days 01:43:24.526000,False,HARD,20.0,True,Red Bull Racing,1,5.0,False,22,Qatar Grand Prix,True,C1,False,3.96,4.454,7.47,8.746,3.931,4.42,94.614
+0 days 01:45:17.817000,VER,3,109.302,32.0,3.0,0 days 01:43:52.764000,,False,HARD,1.0,True,Red Bull Racing,1,6.0,False,22,Qatar Grand Prix,True,C1,False,20.385,22.926,23.895,27.978,20.383,22.923,111.097
+0 days 01:46:44.320000,VER,3,86.503,33.0,3.0,,,True,HARD,2.0,True,Red Bull Racing,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-2.414,-2.715,1.096,1.283,-2.105,-2.376,88.356
+0 days 01:48:11.165000,VER,3,86.845,34.0,3.0,,,False,HARD,3.0,True,Red Bull Racing,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-2.072,-2.33,1.438,1.684,-1.866,-2.103,88.756
+0 days 01:49:38.323000,VER,3,87.158,35.0,3.0,,,False,HARD,4.0,True,Red Bull Racing,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.759,-1.978,1.751,2.05,-1.078,-1.222,89.126
+0 days 01:51:05.536000,VER,3,87.213,36.0,3.0,,,False,HARD,5.0,True,Red Bull Racing,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.704,-1.916,1.806,2.115,-1.079,-1.222,89.239
+0 days 01:52:32.750000,VER,3,87.214,37.0,3.0,,,False,HARD,6.0,True,Red Bull Racing,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.703,-1.915,1.807,2.116,-1.231,-1.392,89.298
+0 days 01:54:00.119000,VER,3,87.369,38.0,3.0,,,False,HARD,7.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-1.548,-1.741,1.962,2.297,-1.084,-1.226,89.511
+0 days 01:55:27.537000,VER,3,87.418,39.0,3.0,,,False,HARD,8.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.499,-1.686,2.011,2.355,-0.528,-0.6,89.618
+0 days 01:56:54.675000,VER,3,87.138,40.0,3.0,,,False,HARD,9.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.779,-2.001,1.731,2.027,-0.87,-0.989,89.396
+0 days 01:58:21.545000,VER,3,86.87,41.0,3.0,,,False,HARD,10.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-2.047,-2.302,1.463,1.713,-1.081,-1.229,89.186
+0 days 01:59:48.635000,VER,3,87.09,42.0,3.0,,,False,HARD,11.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.827,-2.055,1.683,1.971,-1.246,-1.411,89.464
+0 days 02:01:15.997000,VER,3,87.362,43.0,3.0,,,False,HARD,12.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.555,-1.749,1.955,2.289,-0.642,-0.73,89.794
+0 days 02:02:42.989000,VER,3,86.992,44.0,3.0,,,False,HARD,13.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.925,-2.165,1.585,1.856,-1.102,-1.251,89.481
+0 days 02:04:10.222000,VER,3,87.233,45.0,3.0,,,False,HARD,14.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.684,-1.894,1.826,2.138,-0.68,-0.773,89.78
+0 days 02:05:37.526000,VER,3,87.304,46.0,3.0,,,False,HARD,15.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.613,-1.814,1.897,2.221,-0.445,-0.507,89.909
+0 days 02:07:04.756000,VER,3,87.23,47.0,3.0,,,False,HARD,16.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.687,-1.897,1.823,2.134,-1.022,-1.158,89.893
+0 days 02:08:31.719000,VER,3,86.963,48.0,3.0,,,False,HARD,17.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.954,-2.198,1.556,1.822,-0.63,-0.719,89.684
+0 days 02:09:58.828000,VER,3,87.109,49.0,3.0,,,False,HARD,18.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.808,-2.033,1.702,1.993,-0.943,-1.071,89.888
+0 days 02:11:25.910000,VER,3,87.082,50.0,3.0,,,False,HARD,19.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.835,-2.064,1.675,1.961,-1.077,-1.222,89.919
+0 days 02:12:52.498000,VER,3,86.588,51.0,3.0,,,False,HARD,20.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-2.329,-2.619,1.181,1.383,-1.421,-1.615,89.483
+0 days 02:14:19.350000,VER,3,86.852,52.0,3.0,,,False,HARD,21.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-2.065,-2.322,1.445,1.692,-0.983,-1.119,89.805
+0 days 02:15:46.088000,VER,3,86.738,53.0,3.0,,,False,HARD,22.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-2.179,-2.451,1.331,1.558,-1.323,-1.502,89.749
+0 days 02:17:12.610000,VER,3,86.522,54.0,3.0,,,False,HARD,23.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-2.395,-2.694,1.115,1.306,-1.497,-1.701,89.59
+0 days 02:18:39.150000,VER,3,86.54,55.0,3.0,,,False,HARD,24.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-2.377,-2.673,1.133,1.327,-1.458,-1.657,89.666
+0 days 02:20:05.754000,VER,3,86.604,56.0,3.0,,,False,HARD,25.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-2.313,-2.601,1.197,1.402,-0.76,-0.87,89.788
+0 days 02:21:31.896000,VER,3,86.142,57.0,3.0,,,True,HARD,26.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-2.775,-3.121,0.735,0.861,-0.827,-0.951,89.384
+0 days 00:58:32.177000,NOR,1,92.744,1.0,1.0,,,False,MEDIUM,1.0,True,McLaren,1,6.0,False,22,Qatar Grand Prix,True,C2,False,3.827,4.304,7.337,8.591,-3.774,-3.91,92.744
+0 days 01:00:01.389000,NOR,1,89.212,2.0,1.0,,,True,MEDIUM,2.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,0.295,0.332,3.805,4.455,-1.776,-1.952,89.27
+0 days 01:01:30.254000,NOR,1,88.865,3.0,1.0,,,True,MEDIUM,3.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,-0.052,-0.058,3.458,4.049,-1.595,-1.763,88.981
+0 days 01:02:59.185000,NOR,1,88.931,4.0,1.0,,,False,MEDIUM,4.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,0.014,0.016,3.524,4.126,-1.373,-1.52,89.105
+0 days 01:04:28.176000,NOR,1,88.991,5.0,1.0,,,False,MEDIUM,5.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,0.074,0.083,3.584,4.196,-1.418,-1.568,89.223
+0 days 01:05:57.770000,NOR,1,89.594,6.0,1.0,,,False,MEDIUM,6.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,0.677,0.761,4.187,4.902,-0.998,-1.102,89.883
+0 days 01:07:27.496000,NOR,1,89.726,7.0,1.0,,,False,MEDIUM,7.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,0.809,0.91,4.319,5.057,-0.76,-0.84,90.073
+0 days 01:08:57.128000,NOR,1,89.632,8.0,1.0,,,False,MEDIUM,8.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,0.715,0.804,4.225,4.947,-0.925,-1.021,90.037
+0 days 01:10:26.835000,NOR,1,89.707,9.0,1.0,,,False,MEDIUM,9.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,0.79,0.888,4.3,5.035,-0.772,-0.853,90.17
+0 days 01:11:56.414000,NOR,1,89.579,10.0,1.0,,,False,MEDIUM,10.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C2,True,0.662,0.745,4.172,4.885,-0.689,-0.763,90.1
+0 days 01:13:37.855000,NOR,1,101.441,11.0,1.0,,0 days 01:13:33.851000,False,MEDIUM,11.0,True,McLaren,167,5.0,False,22,Qatar Grand Prix,True,C2,False,12.524,14.085,16.034,18.774,-0.157,-0.155,102.02
+0 days 01:15:28.307000,NOR,1,110.452,12.0,2.0,0 days 01:14:02.356000,,False,HARD,1.0,True,McLaren,71,11.0,False,22,Qatar Grand Prix,True,C1,False,21.535,24.219,25.045,29.324,19.88,21.949,111.089
+0 days 01:16:57.095000,NOR,1,88.788,13.0,2.0,,,True,HARD,2.0,True,McLaren,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.129,-0.145,3.381,3.959,-0.822,-0.917,89.483
+0 days 01:18:24.799000,NOR,1,87.704,14.0,2.0,,,True,HARD,3.0,True,McLaren,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-1.213,-1.364,2.297,2.689,-1.989,-2.218,88.457
+0 days 01:19:53.947000,NOR,1,89.148,15.0,2.0,,,False,HARD,4.0,True,McLaren,1,9.0,True,22,Qatar Grand Prix,True,C1,True,0.231,0.26,3.741,4.38,-0.596,-0.664,89.959
+0 days 01:21:21.824000,NOR,1,87.877,16.0,2.0,,,False,HARD,5.0,True,McLaren,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.04,-1.17,2.47,2.892,-2.58,-2.852,88.745
+0 days 01:22:49.307000,NOR,1,87.483,17.0,2.0,,,True,HARD,6.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-1.434,-1.613,2.076,2.431,-2.057,-2.297,88.409
+0 days 01:24:16.915000,NOR,1,87.608,18.0,2.0,,,False,HARD,7.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-1.309,-1.472,2.201,2.577,-1.734,-1.941,88.592
+0 days 01:25:44.668000,NOR,1,87.753,19.0,2.0,,,False,HARD,8.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-1.164,-1.309,2.346,2.747,-1.745,-1.95,88.795
+0 days 01:27:12.474000,NOR,1,87.806,20.0,2.0,,,False,HARD,9.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-1.111,-1.249,2.399,2.809,-1.676,-1.873,88.906
+0 days 01:28:40.282000,NOR,1,87.808,21.0,2.0,,,False,HARD,10.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-1.109,-1.247,2.401,2.811,-1.562,-1.748,88.966
+0 days 01:30:08.359000,NOR,1,88.077,22.0,2.0,,,False,HARD,11.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.84,-0.945,2.67,3.126,-1.415,-1.581,89.293
+0 days 01:31:36.588000,NOR,1,88.229,23.0,2.0,,,False,HARD,12.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.688,-0.774,2.822,3.304,-1.212,-1.355,89.503
+0 days 01:33:05.140000,NOR,1,88.552,24.0,2.0,,,False,HARD,13.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.365,-0.41,3.145,3.682,-0.84,-0.94,89.884
+0 days 01:34:33.871000,NOR,1,88.731,25.0,2.0,,,False,HARD,14.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.186,-0.209,3.324,3.892,-0.789,-0.881,90.12
+0 days 01:36:02.725000,NOR,1,88.854,26.0,2.0,,,False,HARD,15.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.063,-0.071,3.447,4.036,-0.581,-0.65,90.301
+0 days 01:37:31.193000,NOR,1,88.468,27.0,2.0,,,False,HARD,16.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.449,-0.505,3.061,3.584,-0.96,-1.073,89.973
+0 days 01:38:59.842000,NOR,1,88.649,28.0,2.0,,,False,HARD,17.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.268,-0.301,3.242,3.796,-0.689,-0.771,90.212
+0 days 01:40:28.265000,NOR,1,88.423,29.0,2.0,,,False,HARD,18.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.494,-0.556,3.016,3.531,-0.857,-0.96,90.044
+0 days 01:41:56.660000,NOR,1,88.395,30.0,2.0,,,False,HARD,19.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-0.522,-0.587,2.988,3.499,-0.888,-0.995,90.074
+0 days 01:43:24.971000,NOR,1,88.311,31.0,2.0,,,False,HARD,20.0,True,McLaren,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-0.606,-0.682,2.904,3.4,-0.635,-0.714,90.048
+0 days 01:44:52.642000,NOR,1,87.671,32.0,2.0,,,False,HARD,21.0,True,McLaren,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.246,-1.401,2.264,2.651,-1.248,-1.404,89.466
+0 days 01:46:20.259000,NOR,1,87.617,33.0,2.0,,,False,HARD,22.0,True,McLaren,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.3,-1.462,2.21,2.588,-0.991,-1.118,89.47
+0 days 01:47:47.811000,NOR,1,87.552,34.0,2.0,,,False,HARD,23.0,True,McLaren,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-1.365,-1.535,2.145,2.512,-1.159,-1.306,89.463
+0 days 01:49:15.287000,NOR,1,87.476,35.0,2.0,,,True,HARD,24.0,True,McLaren,1,2.0,True,22,Qatar Grand Prix,True,C1,True,-1.441,-1.621,2.069,2.423,-0.76,-0.861,89.444
+0 days 01:50:42.775000,NOR,1,87.488,36.0,2.0,,,False,HARD,25.0,True,McLaren,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.429,-1.607,2.081,2.437,-0.804,-0.911,89.514
+0 days 01:52:10.503000,NOR,1,87.728,37.0,2.0,,,False,HARD,26.0,True,McLaren,1,1.0,True,22,Qatar Grand Prix,True,C1,True,-1.189,-1.337,2.321,2.718,-0.717,-0.811,89.812
+0 days 01:53:43.306000,NOR,1,92.803,38.0,2.0,,0 days 01:53:39.255000,False,HARD,27.0,True,McLaren,1,2.0,False,22,Qatar Grand Prix,True,C1,False,3.886,4.37,7.396,8.66,4.35,4.918,94.945
+0 days 01:55:31.528000,NOR,1,108.222,39.0,3.0,0 days 01:54:07.216000,,False,MEDIUM,1.0,True,McLaren,1,5.0,False,22,Qatar Grand Prix,True,C2,False,19.305,21.711,22.815,26.713,20.276,23.055,110.422
+0 days 01:56:57.890000,NOR,1,86.362,40.0,3.0,,,True,MEDIUM,2.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.555,-2.873,0.955,1.118,-1.646,-1.87,88.62
+0 days 01:58:24.061000,NOR,1,86.171,41.0,3.0,,,True,MEDIUM,3.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.746,-3.088,0.764,0.895,-1.78,-2.024,88.487
+0 days 01:59:50.302000,NOR,1,86.241,42.0,3.0,,,False,MEDIUM,4.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.676,-3.01,0.834,0.977,-2.095,-2.372,88.615
+0 days 02:01:16.867000,NOR,1,86.565,43.0,3.0,,,False,MEDIUM,5.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.352,-2.645,1.158,1.356,-1.439,-1.635,88.997
+0 days 02:02:43.465000,NOR,1,86.598,44.0,3.0,,,False,MEDIUM,6.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.319,-2.608,1.191,1.394,-1.496,-1.698,89.087
+0 days 02:04:10.998000,NOR,1,87.533,45.0,3.0,,,False,MEDIUM,7.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.384,-1.557,2.126,2.489,-0.38,-0.432,90.08
+0 days 02:05:38.622000,NOR,1,87.624,46.0,3.0,,,False,MEDIUM,8.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.293,-1.454,2.217,2.596,-0.125,-0.142,90.229
+0 days 02:07:06.215000,NOR,1,87.593,47.0,3.0,,,False,MEDIUM,9.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.324,-1.489,2.186,2.56,-0.659,-0.747,90.256
+0 days 02:08:33.398000,NOR,1,87.183,48.0,3.0,,,False,MEDIUM,10.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.734,-1.95,1.776,2.079,-0.41,-0.468,89.904
+0 days 02:10:00.746000,NOR,1,87.348,49.0,3.0,,,False,MEDIUM,11.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.569,-1.765,1.941,2.273,-0.704,-0.8,90.127
+0 days 02:11:27.732000,NOR,1,86.986,50.0,3.0,,,False,MEDIUM,12.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.931,-2.172,1.579,1.849,-1.173,-1.331,89.823
+0 days 02:12:55.185000,NOR,1,87.453,51.0,3.0,,,False,MEDIUM,13.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.464,-1.646,2.046,2.396,-0.556,-0.632,90.348
+0 days 02:14:22.314000,NOR,1,87.129,52.0,3.0,,,False,MEDIUM,14.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.788,-2.011,1.722,2.016,-0.706,-0.804,90.082
+0 days 02:15:49.575000,NOR,1,87.261,53.0,3.0,,,False,MEDIUM,15.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-1.656,-1.862,1.854,2.171,-0.8,-0.908,90.272
+0 days 02:17:16.380000,NOR,1,86.805,54.0,3.0,,,False,MEDIUM,16.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.112,-2.375,1.398,1.637,-1.214,-1.379,89.873
+0 days 02:18:43.262000,NOR,1,86.882,55.0,3.0,,,False,MEDIUM,17.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.035,-2.289,1.475,1.727,-1.116,-1.268,90.008
+0 days 02:20:10.036000,NOR,1,86.774,56.0,3.0,,,False,MEDIUM,18.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.143,-2.41,1.367,1.601,-0.59,-0.675,89.958
+0 days 02:21:36.773000,NOR,1,86.737,57.0,3.0,,,False,MEDIUM,19.0,True,McLaren,1,5.0,True,22,Qatar Grand Prix,True,C2,True,-2.18,-2.452,1.33,1.557,-0.232,-0.267,89.979
+0 days 00:58:32.667000,HAM,44,93.234,1.0,1.0,,,False,MEDIUM,1.0,True,Ferrari,1,7.0,False,22,Qatar Grand Prix,True,C2,False,4.317,4.855,7.827,9.164,-3.284,-3.402,93.234
+0 days 01:00:02.256000,HAM,44,89.589,2.0,1.0,,,True,MEDIUM,2.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.672,0.756,4.182,4.897,-1.399,-1.538,89.647
+0 days 01:01:31.478000,HAM,44,89.222,3.0,1.0,,,True,MEDIUM,3.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.305,0.343,3.815,4.467,-1.238,-1.369,89.338
+0 days 01:03:00.404000,HAM,44,88.926,4.0,1.0,,,True,MEDIUM,4.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.009,0.01,3.519,4.12,-1.378,-1.526,89.1
+0 days 01:04:29.404000,HAM,44,89.0,5.0,1.0,,,False,MEDIUM,5.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.083,0.093,3.593,4.207,-1.409,-1.558,89.232
+0 days 01:05:58.560000,HAM,44,89.156,6.0,1.0,,,False,MEDIUM,6.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.239,0.269,3.749,4.39,-1.436,-1.585,89.445
+0 days 01:07:28.231000,HAM,44,89.671,7.0,1.0,,,False,MEDIUM,7.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.754,0.848,4.264,4.993,-0.815,-0.901,90.018
+0 days 01:08:57.837000,HAM,44,89.606,8.0,1.0,,,False,MEDIUM,8.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.689,0.775,4.199,4.916,-0.951,-1.05,90.011
+0 days 01:10:27.724000,HAM,44,89.887,9.0,1.0,,,False,MEDIUM,9.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.97,1.091,4.48,5.245,-0.592,-0.654,90.35
+0 days 01:11:57.328000,HAM,44,89.604,10.0,1.0,,,False,MEDIUM,10.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C2,True,0.687,0.773,4.197,4.914,-0.664,-0.736,90.125
+0 days 01:13:41.085000,HAM,44,103.757,11.0,1.0,,,False,MEDIUM,11.0,True,Ferrari,167,7.0,False,22,Qatar Grand Prix,True,C2,False,14.84,16.69,18.35,21.485,2.159,2.125,104.336
+0 days 01:15:11.582000,HAM,44,90.497,12.0,1.0,,,False,MEDIUM,12.0,True,Ferrari,1,2.0,True,22,Qatar Grand Prix,True,C2,True,1.58,1.777,5.09,5.96,-0.075,-0.083,91.134
+0 days 01:16:40.776000,HAM,44,89.194,13.0,1.0,,,False,MEDIUM,13.0,True,Ferrari,1,3.0,True,22,Qatar Grand Prix,True,C2,True,0.277,0.312,3.787,4.434,-0.416,-0.464,89.889
+0 days 01:18:09.774000,HAM,44,88.998,14.0,1.0,,,False,MEDIUM,14.0,True,Ferrari,1,3.0,True,22,Qatar Grand Prix,True,C2,True,0.081,0.091,3.591,4.205,-0.695,-0.775,89.751
+0 days 01:19:38.629000,HAM,44,88.855,15.0,1.0,,,True,MEDIUM,15.0,True,Ferrari,1,2.0,True,22,Qatar Grand Prix,True,C2,True,-0.062,-0.07,3.448,4.037,-0.889,-0.991,89.666
+0 days 01:21:11.955000,HAM,44,93.326,16.0,1.0,,0 days 01:21:07.939000,False,MEDIUM,16.0,True,Ferrari,1,3.0,False,22,Qatar Grand Prix,True,C2,False,4.409,4.959,7.919,9.272,2.869,3.172,94.194
+0 days 01:23:02.480000,HAM,44,110.525,17.0,2.0,0 days 01:21:36.179000,,False,HARD,1.0,True,Ferrari,1,7.0,False,22,Qatar Grand Prix,True,C1,False,21.608,24.301,25.118,29.41,20.985,23.436,111.451
+0 days 01:24:30.240000,HAM,44,87.76,18.0,2.0,,,True,HARD,2.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.157,-1.301,2.353,2.755,-1.582,-1.771,88.744
+0 days 01:25:58.027000,HAM,44,87.787,19.0,2.0,,,False,HARD,3.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.13,-1.271,2.38,2.787,-1.711,-1.912,88.829
+0 days 01:27:25.833000,HAM,44,87.806,20.0,2.0,,,False,HARD,4.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.111,-1.249,2.399,2.809,-1.676,-1.873,88.906
+0 days 01:28:53.817000,HAM,44,87.984,21.0,2.0,,,False,HARD,5.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-0.933,-1.049,2.577,3.017,-1.386,-1.551,89.142
+0 days 01:30:22.952000,HAM,44,89.135,22.0,2.0,,,False,HARD,6.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,0.218,0.245,3.728,4.365,-0.357,-0.399,90.351
+0 days 01:31:51.767000,HAM,44,88.815,23.0,2.0,,,False,HARD,7.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.102,-0.115,3.408,3.99,-0.626,-0.7,90.089
+0 days 01:33:19.944000,HAM,44,88.177,24.0,2.0,,,False,HARD,8.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.74,-0.832,2.77,3.243,-1.215,-1.359,89.509
+0 days 01:34:47.912000,HAM,44,87.968,25.0,2.0,,,False,HARD,9.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.949,-1.067,2.561,2.999,-1.552,-1.734,89.357
+0 days 01:36:15.877000,HAM,44,87.965,26.0,2.0,,,False,HARD,10.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.952,-1.071,2.558,2.995,-1.47,-1.644,89.412
+0 days 01:37:43.998000,HAM,44,88.121,27.0,2.0,,,False,HARD,11.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.796,-0.895,2.714,3.178,-1.307,-1.462,89.626
+0 days 01:39:12.455000,HAM,44,88.457,28.0,2.0,,,False,HARD,12.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.46,-0.517,3.05,3.571,-0.881,-0.986,90.02
+0 days 01:40:40.589000,HAM,44,88.134,29.0,2.0,,,False,HARD,13.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.783,-0.881,2.727,3.193,-1.146,-1.284,89.755
+0 days 01:42:08.203000,HAM,44,87.614,30.0,2.0,,,True,HARD,14.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.303,-1.465,2.207,2.584,-1.669,-1.869,89.293
+0 days 01:43:36.351000,HAM,44,88.148,31.0,2.0,,,False,HARD,15.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-0.769,-0.865,2.741,3.209,-0.798,-0.897,89.885
+0 days 01:45:04.056000,HAM,44,87.705,32.0,2.0,,,False,HARD,16.0,True,Ferrari,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-1.212,-1.363,2.298,2.691,-1.214,-1.365,89.5
+0 days 01:46:31.958000,HAM,44,87.902,33.0,2.0,,,False,HARD,17.0,True,Ferrari,1,5.0,True,22,Qatar Grand Prix,True,C1,True,-1.015,-1.142,2.495,2.921,-0.706,-0.797,89.755
+0 days 01:47:59.809000,HAM,44,87.851,34.0,2.0,,,False,HARD,18.0,True,Ferrari,1,4.0,True,22,Qatar Grand Prix,True,C1,True,-1.066,-1.199,2.444,2.862,-0.86,-0.969,89.762
+0 days 01:49:27.669000,HAM,44,87.86,35.0,2.0,,,False,HARD,19.0,True,Ferrari,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-1.057,-1.189,2.453,2.872,-0.376,-0.426,89.828
+0 days 01:50:55.774000,HAM,44,88.105,36.0,2.0,,,False,HARD,20.0,True,Ferrari,1,3.0,True,22,Qatar Grand Prix,True,C1,True,-0.812,-0.913,2.698,3.159,-0.187,-0.212,90.131
+0 days 01:52:29.055000,HAM,44,93.281,37.0,2.0,,0 days 01:52:25.024000,False,HARD,21.0,True,Ferrari,1,5.0,False,22,Qatar Grand Prix,True,C1,False,4.364,4.908,7.874,9.219,4.836,5.468,95.365
+0 days 01:54:19.338000,HAM,44,110.283,38.0,3.0,0 days 01:52:53.334000,,False,HARD,1.0,True,Ferrari,1,6.0,False,22,Qatar Grand Prix,True,C1,False,21.366,24.029,24.876,29.126,21.83,24.68,112.425
+0 days 01:55:46.126000,HAM,44,86.788,39.0,3.0,,,True,HARD,2.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-2.129,-2.394,1.381,1.617,-1.158,-1.317,88.988
+0 days 01:57:13.228000,HAM,44,87.102,40.0,3.0,,,False,HARD,3.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.815,-2.041,1.695,1.985,-0.906,-1.029,89.36
+0 days 01:58:40.050000,HAM,44,86.822,41.0,3.0,,,False,HARD,4.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-2.095,-2.356,1.415,1.657,-1.129,-1.284,89.138
+0 days 02:00:06.743000,HAM,44,86.693,42.0,3.0,,,True,HARD,5.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-2.224,-2.501,1.286,1.506,-1.643,-1.86,89.067
+0 days 02:01:33.732000,HAM,44,86.989,43.0,3.0,,,False,HARD,6.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.928,-2.168,1.582,1.852,-1.015,-1.153,89.421
+0 days 02:03:00.727000,HAM,44,86.995,44.0,3.0,,,False,HARD,7.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.922,-2.162,1.588,1.859,-1.099,-1.248,89.484
+0 days 02:04:27.838000,HAM,44,87.111,45.0,3.0,,,False,HARD,8.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.806,-2.031,1.704,1.995,-0.802,-0.912,89.658
+0 days 02:05:55.080000,HAM,44,87.242,46.0,3.0,,,False,HARD,9.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.675,-1.884,1.835,2.149,-0.507,-0.578,89.847
+0 days 02:07:22.461000,HAM,44,87.381,47.0,3.0,,,False,HARD,10.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.536,-1.727,1.974,2.311,-0.871,-0.987,90.044
+0 days 02:08:50.015000,HAM,44,87.554,48.0,3.0,,,False,HARD,11.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.363,-1.533,2.147,2.514,-0.039,-0.045,90.275
+0 days 02:10:17.345000,HAM,44,87.33,49.0,3.0,,,False,HARD,12.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.587,-1.785,1.923,2.252,-0.722,-0.82,90.109
+0 days 02:11:44.746000,HAM,44,87.401,50.0,3.0,,,False,HARD,13.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.516,-1.705,1.994,2.335,-0.758,-0.86,90.238
+0 days 02:13:11.907000,HAM,44,87.161,51.0,3.0,,,False,HARD,14.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.756,-1.975,1.754,2.054,-0.848,-0.964,90.056
+0 days 02:14:39.073000,HAM,44,87.166,52.0,3.0,,,False,HARD,15.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.751,-1.969,1.759,2.06,-0.669,-0.762,90.119
+0 days 02:16:06.272000,HAM,44,87.199,53.0,3.0,,,False,HARD,16.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.718,-1.932,1.792,2.098,-0.862,-0.979,90.21
+0 days 02:17:33.337000,HAM,44,87.065,54.0,3.0,,,False,HARD,17.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.852,-2.083,1.658,1.941,-0.954,-1.084,90.133
+0 days 02:19:00.667000,HAM,44,87.33,55.0,3.0,,,False,HARD,18.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.587,-1.785,1.923,2.252,-0.668,-0.759,90.456
+0 days 02:20:27.875000,HAM,44,87.208,56.0,3.0,,,False,HARD,19.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.709,-1.922,1.801,2.109,-0.156,-0.179,90.392
+0 days 02:21:55.160000,HAM,44,87.285,57.0,3.0,,,False,HARD,20.0,True,Ferrari,1,6.0,True,22,Qatar Grand Prix,True,C1,True,-1.632,-1.835,1.878,2.199,0.316,0.363,90.527
+0 days 00:58:33.599000,LEC,16,94.166,1.0,1.0,,,False,MEDIUM,1.0,True,Ferrari,1,8.0,False,22,Qatar Grand Prix,True,C2,False,5.249,5.903,8.759,10.256,-2.352,-2.437,94.166
+0 days 01:00:03.380000,LEC,16,89.781,2.0,1.0,,,True,MEDIUM,2.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,0.864,0.972,4.374,5.121,-1.207,-1.327,89.839
+0 days 01:01:32.460000,LEC,16,89.08,3.0,1.0,,,True,MEDIUM,3.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,0.163,0.183,3.673,4.301,-1.38,-1.526,89.196
+0 days 01:03:01.192000,LEC,16,88.732,4.0,1.0,,,True,MEDIUM,4.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,-0.185,-0.208,3.325,3.893,-1.572,-1.741,88.906
+0 days 01:04:30.397000,LEC,16,89.205,5.0,1.0,,,False,MEDIUM,5.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,0.288,0.324,3.798,4.447,-1.204,-1.332,89.437
+0 days 01:05:59.527000,LEC,16,89.13,6.0,1.0,,,False,MEDIUM,6.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,0.213,0.24,3.723,4.359,-1.462,-1.614,89.419
+0 days 01:07:28.975000,LEC,16,89.448,7.0,1.0,,,False,MEDIUM,7.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,0.531,0.597,4.041,4.731,-1.038,-1.147,89.795
+0 days 01:08:58.777000,LEC,16,89.802,8.0,1.0,,,False,MEDIUM,8.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,0.885,0.995,4.395,5.146,-0.755,-0.834,90.207
+0 days 01:10:28.428000,LEC,16,89.651,9.0,1.0,,,False,MEDIUM,9.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,0.734,0.825,4.244,4.969,-0.828,-0.915,90.114
+0 days 01:11:58.014000,LEC,16,89.586,10.0,1.0,,,False,MEDIUM,10.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C2,True,0.669,0.752,4.179,4.893,-0.682,-0.756,90.107
+0 days 01:13:41.565000,LEC,16,103.551,11.0,1.0,,,False,MEDIUM,11.0,True,Ferrari,167,8.0,False,22,Qatar Grand Prix,True,C2,False,14.634,16.458,18.144,21.244,1.953,1.922,104.13
+0 days 01:15:10.068000,LEC,16,88.503,12.0,1.0,,,True,MEDIUM,12.0,True,Ferrari,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.414,-0.466,3.096,3.625,-2.069,-2.284,89.14
+0 days 01:16:38.946000,LEC,16,88.878,13.0,1.0,,,False,MEDIUM,13.0,True,Ferrari,1,1.0,True,22,Qatar Grand Prix,True,C2,True,-0.039,-0.044,3.471,4.064,-0.732,-0.817,89.573
+0 days 01:18:08.639000,LEC,16,89.693,14.0,1.0,,,False,MEDIUM,14.0,True,Ferrari,1,2.0,True,22,Qatar Grand Prix,True,C2,True,0.776,0.873,4.286,5.018,0.0,0.0,90.446
+0 days 01:19:41.887000,LEC,16,93.248,15.0,1.0,,0 days 01:19:37.899000,False,MEDIUM,15.0,True,Ferrari,1,3.0,False,22,Qatar Grand Prix,True,C2,False,4.331,4.871,7.841,9.181,3.504,3.904,94.059
+0 days 01:21:43.075000,LEC,16,121.188,16.0,2.0,0 days 01:20:16.053000,,False,HARD,1.0,True,Ferrari,1,11.0,False,22,Qatar Grand Prix,True,C1,False,32.271,36.293,35.781,41.895,30.731,33.973,122.056
+0 days 01:23:11.415000,LEC,16,88.34,17.0,2.0,,,True,HARD,2.0,True,Ferrari,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.577,-0.649,2.933,3.434,-1.2,-1.34,89.266
+0 days 01:24:40.006000,LEC,16,88.591,18.0,2.0,,,False,HARD,3.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.326,-0.367,3.184,3.728,-0.751,-0.841,89.575
+0 days 01:26:07.706000,LEC,16,87.7,19.0,2.0,,,True,HARD,4.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-1.217,-1.369,2.293,2.685,-1.798,-2.009,88.742
+0 days 01:27:35.511000,LEC,16,87.805,20.0,2.0,,,False,HARD,5.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-1.112,-1.251,2.398,2.808,-1.677,-1.874,88.905
+0 days 01:29:03.446000,LEC,16,87.935,21.0,2.0,,,False,HARD,6.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.982,-1.104,2.528,2.96,-1.435,-1.606,89.093
+0 days 01:30:31.549000,LEC,16,88.103,22.0,2.0,,,False,HARD,7.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.814,-0.915,2.696,3.157,-1.389,-1.552,89.319
+0 days 01:31:59.740000,LEC,16,88.191,23.0,2.0,,,False,HARD,8.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.726,-0.816,2.784,3.26,-1.25,-1.398,89.465
+0 days 01:33:27.997000,LEC,16,88.257,24.0,2.0,,,False,HARD,9.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.66,-0.742,2.85,3.337,-1.135,-1.27,89.589
+0 days 01:34:56.174000,LEC,16,88.177,25.0,2.0,,,False,HARD,10.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.74,-0.832,2.77,3.243,-1.343,-1.5,89.566
+0 days 01:36:24.627000,LEC,16,88.453,26.0,2.0,,,False,HARD,11.0,True,Ferrari,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.464,-0.522,3.046,3.566,-0.982,-1.098,89.9
+0 days 01:37:53.236000,LEC,16,88.609,27.0,2.0,,,False,HARD,12.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.308,-0.346,3.202,3.749,-0.819,-0.916,90.114
+0 days 01:39:21.973000,LEC,16,88.737,28.0,2.0,,,False,HARD,13.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.18,-0.202,3.33,3.899,-0.601,-0.673,90.3
+0 days 01:40:50.002000,LEC,16,88.029,29.0,2.0,,,False,HARD,14.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.888,-0.999,2.622,3.07,-1.251,-1.401,89.65
+0 days 01:42:22.741000,LEC,16,92.739,30.0,2.0,,0 days 01:42:18.746000,False,HARD,15.0,True,Ferrari,1,8.0,False,22,Qatar Grand Prix,True,C1,False,3.822,4.298,7.332,8.585,3.456,3.871,94.418
+0 days 01:44:12.292000,LEC,16,109.551,31.0,3.0,0 days 01:42:47.230000,,False,HARD,1.0,True,Ferrari,1,10.0,False,22,Qatar Grand Prix,True,C1,False,20.634,23.206,24.144,28.269,20.605,23.166,111.288
+0 days 01:45:40.923000,LEC,16,88.631,32.0,3.0,,,False,HARD,2.0,True,Ferrari,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.286,-0.322,3.224,3.775,-0.288,-0.324,90.426
+0 days 01:47:08.247000,LEC,16,87.324,33.0,3.0,,,True,HARD,3.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.593,-1.792,1.917,2.245,-1.284,-1.449,89.177
+0 days 01:48:35.249000,LEC,16,87.002,34.0,3.0,,,True,HARD,4.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.915,-2.154,1.595,1.868,-1.709,-1.926,88.913
+0 days 01:50:02.324000,LEC,16,87.075,35.0,3.0,,,False,HARD,5.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.842,-2.072,1.668,1.953,-1.161,-1.316,89.043
+0 days 01:51:29.309000,LEC,16,86.985,36.0,3.0,,,True,HARD,6.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.932,-2.173,1.578,1.848,-1.307,-1.48,89.011
+0 days 01:52:56.537000,LEC,16,87.228,37.0,3.0,,,False,HARD,7.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.689,-1.9,1.821,2.132,-1.217,-1.376,89.312
+0 days 01:54:23.784000,LEC,16,87.247,38.0,3.0,,,False,HARD,8.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.67,-1.878,1.84,2.154,-1.206,-1.363,89.389
+0 days 01:55:50.655000,LEC,16,86.871,39.0,3.0,,,True,HARD,9.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.046,-2.301,1.464,1.714,-1.075,-1.222,89.071
+0 days 01:57:17.519000,LEC,16,86.864,40.0,3.0,,,True,HARD,10.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.053,-2.309,1.457,1.706,-1.144,-1.3,89.122
+0 days 01:58:44.488000,LEC,16,86.969,41.0,3.0,,,False,HARD,11.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.948,-2.191,1.562,1.829,-0.982,-1.117,89.285
+0 days 02:00:11.359000,LEC,16,86.871,42.0,3.0,,,False,HARD,12.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.046,-2.301,1.464,1.714,-1.465,-1.658,89.245
+0 days 02:01:38.694000,LEC,16,87.335,43.0,3.0,,,False,HARD,13.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.582,-1.779,1.928,2.257,-0.669,-0.76,89.767
+0 days 02:03:05.696000,LEC,16,87.002,44.0,3.0,,,False,HARD,14.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.915,-2.154,1.595,1.868,-1.092,-1.24,89.491
+0 days 02:04:32.468000,LEC,16,86.772,45.0,3.0,,,True,HARD,15.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.145,-2.412,1.365,1.598,-1.141,-1.298,89.319
+0 days 02:05:59.545000,LEC,16,87.077,46.0,3.0,,,False,HARD,16.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.84,-2.069,1.67,1.955,-0.672,-0.766,89.682
+0 days 02:07:26.748000,LEC,16,87.203,47.0,3.0,,,False,HARD,17.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.714,-1.928,1.796,2.103,-1.049,-1.189,89.866
+0 days 02:08:53.809000,LEC,16,87.061,48.0,3.0,,,False,HARD,18.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.856,-2.087,1.654,1.937,-0.532,-0.607,89.782
+0 days 02:10:20.725000,LEC,16,86.916,49.0,3.0,,,False,HARD,19.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.001,-2.25,1.509,1.767,-1.136,-1.29,89.695
+0 days 02:11:47.618000,LEC,16,86.893,50.0,3.0,,,False,HARD,20.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.024,-2.276,1.486,1.74,-1.266,-1.436,89.73
+0 days 02:13:14.294000,LEC,16,86.676,51.0,3.0,,,True,HARD,21.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.241,-2.52,1.269,1.486,-1.333,-1.515,89.571
+0 days 02:14:40.765000,LEC,16,86.471,52.0,3.0,,,True,HARD,22.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.446,-2.751,1.064,1.246,-1.364,-1.553,89.424
+0 days 02:16:07.278000,LEC,16,86.513,53.0,3.0,,,False,HARD,23.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.404,-2.704,1.106,1.295,-1.548,-1.758,89.524
+0 days 02:17:34.093000,LEC,16,86.815,54.0,3.0,,,False,HARD,24.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-2.102,-2.364,1.408,1.649,-1.204,-1.368,89.883
+0 days 02:19:01.122000,LEC,16,87.029,55.0,3.0,,,False,HARD,25.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.888,-2.123,1.622,1.899,-0.969,-1.101,90.155
+0 days 02:20:28.442000,LEC,16,87.32,56.0,3.0,,,False,HARD,26.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.597,-1.796,1.913,2.24,-0.044,-0.05,90.504
+0 days 02:21:55.643000,LEC,16,87.201,57.0,3.0,,,False,HARD,27.0,True,Ferrari,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-1.716,-1.93,1.794,2.101,0.232,0.267,90.443
+0 days 00:58:30.796000,HAD,6,91.363,1.0,1.0,,,False,MEDIUM,1.0,True,Red Bull Racing,1,4.0,False,22,Qatar Grand Prix,True,C2,False,2.446,2.751,5.956,6.974,-5.155,-5.341,91.363
+0 days 00:59:59.961000,HAD,6,89.165,2.0,1.0,,,True,MEDIUM,2.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,0.248,0.279,3.758,4.4,-1.823,-2.004,89.223
+0 days 01:01:28.595000,HAD,6,88.634,3.0,1.0,,,True,MEDIUM,3.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,-0.283,-0.318,3.227,3.778,-1.826,-2.019,88.75
+0 days 01:02:57.577000,HAD,6,88.982,4.0,1.0,,,False,MEDIUM,4.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,0.065,0.073,3.575,4.186,-1.322,-1.464,89.156
+0 days 01:04:26.712000,HAD,6,89.135,5.0,1.0,,,False,MEDIUM,5.0,True,Red Bull Racing,1,4.0,True,22,Qatar Grand Prix,True,C2,True,0.218,0.245,3.728,4.365,-1.274,-1.409,89.367
+0 days 01:05:57.363000,HAD,6,90.651,6.0,1.0,,,False,MEDIUM,6.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,1.734,1.95,5.244,6.14,0.059,0.065,90.94
+0 days 01:07:27.047000,HAD,6,89.684,7.0,1.0,,,False,MEDIUM,7.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,0.767,0.863,4.277,5.008,-0.802,-0.886,90.031
+0 days 01:08:56.642000,HAD,6,89.595,8.0,1.0,,,False,MEDIUM,8.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,0.678,0.763,4.188,4.904,-0.962,-1.062,90.0
+0 days 01:10:26.257000,HAD,6,89.615,9.0,1.0,,,False,MEDIUM,9.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,0.698,0.785,4.208,4.927,-0.864,-0.955,90.078
+0 days 01:11:56.005000,HAD,6,89.748,10.0,1.0,,,False,MEDIUM,10.0,True,Red Bull Racing,1,5.0,True,22,Qatar Grand Prix,True,C2,True,0.831,0.935,4.341,5.083,-0.52,-0.576,90.269
+0 days 01:13:40.078000,HAD,6,104.073,11.0,1.0,,0 days 01:13:35.969000,False,MEDIUM,11.0,True,Red Bull Racing,167,6.0,False,22,Qatar Grand Prix,True,C2,False,15.156,17.045,18.666,21.855,2.475,2.436,104.652
+0 days 01:15:43.964000,HAD,6,123.886,12.0,2.0,0 days 01:14:16.698000,,False,HARD,1.0,True,Red Bull Racing,71,15.0,False,22,Qatar Grand Prix,True,C1,False,34.969,39.328,38.479,45.054,33.314,36.782,124.523
+0 days 01:17:11.171000,HAD,6,87.207,13.0,2.0,,,True,HARD,2.0,True,Red Bull Racing,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.71,-1.923,1.8,2.108,-2.403,-2.682,87.902
+0 days 01:18:40.091000,HAD,6,88.92,14.0,2.0,,,False,HARD,3.0,True,Red Bull Racing,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.003,0.003,3.513,4.113,-0.773,-0.862,89.673
+0 days 01:20:07.926000,HAD,6,87.835,15.0,2.0,,,False,HARD,4.0,True,Red Bull Racing,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-1.082,-1.217,2.428,2.843,-1.909,-2.127,88.646
+0 days 01:21:37.588000,HAD,6,89.662,16.0,2.0,,,False,HARD,5.0,True,Red Bull Racing,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.745,0.838,4.255,4.982,-0.795,-0.879,90.53
+0 days 01:23:05.706000,HAD,6,88.118,17.0,2.0,,,False,HARD,6.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.799,-0.899,2.711,3.174,-1.422,-1.588,89.044
+0 days 01:24:33.660000,HAD,6,87.954,18.0,2.0,,,False,HARD,7.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.963,-1.083,2.547,2.982,-1.388,-1.554,88.938
+0 days 01:26:01.817000,HAD,6,88.157,19.0,2.0,,,False,HARD,8.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.76,-0.855,2.75,3.22,-1.341,-1.498,89.199
+0 days 01:27:30.070000,HAD,6,88.253,20.0,2.0,,,False,HARD,9.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.664,-0.747,2.846,3.332,-1.229,-1.373,89.353
+0 days 01:28:58.433000,HAD,6,88.363,21.0,2.0,,,False,HARD,10.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.554,-0.623,2.956,3.461,-1.007,-1.127,89.521
+0 days 01:30:27.241000,HAD,6,88.808,22.0,2.0,,,False,HARD,11.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.109,-0.123,3.401,3.982,-0.684,-0.764,90.024
+0 days 01:31:56.028000,HAD,6,88.787,23.0,2.0,,,False,HARD,12.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.13,-0.146,3.38,3.958,-0.654,-0.731,90.061
+0 days 01:33:24.793000,HAD,6,88.765,24.0,2.0,,,False,HARD,13.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-0.152,-0.171,3.358,3.932,-0.627,-0.701,90.097
+0 days 01:34:53.711000,HAD,6,88.918,25.0,2.0,,,False,HARD,14.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,0.001,0.001,3.511,4.111,-0.602,-0.672,90.307
+0 days 01:36:22.912000,HAD,6,89.201,26.0,2.0,,,False,HARD,15.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,0.284,0.319,3.794,4.442,-0.234,-0.262,90.648
+0 days 01:37:52.352000,HAD,6,89.44,27.0,2.0,,,False,HARD,16.0,True,Red Bull Racing,1,7.0,True,22,Qatar Grand Prix,True,C1,True,0.523,0.588,4.033,4.722,0.012,0.013,90.945
+0 days 01:39:20.680000,HAD,6,88.328,28.0,2.0,,,False,HARD,17.0,True,Red Bull Racing,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-0.589,-0.662,2.921,3.42,-1.01,-1.131,89.891
+0 days 01:40:48.764000,HAD,6,88.084,29.0,2.0,,,False,HARD,18.0,True,Red Bull Racing,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-0.833,-0.937,2.677,3.134,-1.196,-1.34,89.705
+0 days 01:42:16.801000,HAD,6,88.037,30.0,2.0,,,False,HARD,19.0,True,Red Bull Racing,1,7.0,True,22,Qatar Grand Prix,True,C1,True,-0.88,-0.99,2.63,3.079,-1.246,-1.396,89.716
+0 days 01:43:50.148000,HAD,6,93.347,31.0,2.0,,0 days 01:43:46.150000,False,HARD,20.0,True,Red Bull Racing,1,7.0,False,22,Qatar Grand Prix,True,C1,False,4.43,4.982,7.94,9.297,4.401,4.948,95.084
+0 days 01:45:42.865000,HAD,6,112.717,32.0,3.0,0 days 01:44:17.281000,,False,HARD,1.0,True,Red Bull Racing,1,9.0,False,22,Qatar Grand Prix,True,C1,False,23.8,26.767,27.31,31.976,23.798,26.764,114.512
+0 days 01:47:10.333000,HAD,6,87.468,33.0,3.0,,,False,HARD,2.0,True,Red Bull Racing,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-1.449,-1.63,2.061,2.413,-1.14,-1.287,89.321
+0 days 01:48:36.956000,HAD,6,86.623,34.0,3.0,,,True,HARD,3.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.294,-2.58,1.216,1.424,-2.088,-2.354,88.534
+0 days 01:50:03.888000,HAD,6,86.932,35.0,3.0,,,False,HARD,4.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.985,-2.232,1.525,1.786,-1.304,-1.478,88.9
+0 days 01:51:30.808000,HAD,6,86.92,36.0,3.0,,,False,HARD,5.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.997,-2.246,1.513,1.772,-1.372,-1.554,88.946
+0 days 01:52:57.915000,HAD,6,87.107,37.0,3.0,,,False,HARD,6.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.81,-2.036,1.7,1.99,-1.338,-1.513,89.191
+0 days 01:54:25.581000,HAD,6,87.666,38.0,3.0,,,False,HARD,7.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.251,-1.407,2.259,2.645,-0.787,-0.89,89.808
+0 days 01:55:52.468000,HAD,6,86.887,39.0,3.0,,,False,HARD,8.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.03,-2.283,1.48,1.733,-1.059,-1.204,89.087
+0 days 01:57:19.457000,HAD,6,86.989,40.0,3.0,,,False,HARD,9.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.928,-2.168,1.582,1.852,-1.019,-1.158,89.247
+0 days 01:58:46.749000,HAD,6,87.292,41.0,3.0,,,False,HARD,10.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.625,-1.828,1.885,2.207,-0.659,-0.749,89.608
+0 days 02:00:13.718000,HAD,6,86.969,42.0,3.0,,,False,HARD,11.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.948,-2.191,1.562,1.829,-1.367,-1.548,89.343
+0 days 02:01:40.915000,HAD,6,87.197,43.0,3.0,,,False,HARD,12.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.72,-1.934,1.79,2.096,-0.807,-0.917,89.629
+0 days 02:03:08.154000,HAD,6,87.239,44.0,3.0,,,False,HARD,13.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.678,-1.887,1.832,2.145,-0.855,-0.971,89.728
+0 days 02:04:35.126000,HAD,6,86.972,45.0,3.0,,,False,HARD,14.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.945,-2.187,1.565,1.832,-0.941,-1.07,89.519
+0 days 02:06:02.225000,HAD,6,87.099,46.0,3.0,,,False,HARD,15.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.818,-2.045,1.692,1.981,-0.65,-0.741,89.704
+0 days 02:07:29.450000,HAD,6,87.225,47.0,3.0,,,False,HARD,16.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.692,-1.903,1.818,2.129,-1.027,-1.164,89.888
+0 days 02:08:56.846000,HAD,6,87.396,48.0,3.0,,,False,HARD,17.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.521,-1.711,1.989,2.329,-0.197,-0.225,90.117
+0 days 02:10:23.987000,HAD,6,87.141,49.0,3.0,,,False,HARD,18.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-1.776,-1.997,1.734,2.03,-0.911,-1.035,89.92
+0 days 02:11:50.790000,HAD,6,86.803,50.0,3.0,,,False,HARD,19.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.114,-2.377,1.396,1.635,-1.356,-1.538,89.64
+0 days 02:13:17.405000,HAD,6,86.615,51.0,3.0,,,True,HARD,20.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.302,-2.589,1.208,1.414,-1.394,-1.584,89.51
+0 days 02:14:44.078000,HAD,6,86.673,52.0,3.0,,,False,HARD,21.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.244,-2.524,1.266,1.482,-1.162,-1.323,89.626
+0 days 02:16:10.484000,HAD,6,86.406,53.0,3.0,,,True,HARD,22.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.511,-2.824,0.999,1.17,-1.655,-1.879,89.417
+0 days 02:17:37.218000,HAD,6,86.734,54.0,3.0,,,False,HARD,23.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.183,-2.455,1.327,1.554,-1.285,-1.46,89.802
+0 days 02:19:03.677000,HAD,6,86.459,55.0,3.0,,,False,HARD,24.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.458,-2.764,1.052,1.232,-1.539,-1.749,89.585
+0 days 02:20:30.363000,HAD,6,86.686,56.0,3.0,,,False,HARD,25.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.231,-2.509,1.279,1.498,-0.678,-0.776,89.87
+0 days 02:21:56.965000,HAD,6,86.602,57.0,3.0,,,False,HARD,26.0,True,Red Bull Racing,1,8.0,True,22,Qatar Grand Prix,True,C1,True,-2.315,-2.604,1.195,1.399,-0.367,-0.422,89.844
+0 days 00:58:34.500000,LAW,30,95.067,1.0,1.0,,,False,MEDIUM,1.0,True,Racing Bulls,1,9.0,False,22,Qatar Grand Prix,True,C2,False,6.15,6.917,9.66,11.311,-1.451,-1.503,95.067
+0 days 01:00:04.895000,LAW,30,90.395,2.0,1.0,,,True,MEDIUM,2.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,1.478,1.662,4.988,5.84,-0.593,-0.652,90.453
+0 days 01:01:34.856000,LAW,30,89.961,3.0,1.0,,,True,MEDIUM,3.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,1.044,1.174,4.554,5.332,-0.499,-0.552,90.077
+0 days 01:03:05.001000,LAW,30,90.145,4.0,1.0,,,False,MEDIUM,4.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,1.228,1.381,4.738,5.548,-0.159,-0.176,90.319
+0 days 01:04:35.092000,LAW,30,90.091,5.0,1.0,,,False,MEDIUM,5.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,1.174,1.32,4.684,5.484,-0.318,-0.352,90.323
+0 days 01:06:04.984000,LAW,30,89.892,6.0,1.0,,,True,MEDIUM,6.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,0.975,1.097,4.485,5.251,-0.7,-0.773,90.181
+0 days 01:07:35.042000,LAW,30,90.058,7.0,1.0,,,False,MEDIUM,7.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,1.141,1.283,4.651,5.446,-0.428,-0.473,90.405
+0 days 01:09:05.300000,LAW,30,90.258,8.0,1.0,,,False,MEDIUM,8.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,1.341,1.508,4.851,5.68,-0.299,-0.33,90.663
+0 days 01:10:35.779000,LAW,30,90.479,9.0,1.0,,,False,MEDIUM,9.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,1.562,1.757,5.072,5.939,0.0,0.0,90.942
+0 days 01:12:05.992000,LAW,30,90.213,10.0,1.0,,,False,MEDIUM,10.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C2,True,1.296,1.458,4.806,5.627,-0.055,-0.061,90.734
+0 days 01:13:46.821000,LAW,30,100.829,11.0,1.0,,,False,MEDIUM,11.0,True,Racing Bulls,167,9.0,False,22,Qatar Grand Prix,True,C2,False,11.912,13.397,15.422,18.057,-0.769,-0.757,101.408
+0 days 01:15:17.401000,LAW,30,90.58,12.0,1.0,,,False,MEDIUM,12.0,True,Racing Bulls,1,4.0,True,22,Qatar Grand Prix,True,C2,True,1.663,1.87,5.173,6.057,0.008,0.009,91.217
+0 days 01:16:47.715000,LAW,30,90.314,13.0,1.0,,,False,MEDIUM,13.0,True,Racing Bulls,1,4.0,True,22,Qatar Grand Prix,True,C2,True,1.397,1.571,4.907,5.745,0.704,0.786,91.009
+0 days 01:18:19.384000,LAW,30,91.669,14.0,1.0,,,False,MEDIUM,14.0,True,Racing Bulls,1,6.0,True,22,Qatar Grand Prix,True,C2,True,2.752,3.095,6.262,7.332,1.976,2.203,92.422
+0 days 01:19:50.249000,LAW,30,90.865,15.0,1.0,,,False,MEDIUM,15.0,True,Racing Bulls,1,7.0,True,22,Qatar Grand Prix,True,C2,True,1.948,2.191,5.458,6.391,1.121,1.249,91.676
+0 days 01:21:25.108000,LAW,30,94.859,16.0,1.0,,0 days 01:21:21.109000,False,MEDIUM,16.0,True,Racing Bulls,1,8.0,False,22,Qatar Grand Prix,True,C2,False,5.942,6.683,9.452,11.067,4.402,4.866,95.727
+0 days 01:23:17.223000,LAW,30,112.115,17.0,2.0,0 days 01:21:49.342000,,False,HARD,1.0,True,Racing Bulls,1,13.0,False,22,Qatar Grand Prix,True,C1,False,23.198,26.089,26.708,31.271,22.575,25.212,113.041
+0 days 01:24:45.993000,LAW,30,88.77,18.0,2.0,,,True,HARD,2.0,True,Racing Bulls,1,13.0,True,22,Qatar Grand Prix,True,C1,True,-0.147,-0.165,3.363,3.938,-0.572,-0.64,89.754
+0 days 01:26:15.065000,LAW,30,89.072,19.0,2.0,,,False,HARD,3.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.155,0.174,3.665,4.291,-0.426,-0.476,90.114
+0 days 01:27:44.542000,LAW,30,89.477,20.0,2.0,,,False,HARD,4.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.56,0.63,4.07,4.765,-0.005,-0.006,90.577
+0 days 01:29:13.900000,LAW,30,89.358,21.0,2.0,,,False,HARD,5.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.441,0.496,3.951,4.626,-0.012,-0.013,90.516
+0 days 01:30:43.371000,LAW,30,89.471,22.0,2.0,,,False,HARD,6.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.554,0.623,4.064,4.758,-0.021,-0.023,90.687
+0 days 01:32:12.881000,LAW,30,89.51,23.0,2.0,,,False,HARD,7.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.593,0.667,4.103,4.804,0.069,0.077,90.784
+0 days 01:33:41.668000,LAW,30,88.787,24.0,2.0,,,False,HARD,8.0,True,Racing Bulls,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.13,-0.146,3.38,3.958,-0.605,-0.677,90.119
+0 days 01:35:11.109000,LAW,30,89.441,25.0,2.0,,,False,HARD,9.0,True,Racing Bulls,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.524,0.589,4.034,4.723,-0.079,-0.088,90.83
+0 days 01:36:40.236000,LAW,30,89.127,26.0,2.0,,,False,HARD,10.0,True,Racing Bulls,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.21,0.236,3.72,4.356,-0.308,-0.344,90.574
+0 days 01:38:09.543000,LAW,30,89.307,27.0,2.0,,,False,HARD,11.0,True,Racing Bulls,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.39,0.439,3.9,4.566,-0.121,-0.135,90.812
+0 days 01:39:38.617000,LAW,30,89.074,28.0,2.0,,,False,HARD,12.0,True,Racing Bulls,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.157,0.177,3.667,4.294,-0.264,-0.296,90.637
+0 days 01:41:07.936000,LAW,30,89.319,29.0,2.0,,,False,HARD,13.0,True,Racing Bulls,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.402,0.452,3.912,4.58,0.039,0.044,90.94
+0 days 01:42:37.219000,LAW,30,89.283,30.0,2.0,,,False,HARD,14.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,0.366,0.412,3.876,4.538,0.0,0.0,90.962
+0 days 01:44:10.150000,LAW,30,92.931,31.0,2.0,,0 days 01:44:06.163000,False,HARD,15.0,True,Racing Bulls,1,8.0,False,22,Qatar Grand Prix,True,C1,False,4.014,4.514,7.524,8.81,3.985,4.48,94.668
+0 days 01:46:01.238000,LAW,30,111.088,32.0,3.0,0 days 01:44:34.762000,,False,HARD,1.0,True,Racing Bulls,1,12.0,False,22,Qatar Grand Prix,True,C1,False,22.171,24.934,25.681,30.069,22.169,24.932,112.883
+0 days 01:47:29.536000,LAW,30,88.298,33.0,3.0,,,True,HARD,2.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.619,-0.696,2.891,3.385,-0.31,-0.35,90.151
+0 days 01:48:57.916000,LAW,30,88.38,34.0,3.0,,,False,HARD,3.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.537,-0.604,2.973,3.481,-0.331,-0.373,90.291
+0 days 01:50:26.152000,LAW,30,88.236,35.0,3.0,,,True,HARD,4.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.681,-0.766,2.829,3.312,0.0,0.0,90.204
+0 days 01:51:54.313000,LAW,30,88.161,36.0,3.0,,,True,HARD,5.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.756,-0.85,2.754,3.225,-0.131,-0.148,90.187
+0 days 01:53:22.907000,LAW,30,88.594,37.0,3.0,,,False,HARD,6.0,True,Racing Bulls,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.323,-0.363,3.187,3.732,0.149,0.168,90.678
+0 days 01:54:50.958000,LAW,30,88.051,38.0,3.0,,,True,HARD,7.0,True,Racing Bulls,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.866,-0.974,2.644,3.096,-0.402,-0.454,90.193
+0 days 01:56:19.254000,LAW,30,88.296,39.0,3.0,,,False,HARD,8.0,True,Racing Bulls,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.621,-0.698,2.889,3.383,0.35,0.398,90.496
+0 days 01:57:47.678000,LAW,30,88.424,40.0,3.0,,,False,HARD,9.0,True,Racing Bulls,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.493,-0.554,3.017,3.532,0.416,0.473,90.682
+0 days 01:59:16.186000,LAW,30,88.508,41.0,3.0,,,False,HARD,10.0,True,Racing Bulls,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.409,-0.46,3.101,3.631,0.557,0.633,90.824
+0 days 02:00:44.493000,LAW,30,88.307,42.0,3.0,,,False,HARD,11.0,True,Racing Bulls,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.61,-0.686,2.9,3.396,-0.029,-0.033,90.681
+0 days 02:02:12.950000,LAW,30,88.457,43.0,3.0,,,False,HARD,12.0,True,Racing Bulls,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.46,-0.517,3.05,3.571,0.453,0.515,90.889
+0 days 02:03:41.302000,LAW,30,88.352,44.0,3.0,,,False,HARD,13.0,True,Racing Bulls,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.565,-0.635,2.945,3.448,0.258,0.293,90.841
+0 days 02:05:11.088000,LAW,30,89.786,45.0,3.0,,,False,HARD,14.0,True,Racing Bulls,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.869,0.977,4.379,5.127,1.873,2.131,92.333
+0 days 02:06:40.022000,LAW,30,88.934,46.0,3.0,,,False,HARD,15.0,True,Racing Bulls,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.017,0.019,3.527,4.13,1.185,1.35,91.539
+0 days 02:08:08.406000,LAW,30,88.384,47.0,3.0,,,False,HARD,16.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.533,-0.599,2.977,3.486,0.132,0.15,91.047
+0 days 02:09:36.578000,LAW,30,88.172,48.0,3.0,,,False,HARD,17.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.745,-0.838,2.765,3.237,0.579,0.661,90.893
+0 days 02:11:04.881000,LAW,30,88.303,49.0,3.0,,,False,HARD,18.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.614,-0.691,2.896,3.391,0.251,0.285,91.082
+0 days 02:12:33.209000,LAW,30,88.328,50.0,3.0,,,False,HARD,19.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.589,-0.662,2.921,3.42,0.169,0.192,91.165
+0 days 02:14:01.218000,LAW,30,88.009,51.0,3.0,,,True,HARD,20.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.908,-1.021,2.602,3.047,0.0,0.0,90.904
+0 days 02:15:28.983000,LAW,30,87.765,52.0,3.0,,,True,HARD,21.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-1.152,-1.296,2.358,2.761,-0.07,-0.08,90.718
+0 days 02:16:56.921000,LAW,30,87.938,53.0,3.0,,,False,HARD,22.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.979,-1.101,2.531,2.963,-0.123,-0.14,90.949
+0 days 02:18:24.985000,LAW,30,88.064,54.0,3.0,,,False,HARD,23.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.853,-0.959,2.657,3.111,0.045,0.051,91.132
+0 days 02:19:52.825000,LAW,30,87.84,55.0,3.0,,,False,HARD,24.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-1.077,-1.211,2.433,2.849,-0.158,-0.18,90.966
+0 days 02:21:20.121000,LAW,30,87.296,56.0,3.0,,,True,HARD,25.0,True,Racing Bulls,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-1.621,-1.823,1.889,2.212,-0.068,-0.078,90.48
+0 days 00:58:35.593000,BOR,5,96.16,1.0,1.0,,,False,MEDIUM,1.0,True,Audi,1,11.0,False,22,Qatar Grand Prix,True,C2,False,7.243,8.146,10.753,12.59,-0.358,-0.371,96.16
+0 days 01:00:06.482000,BOR,5,90.889,2.0,1.0,,,False,MEDIUM,2.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.972,2.218,5.482,6.419,-0.099,-0.109,90.947
+0 days 01:01:36.845000,BOR,5,90.363,3.0,1.0,,,True,MEDIUM,3.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.446,1.626,4.956,5.803,-0.097,-0.107,90.479
+0 days 01:03:06.869000,BOR,5,90.024,4.0,1.0,,,True,MEDIUM,4.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.107,1.245,4.617,5.406,-0.28,-0.31,90.198
+0 days 01:04:37.219000,BOR,5,90.35,5.0,1.0,,,False,MEDIUM,5.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.433,1.612,4.943,5.788,-0.059,-0.065,90.582
+0 days 01:06:07.641000,BOR,5,90.422,6.0,1.0,,,False,MEDIUM,6.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.505,1.693,5.015,5.872,-0.17,-0.188,90.711
+0 days 01:07:37.986000,BOR,5,90.345,7.0,1.0,,,False,MEDIUM,7.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.428,1.606,4.938,5.782,-0.141,-0.156,90.692
+0 days 01:09:08.543000,BOR,5,90.557,8.0,1.0,,,False,MEDIUM,8.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.64,1.844,5.15,6.03,0.0,0.0,90.962
+0 days 01:10:43.329000,BOR,5,94.786,9.0,1.0,,0 days 01:10:39.184000,False,MEDIUM,9.0,True,Audi,1,12.0,False,22,Qatar Grand Prix,True,C2,False,5.869,6.601,9.379,10.982,4.307,4.76,95.249
+0 days 01:12:34.050000,BOR,5,110.721,10.0,2.0,0 days 01:11:07.138000,,False,HARD,1.0,True,Audi,1,20.0,False,22,Qatar Grand Prix,True,C1,False,21.804,24.522,25.314,29.639,20.453,22.658,111.242
+0 days 01:14:13.796000,BOR,5,99.746,11.0,2.0,,,False,HARD,2.0,True,Audi,167,18.0,False,22,Qatar Grand Prix,True,C1,False,10.829,12.179,14.339,16.789,-1.852,-1.823,100.325
+0 days 01:15:43.672000,BOR,5,89.876,12.0,2.0,,,True,HARD,3.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.959,1.079,4.469,5.233,-0.696,-0.768,90.513
+0 days 01:17:13.713000,BOR,5,90.041,13.0,2.0,,,False,HARD,4.0,True,Audi,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.124,1.264,4.634,5.426,0.431,0.481,90.736
+0 days 01:18:43.640000,BOR,5,89.927,14.0,2.0,,,False,HARD,5.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C1,True,1.01,1.136,4.52,5.292,0.234,0.261,90.68
+0 days 01:20:13.384000,BOR,5,89.744,15.0,2.0,,,True,HARD,6.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.827,0.93,4.337,5.078,0.0,0.0,90.555
+0 days 01:21:43.841000,BOR,5,90.457,16.0,2.0,,,False,HARD,7.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C1,True,1.54,1.732,5.05,5.913,0.0,0.0,91.325
+0 days 01:23:13.419000,BOR,5,89.578,17.0,2.0,,,True,HARD,8.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.661,0.743,4.171,4.884,0.038,0.042,90.504
+0 days 01:24:42.827000,BOR,5,89.408,18.0,2.0,,,True,HARD,9.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.491,0.552,4.001,4.685,0.066,0.074,90.392
+0 days 01:26:12.547000,BOR,5,89.72,19.0,2.0,,,False,HARD,10.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.803,0.903,4.313,5.05,0.222,0.248,90.762
+0 days 01:27:42.033000,BOR,5,89.486,20.0,2.0,,,False,HARD,11.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.569,0.64,4.079,4.776,0.004,0.004,90.586
+0 days 01:29:11.650000,BOR,5,89.617,21.0,2.0,,,False,HARD,12.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.7,0.787,4.21,4.929,0.247,0.276,90.775
+0 days 01:30:41.212000,BOR,5,89.562,22.0,2.0,,,False,HARD,13.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.645,0.725,4.155,4.865,0.07,0.078,90.778
+0 days 01:32:10.653000,BOR,5,89.441,23.0,2.0,,,False,HARD,14.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.524,0.589,4.034,4.723,0.0,0.0,90.715
+0 days 01:33:40.275000,BOR,5,89.622,24.0,2.0,,,False,HARD,15.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.705,0.793,4.215,4.935,0.23,0.257,90.954
+0 days 01:35:09.874000,BOR,5,89.599,25.0,2.0,,,False,HARD,16.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.682,0.767,4.192,4.908,0.079,0.088,90.988
+0 days 01:36:39.168000,BOR,5,89.294,26.0,2.0,,,True,HARD,17.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.377,0.424,3.887,4.551,-0.141,-0.158,90.741
+0 days 01:38:08.596000,BOR,5,89.428,27.0,2.0,,,False,HARD,18.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.511,0.575,4.021,4.708,0.0,0.0,90.933
+0 days 01:39:37.934000,BOR,5,89.338,28.0,2.0,,,False,HARD,19.0,True,Audi,1,9.0,True,22,Qatar Grand Prix,True,C1,True,0.421,0.473,3.931,4.603,0.0,0.0,90.901
+0 days 01:41:07.271000,BOR,5,89.337,29.0,2.0,,,False,HARD,20.0,True,Audi,1,9.0,True,22,Qatar Grand Prix,True,C1,True,0.42,0.472,3.93,4.601,0.057,0.064,90.958
+0 days 01:42:40.981000,BOR,5,93.71,30.0,2.0,,0 days 01:42:37.010000,False,HARD,21.0,True,Audi,1,11.0,False,22,Qatar Grand Prix,True,C1,False,4.793,5.39,8.303,9.722,4.427,4.958,95.389
+0 days 01:44:33.626000,BOR,5,112.645,31.0,3.0,0 days 01:43:07.838000,,False,MEDIUM,1.0,True,Audi,1,14.0,False,22,Qatar Grand Prix,True,C2,False,23.728,26.686,27.238,31.892,23.699,26.644,114.382
+0 days 01:46:02.645000,BOR,5,89.019,32.0,3.0,,,True,MEDIUM,2.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,0.102,0.115,3.612,4.229,0.1,0.112,90.814
+0 days 01:47:31.602000,BOR,5,88.957,33.0,3.0,,,True,MEDIUM,3.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,0.04,0.045,3.55,4.157,0.349,0.394,90.81
+0 days 01:49:00.313000,BOR,5,88.711,34.0,3.0,,,True,MEDIUM,4.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.206,-0.232,3.304,3.869,0.0,0.0,90.622
+0 days 01:50:28.506000,BOR,5,88.193,35.0,3.0,,,True,MEDIUM,5.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.724,-0.814,2.786,3.262,-0.043,-0.049,90.161
+0 days 01:51:56.709000,BOR,5,88.203,36.0,3.0,,,False,MEDIUM,6.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.714,-0.803,2.796,3.274,-0.089,-0.101,90.229
+0 days 01:53:25.058000,BOR,5,88.349,37.0,3.0,,,False,MEDIUM,7.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.568,-0.639,2.942,3.445,-0.096,-0.109,90.433
+0 days 01:54:53.511000,BOR,5,88.453,38.0,3.0,,,False,MEDIUM,8.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.464,-0.522,3.046,3.566,0.0,0.0,90.595
+0 days 01:56:22.194000,BOR,5,88.683,39.0,3.0,,,False,MEDIUM,9.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.234,-0.263,3.276,3.836,0.737,0.838,90.883
+0 days 01:57:50.823000,BOR,5,88.629,40.0,3.0,,,False,MEDIUM,10.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.288,-0.324,3.222,3.773,0.621,0.706,90.887
+0 days 01:59:19.317000,BOR,5,88.494,41.0,3.0,,,False,MEDIUM,11.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.423,-0.476,3.087,3.614,0.543,0.617,90.81
+0 days 02:00:47.708000,BOR,5,88.391,42.0,3.0,,,False,MEDIUM,12.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,-0.526,-0.592,2.984,3.494,0.055,0.062,90.765
+0 days 02:02:17.649000,BOR,5,89.941,43.0,3.0,,,False,MEDIUM,13.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.024,1.152,4.534,5.309,1.937,2.201,92.373
+0 days 02:03:46.278000,BOR,5,88.629,44.0,3.0,,,False,MEDIUM,14.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,-0.288,-0.324,3.222,3.773,0.535,0.607,91.118
+0 days 02:05:14.531000,BOR,5,88.253,45.0,3.0,,,False,MEDIUM,15.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,-0.664,-0.747,2.846,3.332,0.34,0.387,90.8
+0 days 02:06:43.222000,BOR,5,88.691,46.0,3.0,,,False,MEDIUM,16.0,True,Audi,1,11.0,True,22,Qatar Grand Prix,True,C2,True,-0.226,-0.254,3.284,3.845,0.942,1.074,91.296
+0 days 02:08:11.605000,BOR,5,88.383,47.0,3.0,,,False,MEDIUM,17.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.534,-0.601,2.976,3.484,0.131,0.148,91.046
+0 days 02:09:39.795000,BOR,5,88.19,48.0,3.0,,,True,MEDIUM,18.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.727,-0.818,2.783,3.259,0.597,0.682,90.911
+0 days 02:11:07.723000,BOR,5,87.928,49.0,3.0,,,True,MEDIUM,19.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.989,-1.112,2.521,2.952,-0.124,-0.141,90.707
+0 days 02:12:35.882000,BOR,5,88.159,50.0,3.0,,,False,MEDIUM,20.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.758,-0.852,2.752,3.222,0.0,0.0,90.996
+0 days 02:14:03.853000,BOR,5,87.971,51.0,3.0,,,False,MEDIUM,21.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.946,-1.064,2.564,3.002,-0.038,-0.043,90.866
+0 days 02:15:31.815000,BOR,5,87.962,52.0,3.0,,,False,MEDIUM,22.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.955,-1.074,2.555,2.992,0.127,0.145,90.915
+0 days 02:16:59.876000,BOR,5,88.061,53.0,3.0,,,False,MEDIUM,23.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.856,-0.963,2.654,3.107,0.0,0.0,91.072
+0 days 02:18:28.018000,BOR,5,88.142,54.0,3.0,,,False,MEDIUM,24.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.775,-0.872,2.735,3.202,0.123,0.14,91.21
+0 days 02:19:56.174000,BOR,5,88.156,55.0,3.0,,,False,MEDIUM,25.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.761,-0.856,2.749,3.219,0.158,0.18,91.282
+0 days 02:21:24.657000,BOR,5,88.483,56.0,3.0,,,False,MEDIUM,26.0,True,Audi,1,10.0,True,22,Qatar Grand Prix,True,C2,True,-0.434,-0.488,3.076,3.602,1.119,1.281,91.667
+0 days 00:58:35.119000,BEA,87,95.686,1.0,1.0,,,False,MEDIUM,1.0,True,Haas F1 Team,1,10.0,False,22,Qatar Grand Prix,True,C2,False,6.769,7.613,10.279,12.035,-0.832,-0.862,95.686
+0 days 01:00:05.806000,BEA,87,90.687,2.0,1.0,,,True,MEDIUM,2.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.77,1.991,5.28,6.182,-0.301,-0.331,90.745
+0 days 01:01:36.014000,BEA,87,90.208,3.0,1.0,,,True,MEDIUM,3.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.291,1.452,4.801,5.621,-0.252,-0.279,90.324
+0 days 01:03:06.164000,BEA,87,90.15,4.0,1.0,,,True,MEDIUM,4.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.233,1.387,4.743,5.553,-0.154,-0.171,90.324
+0 days 01:04:36.226000,BEA,87,90.062,5.0,1.0,,,True,MEDIUM,5.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.145,1.288,4.655,5.45,-0.347,-0.384,90.294
+0 days 01:06:06.681000,BEA,87,90.455,6.0,1.0,,,False,MEDIUM,6.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.538,1.73,5.048,5.911,-0.137,-0.151,90.744
+0 days 01:07:36.948000,BEA,87,90.267,7.0,1.0,,,False,MEDIUM,7.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.35,1.518,4.86,5.69,-0.219,-0.242,90.614
+0 days 01:09:07.317000,BEA,87,90.369,8.0,1.0,,,False,MEDIUM,8.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.452,1.633,4.962,5.81,-0.188,-0.208,90.774
+0 days 01:10:37.644000,BEA,87,90.327,9.0,1.0,,,False,MEDIUM,9.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.41,1.586,4.92,5.761,-0.152,-0.168,90.79
+0 days 01:12:07.967000,BEA,87,90.323,10.0,1.0,,,False,MEDIUM,10.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.406,1.581,4.916,5.756,0.055,0.061,90.844
+0 days 01:13:49.322000,BEA,87,101.355,11.0,1.0,,,False,MEDIUM,11.0,True,Haas F1 Team,167,10.0,False,22,Qatar Grand Prix,True,C2,False,12.438,13.988,15.948,18.673,-0.243,-0.239,101.934
+0 days 01:15:20.207000,BEA,87,90.885,12.0,1.0,,,False,MEDIUM,12.0,True,Haas F1 Team,1,6.0,True,22,Qatar Grand Prix,True,C2,True,1.968,2.213,5.478,6.414,0.313,0.346,91.522
+0 days 01:16:55.587000,BEA,87,95.38,13.0,1.0,,0 days 01:16:51.679000,False,MEDIUM,13.0,True,Haas F1 Team,1,9.0,False,22,Qatar Grand Prix,True,C2,False,6.463,7.269,9.973,11.677,5.77,6.439,96.075
+0 days 01:18:47.273000,BEA,87,111.686,14.0,2.0,0 days 01:17:20.171000,,False,MEDIUM,1.0,True,Haas F1 Team,1,15.0,False,22,Qatar Grand Prix,True,C2,False,22.769,25.607,26.279,30.769,21.993,24.52,112.439
+0 days 01:20:15.861000,BEA,87,88.588,15.0,2.0,,,True,MEDIUM,2.0,True,Haas F1 Team,1,14.0,True,22,Qatar Grand Prix,True,C2,True,-0.329,-0.37,3.181,3.725,-1.156,-1.288,89.399
+0 days 01:21:45.143000,BEA,87,89.282,16.0,2.0,,,False,MEDIUM,3.0,True,Haas F1 Team,1,13.0,True,22,Qatar Grand Prix,True,C2,True,0.365,0.41,3.875,4.537,-1.175,-1.299,90.15
+0 days 01:23:14.198000,BEA,87,89.055,17.0,2.0,,,False,MEDIUM,4.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C2,True,0.138,0.155,3.648,4.271,-0.485,-0.542,89.981
+0 days 01:24:43.578000,BEA,87,89.38,18.0,2.0,,,False,MEDIUM,5.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C2,True,0.463,0.521,3.973,4.652,0.038,0.043,90.364
+0 days 01:26:13.370000,BEA,87,89.792,19.0,2.0,,,False,MEDIUM,6.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C2,True,0.875,0.984,4.385,5.134,0.294,0.328,90.834
+0 days 01:27:43.277000,BEA,87,89.907,20.0,2.0,,,False,MEDIUM,7.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C2,True,0.99,1.113,4.5,5.269,0.425,0.475,91.007
+0 days 01:29:12.720000,BEA,87,89.443,21.0,2.0,,,False,MEDIUM,8.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C2,True,0.526,0.592,4.036,4.726,0.073,0.082,90.601
+0 days 01:30:42.457000,BEA,87,89.737,22.0,2.0,,,False,MEDIUM,9.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C2,True,0.82,0.922,4.33,5.07,0.245,0.274,90.953
+0 days 01:32:12.562000,BEA,87,90.105,23.0,2.0,,,False,MEDIUM,10.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.188,1.336,4.698,5.501,0.664,0.742,91.379
+0 days 01:33:43.280000,BEA,87,90.718,24.0,2.0,,,False,MEDIUM,11.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C2,True,1.801,2.025,5.311,6.218,1.326,1.483,92.05
+0 days 01:35:13.090000,BEA,87,89.81,25.0,2.0,,,False,MEDIUM,12.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C2,True,0.893,1.004,4.403,5.155,0.29,0.324,91.199
+0 days 01:36:42.666000,BEA,87,89.576,26.0,2.0,,,False,MEDIUM,13.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C2,True,0.659,0.741,4.169,4.881,0.141,0.158,91.023
+0 days 01:38:12.089000,BEA,87,89.423,27.0,2.0,,,False,MEDIUM,14.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C2,True,0.506,0.569,4.016,4.702,-0.005,-0.006,90.928
+0 days 01:39:41.575000,BEA,87,89.486,28.0,2.0,,,False,MEDIUM,15.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C2,True,0.569,0.64,4.079,4.776,0.148,0.166,91.049
+0 days 01:41:11.031000,BEA,87,89.456,29.0,2.0,,,False,MEDIUM,16.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C2,True,0.539,0.606,4.049,4.741,0.176,0.197,91.077
+0 days 01:42:40.799000,BEA,87,89.768,30.0,2.0,,,False,MEDIUM,17.0,True,Haas F1 Team,1,10.0,True,22,Qatar Grand Prix,True,C2,True,0.851,0.957,4.361,5.106,0.485,0.543,91.447
+0 days 01:44:14.502000,BEA,87,93.703,31.0,2.0,,0 days 01:44:10.808000,False,MEDIUM,18.0,True,Haas F1 Team,1,11.0,False,22,Qatar Grand Prix,True,C2,False,4.786,5.383,8.296,9.713,4.757,5.348,95.44
+0 days 01:46:05.737000,BEA,87,111.235,32.0,3.0,0 days 01:44:39.122000,,False,HARD,1.0,True,Haas F1 Team,1,14.0,False,22,Qatar Grand Prix,True,C1,False,22.318,25.1,25.828,30.241,22.316,25.097,113.03
+0 days 01:47:33.481000,BEA,87,87.744,33.0,3.0,,,True,HARD,2.0,True,Haas F1 Team,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.173,-1.319,2.337,2.736,-0.864,-0.975,89.597
+0 days 01:49:01.616000,BEA,87,88.135,34.0,3.0,,,False,HARD,3.0,True,Haas F1 Team,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.782,-0.879,2.728,3.194,-0.576,-0.649,90.046
+0 days 01:50:29.573000,BEA,87,87.957,35.0,3.0,,,False,HARD,4.0,True,Haas F1 Team,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.96,-1.08,2.55,2.986,-0.279,-0.316,89.925
+0 days 01:51:57.954000,BEA,87,88.381,36.0,3.0,,,False,HARD,5.0,True,Haas F1 Team,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.536,-0.603,2.974,3.482,0.089,0.101,90.407
+0 days 01:53:26.495000,BEA,87,88.541,37.0,3.0,,,False,HARD,6.0,True,Haas F1 Team,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.376,-0.423,3.134,3.669,0.096,0.109,90.625
+0 days 01:54:55.297000,BEA,87,88.802,38.0,3.0,,,False,HARD,7.0,True,Haas F1 Team,1,13.0,True,22,Qatar Grand Prix,True,C1,True,-0.115,-0.129,3.395,3.975,0.349,0.395,90.944
+0 days 01:56:23.709000,BEA,87,88.412,39.0,3.0,,,False,HARD,8.0,True,Haas F1 Team,1,13.0,True,22,Qatar Grand Prix,True,C1,True,-0.505,-0.568,3.005,3.518,0.466,0.53,90.612
+0 days 01:57:51.991000,BEA,87,88.282,40.0,3.0,,,False,HARD,9.0,True,Haas F1 Team,1,13.0,True,22,Qatar Grand Prix,True,C1,True,-0.635,-0.714,2.875,3.366,0.274,0.311,90.54
+0 days 01:59:20.272000,BEA,87,88.281,41.0,3.0,,,False,HARD,10.0,True,Haas F1 Team,1,13.0,True,22,Qatar Grand Prix,True,C1,True,-0.636,-0.715,2.874,3.365,0.33,0.375,90.597
+0 days 02:00:48.636000,BEA,87,88.364,42.0,3.0,,,False,HARD,11.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.553,-0.622,2.957,3.462,0.028,0.032,90.738
+0 days 02:02:18.305000,BEA,87,89.669,43.0,3.0,,,False,HARD,12.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.752,0.846,4.262,4.99,1.665,1.892,92.101
+0 days 02:03:47.093000,BEA,87,88.788,44.0,3.0,,,False,HARD,13.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.129,-0.145,3.381,3.959,0.694,0.788,91.277
+0 days 02:05:15.704000,BEA,87,88.611,45.0,3.0,,,False,HARD,14.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.306,-0.344,3.204,3.751,0.698,0.794,91.158
+0 days 02:06:44.250000,BEA,87,88.546,46.0,3.0,,,False,HARD,15.0,True,Haas F1 Team,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.371,-0.417,3.139,3.675,0.797,0.908,91.151
+0 days 02:08:12.754000,BEA,87,88.504,47.0,3.0,,,False,HARD,16.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.413,-0.464,3.097,3.626,0.252,0.286,91.167
+0 days 02:09:41.062000,BEA,87,88.308,48.0,3.0,,,False,HARD,17.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.609,-0.685,2.901,3.397,0.715,0.816,91.029
+0 days 02:11:09.218000,BEA,87,88.156,49.0,3.0,,,False,HARD,18.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.761,-0.856,2.749,3.219,0.104,0.118,90.935
+0 days 02:12:37.630000,BEA,87,88.412,50.0,3.0,,,False,HARD,19.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.505,-0.568,3.005,3.518,0.253,0.287,91.249
+0 days 02:14:06.013000,BEA,87,88.383,51.0,3.0,,,False,HARD,20.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.534,-0.601,2.976,3.484,0.374,0.425,91.278
+0 days 02:15:34.380000,BEA,87,88.367,52.0,3.0,,,False,HARD,21.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.55,-0.619,2.96,3.466,0.532,0.606,91.32
+0 days 02:17:02.672000,BEA,87,88.292,53.0,3.0,,,False,HARD,22.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.625,-0.703,2.885,3.378,0.231,0.262,91.303
+0 days 02:18:30.857000,BEA,87,88.185,54.0,3.0,,,False,HARD,23.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.732,-0.823,2.778,3.253,0.166,0.189,91.253
+0 days 02:19:59.061000,BEA,87,88.204,55.0,3.0,,,False,HARD,24.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.713,-0.802,2.797,3.275,0.206,0.234,91.33
+0 days 02:21:27.052000,BEA,87,87.991,56.0,3.0,,,False,HARD,25.0,True,Haas F1 Team,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.926,-1.041,2.584,3.026,0.627,0.718,91.175
+0 days 00:58:36.898000,HUL,27,97.465,1.0,1.0,,,False,MEDIUM,1.0,True,Audi,1,14.0,False,22,Qatar Grand Prix,True,C2,False,8.548,9.613,12.058,14.118,0.947,0.981,97.465
+0 days 01:00:08.881000,HUL,27,91.983,2.0,1.0,,,True,MEDIUM,2.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,3.066,3.448,6.576,7.7,0.995,1.094,92.041
+0 days 01:01:39.593000,HUL,27,90.712,3.0,1.0,,,True,MEDIUM,3.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,1.795,2.019,5.305,6.211,0.252,0.279,90.828
+0 days 01:03:10.132000,HUL,27,90.539,4.0,1.0,,,True,MEDIUM,4.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,1.622,1.824,5.132,6.009,0.235,0.26,90.713
+0 days 01:04:41.241000,HUL,27,91.109,5.0,1.0,,,False,MEDIUM,5.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,2.192,2.465,5.702,6.676,0.7,0.774,91.341
+0 days 01:06:11.863000,HUL,27,90.622,6.0,1.0,,,False,MEDIUM,6.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,1.705,1.918,5.215,6.106,0.03,0.033,90.911
+0 days 01:07:42.819000,HUL,27,90.956,7.0,1.0,,,False,MEDIUM,7.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,2.039,2.293,5.549,6.497,0.47,0.519,91.303
+0 days 01:09:13.921000,HUL,27,91.102,8.0,1.0,,,False,MEDIUM,8.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,2.185,2.457,5.695,6.668,0.545,0.602,91.507
+0 days 01:10:44.752000,HUL,27,90.831,9.0,1.0,,,False,MEDIUM,9.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,1.914,2.153,5.424,6.351,0.352,0.389,91.294
+0 days 01:12:20.345000,HUL,27,95.593,10.0,1.0,,0 days 01:12:16.336000,False,MEDIUM,10.0,True,Audi,1,14.0,False,22,Qatar Grand Prix,True,C2,False,6.676,7.508,10.186,11.926,5.325,5.899,96.114
+0 days 01:14:22.661000,HUL,27,122.316,11.0,2.0,0 days 01:12:44.241000,,False,HARD,1.0,True,Audi,167,19.0,False,22,Qatar Grand Prix,True,C1,False,33.399,37.562,36.909,43.215,20.718,20.392,122.895
+0 days 01:15:51.563000,HUL,27,88.902,12.0,2.0,,,True,HARD,2.0,True,Audi,1,18.0,True,22,Qatar Grand Prix,True,C1,True,-0.015,-0.017,3.495,4.092,-1.67,-1.844,89.539
+0 days 01:17:20.438000,HUL,27,88.875,13.0,2.0,,,True,HARD,3.0,True,Audi,1,17.0,True,22,Qatar Grand Prix,True,C1,True,-0.042,-0.047,3.468,4.061,-0.735,-0.82,89.57
+0 days 01:18:50.831000,HUL,27,90.393,14.0,2.0,,,False,HARD,4.0,True,Audi,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.476,1.66,4.986,5.838,0.7,0.78,91.146
+0 days 01:20:20.195000,HUL,27,89.364,15.0,2.0,,,False,HARD,5.0,True,Audi,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.447,0.503,3.957,4.633,-0.38,-0.423,90.175
+0 days 01:21:49.435000,HUL,27,89.24,16.0,2.0,,,False,HARD,6.0,True,Audi,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.323,0.363,3.833,4.488,-1.217,-1.345,90.108
+0 days 01:23:18.937000,HUL,27,89.502,17.0,2.0,,,False,HARD,7.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.585,0.658,4.095,4.795,-0.038,-0.042,90.428
+0 days 01:24:48.389000,HUL,27,89.452,18.0,2.0,,,False,HARD,8.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.535,0.602,4.045,4.736,0.11,0.123,90.436
+0 days 01:26:18.060000,HUL,27,89.671,19.0,2.0,,,False,HARD,9.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.754,0.848,4.264,4.993,0.173,0.193,90.713
+0 days 01:27:47.701000,HUL,27,89.641,20.0,2.0,,,False,HARD,10.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.724,0.814,4.234,4.957,0.159,0.178,90.741
+0 days 01:29:17.059000,HUL,27,89.358,21.0,2.0,,,False,HARD,11.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.441,0.496,3.951,4.626,-0.012,-0.013,90.516
+0 days 01:30:46.709000,HUL,27,89.65,22.0,2.0,,,False,HARD,12.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.733,0.824,4.243,4.968,0.158,0.177,90.866
+0 days 01:32:16.071000,HUL,27,89.362,23.0,2.0,,,False,HARD,13.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.445,0.5,3.955,4.631,-0.079,-0.088,90.636
+0 days 01:33:45.282000,HUL,27,89.211,24.0,2.0,,,False,HARD,14.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.294,0.331,3.804,4.454,-0.181,-0.202,90.543
+0 days 01:35:14.495000,HUL,27,89.213,25.0,2.0,,,False,HARD,15.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.296,0.333,3.806,4.456,-0.307,-0.343,90.602
+0 days 01:36:44.300000,HUL,27,89.805,26.0,2.0,,,False,HARD,16.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.888,0.999,4.398,5.149,0.37,0.414,91.252
+0 days 01:38:13.915000,HUL,27,89.615,27.0,2.0,,,False,HARD,17.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.698,0.785,4.208,4.927,0.187,0.209,91.12
+0 days 01:39:43.482000,HUL,27,89.567,28.0,2.0,,,False,HARD,18.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.65,0.731,4.16,4.871,0.229,0.256,91.13
+0 days 01:41:12.724000,HUL,27,89.242,29.0,2.0,,,False,HARD,19.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.325,0.366,3.835,4.49,-0.038,-0.043,90.863
+0 days 01:42:42.158000,HUL,27,89.434,30.0,2.0,,,False,HARD,20.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C1,True,0.517,0.581,4.027,4.715,0.151,0.169,91.113
+0 days 01:44:11.705000,HUL,27,89.547,31.0,2.0,,,False,HARD,21.0,True,Audi,1,9.0,True,22,Qatar Grand Prix,True,C1,True,0.63,0.709,4.14,4.847,0.601,0.676,91.284
+0 days 01:45:40.624000,HUL,27,88.919,32.0,2.0,,,False,HARD,22.0,True,Audi,1,7.0,True,22,Qatar Grand Prix,True,C1,True,0.002,0.002,3.512,4.112,0.0,0.0,90.714
+0 days 01:47:10.207000,HUL,27,89.583,33.0,2.0,,,False,HARD,23.0,True,Audi,1,8.0,True,22,Qatar Grand Prix,True,C1,True,0.666,0.749,4.176,4.89,0.975,1.1,91.436
+0 days 01:48:39.509000,HUL,27,89.302,34.0,2.0,,,False,HARD,24.0,True,Audi,1,9.0,True,22,Qatar Grand Prix,True,C1,True,0.385,0.433,3.895,4.561,0.591,0.666,91.213
+0 days 01:50:08.093000,HUL,27,88.584,35.0,2.0,,,True,HARD,25.0,True,Audi,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.333,-0.375,3.177,3.72,0.348,0.394,90.552
+0 days 01:51:36.573000,HUL,27,88.48,36.0,2.0,,,True,HARD,26.0,True,Audi,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.437,-0.491,3.073,3.598,0.188,0.213,90.506
+0 days 01:53:09.779000,HUL,27,93.206,37.0,2.0,,0 days 01:53:05.751000,False,HARD,27.0,True,Audi,1,9.0,False,22,Qatar Grand Prix,True,C1,False,4.289,4.824,7.799,9.132,4.761,5.383,95.29
+0 days 01:54:59.585000,HUL,27,109.806,38.0,3.0,0 days 01:53:33.819000,,False,MEDIUM,1.0,True,Audi,1,14.0,False,22,Qatar Grand Prix,True,C2,False,20.889,23.493,24.399,28.568,21.353,24.141,111.948
+0 days 01:56:27.118000,HUL,27,87.533,39.0,3.0,,,True,MEDIUM,2.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,-1.384,-1.557,2.126,2.489,-0.413,-0.47,89.733
+0 days 01:57:54.774000,HUL,27,87.656,40.0,3.0,,,False,MEDIUM,3.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,-1.261,-1.418,2.249,2.633,-0.352,-0.4,89.914
+0 days 01:59:22.395000,HUL,27,87.621,41.0,3.0,,,False,MEDIUM,4.0,True,Audi,1,14.0,True,22,Qatar Grand Prix,True,C2,True,-1.296,-1.458,2.214,2.592,-0.33,-0.375,89.937
+0 days 02:00:52.250000,HUL,27,89.855,42.0,3.0,,,False,MEDIUM,5.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,0.938,1.055,4.448,5.208,1.519,1.72,92.229
+0 days 02:02:20.254000,HUL,27,88.004,43.0,3.0,,,False,MEDIUM,6.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.913,-1.027,2.597,3.041,0.0,0.0,90.436
+0 days 02:03:48.348000,HUL,27,88.094,44.0,3.0,,,False,MEDIUM,7.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.823,-0.926,2.687,3.146,0.0,0.0,90.583
+0 days 02:05:16.750000,HUL,27,88.402,45.0,3.0,,,False,MEDIUM,8.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.515,-0.579,2.995,3.507,0.489,0.556,90.949
+0 days 02:06:45.418000,HUL,27,88.668,46.0,3.0,,,False,MEDIUM,9.0,True,Audi,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.249,-0.28,3.261,3.818,0.919,1.047,91.273
+0 days 02:08:13.796000,HUL,27,88.378,47.0,3.0,,,False,MEDIUM,10.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.539,-0.606,2.971,3.479,0.126,0.143,91.041
+0 days 02:09:42.169000,HUL,27,88.373,48.0,3.0,,,False,MEDIUM,11.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.544,-0.612,2.966,3.473,0.78,0.89,91.094
+0 days 02:11:10.641000,HUL,27,88.472,49.0,3.0,,,False,MEDIUM,12.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.445,-0.5,3.065,3.589,0.42,0.477,91.251
+0 days 02:12:39.318000,HUL,27,88.677,50.0,3.0,,,False,MEDIUM,13.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.24,-0.27,3.27,3.829,0.518,0.588,91.514
+0 days 02:14:07.570000,HUL,27,88.252,51.0,3.0,,,False,MEDIUM,14.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.665,-0.748,2.845,3.331,0.243,0.276,91.147
+0 days 02:15:35.906000,HUL,27,88.336,52.0,3.0,,,False,MEDIUM,15.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.581,-0.653,2.929,3.429,0.501,0.57,91.289
+0 days 02:17:04.310000,HUL,27,88.404,53.0,3.0,,,False,MEDIUM,16.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.513,-0.577,2.997,3.509,0.343,0.39,91.415
+0 days 02:18:32.683000,HUL,27,88.373,54.0,3.0,,,False,MEDIUM,17.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,-0.544,-0.612,2.966,3.473,0.354,0.402,91.441
+0 days 02:20:04.362000,HUL,27,91.679,55.0,3.0,,,False,MEDIUM,18.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,2.762,3.106,6.272,7.344,3.681,4.183,94.805
+0 days 02:21:34.253000,HUL,27,89.891,56.0,3.0,,,False,MEDIUM,19.0,True,Audi,1,12.0,True,22,Qatar Grand Prix,True,C2,True,0.974,1.095,4.484,5.25,2.527,2.892,93.075
+0 days 00:58:36.530000,COL,43,97.097,1.0,1.0,,,False,HARD,1.0,True,Alpine,1,13.0,False,22,Qatar Grand Prix,True,C1,False,8.18,9.2,11.69,13.687,0.579,0.6,97.097
+0 days 01:00:07.618000,COL,43,91.088,2.0,1.0,,,True,HARD,2.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C1,True,2.171,2.442,5.681,6.652,0.1,0.11,91.146
+0 days 01:01:38.175000,COL,43,90.557,3.0,1.0,,,True,HARD,3.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C1,True,1.64,1.844,5.15,6.03,0.097,0.107,90.673
+0 days 01:03:08.683000,COL,43,90.508,4.0,1.0,,,True,HARD,4.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C1,True,1.591,1.789,5.101,5.973,0.204,0.226,90.682
+0 days 01:04:39.151000,COL,43,90.468,5.0,1.0,,,True,HARD,5.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C1,True,1.551,1.744,5.061,5.926,0.059,0.065,90.7
+0 days 01:06:09.946000,COL,43,90.795,6.0,1.0,,,False,HARD,6.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C1,True,1.878,2.112,5.388,6.309,0.203,0.224,91.084
+0 days 01:07:40.572000,COL,43,90.626,7.0,1.0,,,False,HARD,7.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C1,True,1.709,1.922,5.219,6.111,0.14,0.155,90.973
+0 days 01:09:11.255000,COL,43,90.683,8.0,1.0,,,False,HARD,8.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C1,True,1.766,1.986,5.276,6.177,0.126,0.139,91.088
+0 days 01:10:42.016000,COL,43,90.761,9.0,1.0,,,False,HARD,9.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C1,True,1.844,2.074,5.354,6.269,0.282,0.312,91.224
+0 days 01:12:12.520000,COL,43,90.504,10.0,1.0,,,False,HARD,10.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C1,True,1.587,1.785,5.097,5.968,0.236,0.261,91.025
+0 days 01:13:53.012000,COL,43,100.492,11.0,1.0,,,False,HARD,11.0,True,Alpine,167,11.0,False,22,Qatar Grand Prix,True,C1,False,11.575,13.018,15.085,17.662,-1.106,-1.089,101.071
+0 days 01:15:23.738000,COL,43,90.726,12.0,1.0,,,False,HARD,12.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,1.809,2.034,5.319,6.228,0.154,0.17,91.363
+0 days 01:16:54.115000,COL,43,90.377,13.0,1.0,,,True,HARD,13.0,True,Alpine,1,8.0,True,22,Qatar Grand Prix,True,C1,True,1.46,1.642,4.97,5.819,0.767,0.856,91.072
+0 days 01:18:23.838000,COL,43,89.723,14.0,1.0,,,True,HARD,14.0,True,Alpine,1,8.0,True,22,Qatar Grand Prix,True,C1,True,0.806,0.906,4.316,5.053,0.03,0.033,90.476
+0 days 01:19:53.618000,COL,43,89.78,15.0,1.0,,,False,HARD,15.0,True,Alpine,1,8.0,True,22,Qatar Grand Prix,True,C1,True,0.863,0.971,4.373,5.12,0.036,0.04,90.591
+0 days 01:21:24.621000,COL,43,91.003,16.0,1.0,,,False,HARD,16.0,True,Alpine,1,7.0,True,22,Qatar Grand Prix,True,C1,True,2.086,2.346,5.596,6.552,0.546,0.604,91.871
+0 days 01:22:54.818000,COL,43,90.197,17.0,1.0,,,False,HARD,17.0,True,Alpine,1,6.0,True,22,Qatar Grand Prix,True,C1,True,1.28,1.44,4.79,5.608,0.657,0.734,91.123
+0 days 01:24:24.593000,COL,43,89.775,18.0,1.0,,,False,HARD,18.0,True,Alpine,1,6.0,True,22,Qatar Grand Prix,True,C1,True,0.858,0.965,4.368,5.114,0.433,0.485,90.759
+0 days 01:25:54.213000,COL,43,89.62,19.0,1.0,,,True,HARD,19.0,True,Alpine,1,6.0,True,22,Qatar Grand Prix,True,C1,True,0.703,0.791,4.213,4.933,0.122,0.136,90.662
+0 days 01:27:23.695000,COL,43,89.482,20.0,1.0,,,True,HARD,20.0,True,Alpine,1,6.0,True,22,Qatar Grand Prix,True,C1,True,0.565,0.635,4.075,4.771,0.0,0.0,90.582
+0 days 01:28:53.078000,COL,43,89.383,21.0,1.0,,,True,HARD,21.0,True,Alpine,1,6.0,True,22,Qatar Grand Prix,True,C1,True,0.466,0.524,3.976,4.655,0.013,0.015,90.541
+0 days 01:30:22.564000,COL,43,89.486,22.0,1.0,,,False,HARD,22.0,True,Alpine,1,6.0,True,22,Qatar Grand Prix,True,C1,True,0.569,0.64,4.079,4.776,-0.006,-0.007,90.702
+0 days 01:31:53.391000,COL,43,90.827,23.0,1.0,,,False,HARD,23.0,True,Alpine,1,7.0,True,22,Qatar Grand Prix,True,C1,True,1.91,2.148,5.42,6.346,1.386,1.55,92.101
+0 days 01:33:22.971000,COL,43,89.58,24.0,1.0,,,False,HARD,24.0,True,Alpine,1,7.0,True,22,Qatar Grand Prix,True,C1,True,0.663,0.746,4.173,4.886,0.188,0.21,90.912
+0 days 01:34:52.646000,COL,43,89.675,25.0,1.0,,,False,HARD,25.0,True,Alpine,1,7.0,True,22,Qatar Grand Prix,True,C1,True,0.758,0.852,4.268,4.997,0.155,0.173,91.064
+0 days 01:36:22.233000,COL,43,89.587,26.0,1.0,,,False,HARD,26.0,True,Alpine,1,7.0,True,22,Qatar Grand Prix,True,C1,True,0.67,0.754,4.18,4.894,0.152,0.17,91.034
+0 days 01:37:56.235000,COL,43,94.002,27.0,1.0,,0 days 01:37:52.195000,False,HARD,27.0,True,Alpine,1,9.0,False,22,Qatar Grand Prix,True,C1,False,5.085,5.719,8.595,10.064,4.574,5.115,95.507
+0 days 01:39:55.072000,COL,43,118.837,28.0,2.0,0 days 01:38:26.832000,,False,HARD,1.0,True,Alpine,1,14.0,False,22,Qatar Grand Prix,True,C1,False,29.92,33.649,33.43,39.142,29.499,33.02,120.4
+0 days 01:41:23.657000,COL,43,88.585,29.0,2.0,,,True,HARD,2.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C1,True,-0.332,-0.373,3.178,3.721,-0.695,-0.778,90.206
+0 days 01:42:52.372000,COL,43,88.715,30.0,2.0,,,False,HARD,3.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C1,True,-0.202,-0.227,3.308,3.873,-0.568,-0.636,90.394
+0 days 01:44:20.983000,COL,43,88.611,31.0,2.0,,,False,HARD,4.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C1,True,-0.306,-0.344,3.204,3.751,-0.335,-0.377,90.348
+0 days 01:45:49.585000,COL,43,88.602,32.0,2.0,,,False,HARD,5.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.315,-0.354,3.195,3.741,-0.317,-0.357,90.397
+0 days 01:47:18.502000,COL,43,88.917,33.0,2.0,,,False,HARD,6.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.0,0.0,3.51,4.11,0.309,0.349,90.77
+0 days 01:48:47.422000,COL,43,88.92,34.0,2.0,,,False,HARD,7.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.003,0.003,3.513,4.113,0.209,0.236,90.831
+0 days 01:50:16.732000,COL,43,89.31,35.0,2.0,,,False,HARD,8.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,0.393,0.442,3.903,4.57,1.074,1.217,91.278
+0 days 01:51:45.555000,COL,43,88.823,36.0,2.0,,,False,HARD,9.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.094,-0.106,3.416,4.0,0.531,0.601,90.849
+0 days 01:53:14.214000,COL,43,88.659,37.0,2.0,,,False,HARD,10.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.258,-0.29,3.252,3.808,0.214,0.242,90.743
+0 days 01:54:42.689000,COL,43,88.475,38.0,2.0,,,True,HARD,11.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.442,-0.497,3.068,3.592,0.022,0.025,90.617
+0 days 01:56:11.225000,COL,43,88.536,39.0,2.0,,,False,HARD,12.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.381,-0.428,3.129,3.664,0.59,0.671,90.736
+0 days 01:57:40.093000,COL,43,88.868,40.0,2.0,,,False,HARD,13.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.049,-0.055,3.461,4.052,0.86,0.977,91.126
+0 days 01:59:08.562000,COL,43,88.469,41.0,2.0,,,True,HARD,14.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.448,-0.504,3.062,3.585,0.518,0.589,90.785
+0 days 02:00:37.055000,COL,43,88.493,42.0,2.0,,,False,HARD,15.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.424,-0.477,3.086,3.613,0.157,0.178,90.867
+0 days 02:02:05.724000,COL,43,88.669,43.0,2.0,,,False,HARD,16.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.248,-0.279,3.262,3.819,0.665,0.756,91.101
+0 days 02:03:34.624000,COL,43,88.9,44.0,2.0,,,False,HARD,17.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.017,-0.019,3.493,4.09,0.806,0.915,91.389
+0 days 02:05:03.394000,COL,43,88.77,45.0,2.0,,,False,HARD,18.0,True,Alpine,1,9.0,True,22,Qatar Grand Prix,True,C1,True,-0.147,-0.165,3.363,3.938,0.857,0.975,91.317
+0 days 02:06:36.698000,COL,43,93.304,46.0,2.0,,0 days 02:06:32.626000,False,HARD,19.0,True,Alpine,1,9.0,False,22,Qatar Grand Prix,True,C1,False,4.387,4.934,7.897,9.246,5.555,6.331,95.909
+0 days 02:08:28.468000,COL,43,111.77,47.0,3.0,0 days 02:07:01.453000,,False,MEDIUM,1.0,True,Alpine,1,13.0,False,22,Qatar Grand Prix,True,C2,False,22.853,25.701,26.363,30.867,23.518,26.649,114.433
+0 days 02:09:55.190000,COL,43,86.722,48.0,3.0,,,True,MEDIUM,2.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-2.195,-2.469,1.315,1.54,-0.871,-0.994,89.443
+0 days 02:11:23.242000,COL,43,88.052,49.0,3.0,,,False,MEDIUM,3.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.865,-0.973,2.645,3.097,0.0,0.0,90.831
+0 days 02:12:51.191000,COL,43,87.949,50.0,3.0,,,False,MEDIUM,4.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.968,-1.089,2.542,2.976,-0.21,-0.238,90.786
+0 days 02:14:20.619000,COL,43,89.428,51.0,3.0,,,False,MEDIUM,5.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,0.511,0.575,4.021,4.708,1.419,1.612,92.323
+0 days 02:15:49.243000,COL,43,88.624,52.0,3.0,,,False,MEDIUM,6.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.293,-0.33,3.217,3.767,0.789,0.898,91.577
+0 days 02:17:18.414000,COL,43,89.171,53.0,3.0,,,False,MEDIUM,7.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,0.254,0.286,3.764,4.407,1.11,1.26,92.182
+0 days 02:18:46.433000,COL,43,88.019,54.0,3.0,,,False,MEDIUM,8.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.898,-1.01,2.612,3.058,0.0,0.0,91.087
+0 days 02:20:14.725000,COL,43,88.292,55.0,3.0,,,False,MEDIUM,9.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.625,-0.703,2.885,3.378,0.294,0.334,91.418
+0 days 02:21:42.770000,COL,43,88.045,56.0,3.0,,,False,MEDIUM,10.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,-0.872,-0.981,2.638,3.089,0.681,0.779,91.229
+0 days 00:58:36.308000,GAS,10,96.875,1.0,1.0,,,False,MEDIUM,1.0,True,Alpine,1,12.0,False,22,Qatar Grand Prix,True,C2,False,7.958,8.95,11.468,13.427,0.357,0.37,96.875
+0 days 01:00:08.576000,GAS,10,92.268,2.0,1.0,,,True,MEDIUM,2.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,3.351,3.769,6.861,8.033,1.28,1.407,92.326
+0 days 01:01:39.215000,GAS,10,90.639,3.0,1.0,,,True,MEDIUM,3.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,1.722,1.937,5.232,6.126,0.179,0.198,90.755
+0 days 01:03:09.672000,GAS,10,90.457,4.0,1.0,,,True,MEDIUM,4.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,1.54,1.732,5.05,5.913,0.153,0.169,90.631
+0 days 01:04:40.315000,GAS,10,90.643,5.0,1.0,,,False,MEDIUM,5.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,1.726,1.941,5.236,6.131,0.234,0.259,90.875
+0 days 01:06:11.402000,GAS,10,91.087,6.0,1.0,,,False,MEDIUM,6.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,2.17,2.44,5.68,6.651,0.495,0.546,91.376
+0 days 01:07:42.339000,GAS,10,90.937,7.0,1.0,,,False,MEDIUM,7.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,2.02,2.272,5.53,6.475,0.451,0.498,91.284
+0 days 01:09:13.343000,GAS,10,91.004,8.0,1.0,,,False,MEDIUM,8.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,2.087,2.347,5.597,6.553,0.447,0.494,91.409
+0 days 01:10:44.125000,GAS,10,90.782,9.0,1.0,,,False,MEDIUM,9.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C2,True,1.865,2.097,5.375,6.293,0.303,0.335,91.245
+0 days 01:12:14.944000,GAS,10,90.819,10.0,1.0,,,False,MEDIUM,10.0,True,Alpine,1,12.0,True,22,Qatar Grand Prix,True,C2,True,1.902,2.139,5.412,6.337,0.551,0.61,91.34
+0 days 01:13:56.055000,GAS,10,101.111,11.0,1.0,,,False,MEDIUM,11.0,True,Alpine,167,12.0,False,22,Qatar Grand Prix,True,C2,False,12.194,13.714,15.704,18.387,-0.487,-0.479,101.69
+0 days 01:15:26.865000,GAS,10,90.81,12.0,1.0,,,False,MEDIUM,12.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.893,2.129,5.403,6.326,0.238,0.263,91.447
+0 days 01:16:57.622000,GAS,10,90.757,13.0,1.0,,,False,MEDIUM,13.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.84,2.069,5.35,6.264,1.147,1.28,91.452
+0 days 01:18:33.621000,GAS,10,95.999,14.0,1.0,,0 days 01:18:29.531000,False,MEDIUM,14.0,True,Alpine,1,10.0,False,22,Qatar Grand Prix,True,C2,False,7.082,7.965,10.592,12.402,6.306,7.031,96.752
+0 days 01:20:27.020000,GAS,10,113.399,15.0,2.0,0 days 01:18:58.611000,,False,HARD,1.0,True,Alpine,1,17.0,False,22,Qatar Grand Prix,True,C1,False,24.482,27.534,27.992,32.775,23.655,26.358,114.21
+0 days 01:21:58.387000,GAS,10,91.367,16.0,2.0,,,False,HARD,2.0,True,Alpine,1,17.0,True,22,Qatar Grand Prix,True,C1,True,2.45,2.755,5.96,6.978,0.91,1.006,92.235
+0 days 01:23:28.308000,GAS,10,89.921,17.0,2.0,,,True,HARD,3.0,True,Alpine,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.004,1.129,4.514,5.285,0.381,0.426,90.847
+0 days 01:24:57.611000,GAS,10,89.303,18.0,2.0,,,True,HARD,4.0,True,Alpine,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.386,0.434,3.896,4.562,-0.039,-0.044,90.287
+0 days 01:26:26.988000,GAS,10,89.377,19.0,2.0,,,False,HARD,5.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.46,0.517,3.97,4.648,-0.121,-0.135,90.419
+0 days 01:27:56.721000,GAS,10,89.733,20.0,2.0,,,False,HARD,6.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.816,0.918,4.326,5.065,0.251,0.281,90.833
+0 days 01:29:26.327000,GAS,10,89.606,21.0,2.0,,,False,HARD,7.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.689,0.775,4.199,4.916,0.236,0.264,90.764
+0 days 01:30:55.824000,GAS,10,89.497,22.0,2.0,,,False,HARD,8.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.58,0.652,4.09,4.789,0.005,0.006,90.713
+0 days 01:32:25.249000,GAS,10,89.425,23.0,2.0,,,False,HARD,9.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.508,0.571,4.018,4.705,-0.016,-0.018,90.699
+0 days 01:33:54.822000,GAS,10,89.573,24.0,2.0,,,False,HARD,10.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.656,0.738,4.166,4.878,0.181,0.202,90.905
+0 days 01:35:24.629000,GAS,10,89.807,25.0,2.0,,,False,HARD,11.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.89,1.001,4.4,5.152,0.287,0.321,91.196
+0 days 01:36:54.839000,GAS,10,90.21,26.0,2.0,,,False,HARD,12.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,1.293,1.454,4.803,5.624,0.775,0.867,91.657
+0 days 01:38:24.528000,GAS,10,89.689,27.0,2.0,,,False,HARD,13.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.772,0.868,4.282,5.014,0.261,0.292,91.194
+0 days 01:39:54.998000,GAS,10,90.47,28.0,2.0,,,False,HARD,14.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C1,True,1.553,1.747,5.063,5.928,1.132,1.267,92.033
+0 days 01:41:25.481000,GAS,10,90.483,29.0,2.0,,,False,HARD,15.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,1.566,1.761,5.076,5.943,1.203,1.347,92.104
+0 days 01:42:54.883000,GAS,10,89.402,30.0,2.0,,,False,HARD,16.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,0.485,0.545,3.995,4.678,0.119,0.133,91.081
+0 days 01:44:24.164000,GAS,10,89.281,31.0,2.0,,,True,HARD,17.0,True,Alpine,1,13.0,True,22,Qatar Grand Prix,True,C1,True,0.364,0.409,3.874,4.536,0.335,0.377,91.018
+0 days 01:45:53.653000,GAS,10,89.489,32.0,2.0,,,False,HARD,18.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.572,0.643,4.082,4.779,0.57,0.641,91.284
+0 days 01:47:22.919000,GAS,10,89.266,33.0,2.0,,,False,HARD,19.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.349,0.393,3.859,4.518,0.658,0.743,91.119
+0 days 01:48:52.169000,GAS,10,89.25,34.0,2.0,,,True,HARD,20.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.333,0.375,3.843,4.5,0.539,0.608,91.161
+0 days 01:50:21.534000,GAS,10,89.365,35.0,2.0,,,False,HARD,21.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.448,0.504,3.958,4.634,1.129,1.28,91.333
+0 days 01:51:50.931000,GAS,10,89.397,36.0,2.0,,,False,HARD,22.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C1,True,0.48,0.54,3.99,4.672,1.105,1.252,91.423
+0 days 01:53:19.642000,GAS,10,88.711,37.0,2.0,,,True,HARD,23.0,True,Alpine,1,11.0,True,22,Qatar Grand Prix,True,C1,True,-0.206,-0.232,3.304,3.869,0.266,0.301,90.795
+0 days 01:54:48.164000,GAS,10,88.522,38.0,2.0,,,True,HARD,24.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.395,-0.444,3.115,3.647,0.069,0.078,90.664
+0 days 01:56:16.874000,GAS,10,88.71,39.0,2.0,,,False,HARD,25.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.207,-0.233,3.303,3.867,0.764,0.869,90.91
+0 days 01:57:45.388000,GAS,10,88.514,40.0,2.0,,,True,HARD,26.0,True,Alpine,1,10.0,True,22,Qatar Grand Prix,True,C1,True,-0.403,-0.453,3.107,3.638,0.506,0.575,90.772
+0 days 01:59:18.388000,GAS,10,93.0,41.0,2.0,,0 days 01:59:14.400000,False,HARD,27.0,True,Alpine,1,11.0,False,22,Qatar Grand Prix,True,C1,False,4.083,4.592,7.593,8.89,5.049,5.741,95.316
+0 days 02:01:11.496000,GAS,10,113.108,42.0,3.0,0 days 01:59:43.724000,,False,HARD,1.0,True,Alpine,1,14.0,False,22,Qatar Grand Prix,True,C1,False,24.191,27.206,27.701,32.434,24.772,28.043,115.482
+0 days 02:02:38.788000,GAS,10,87.292,43.0,3.0,,,True,HARD,2.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.625,-1.828,1.885,2.207,-0.712,-0.809,89.724
+0 days 02:04:06.089000,GAS,10,87.301,44.0,3.0,,,False,HARD,3.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.616,-1.817,1.894,2.218,-0.793,-0.9,89.79
+0 days 02:05:33.662000,GAS,10,87.573,45.0,3.0,,,False,HARD,4.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.344,-1.512,2.166,2.536,-0.34,-0.387,90.12
+0 days 02:07:01.411000,GAS,10,87.749,46.0,3.0,,,False,HARD,5.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.168,-1.314,2.342,2.742,0.0,0.0,90.354
+0 days 02:08:29.537000,GAS,10,88.126,47.0,3.0,,,False,HARD,6.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.791,-0.89,2.719,3.184,-0.126,-0.143,90.789
+0 days 02:09:57.083000,GAS,10,87.546,48.0,3.0,,,False,HARD,7.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.371,-1.542,2.139,2.504,-0.047,-0.054,90.267
+0 days 02:11:25.533000,GAS,10,88.45,49.0,3.0,,,False,HARD,8.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.467,-0.525,3.043,3.563,0.398,0.452,91.229
+0 days 02:12:55.673000,GAS,10,90.14,50.0,3.0,,,False,HARD,9.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,1.223,1.375,4.733,5.542,1.981,2.247,92.977
+0 days 02:14:23.980000,GAS,10,88.307,51.0,3.0,,,False,HARD,10.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.61,-0.686,2.9,3.396,0.298,0.339,91.202
+0 days 02:15:51.815000,GAS,10,87.835,52.0,3.0,,,False,HARD,11.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.082,-1.217,2.428,2.843,0.0,0.0,90.788
+0 days 02:17:19.942000,GAS,10,88.127,53.0,3.0,,,False,HARD,12.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.79,-0.888,2.72,3.185,0.066,0.075,91.138
+0 days 02:18:47.765000,GAS,10,87.823,54.0,3.0,,,False,HARD,13.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.094,-1.23,2.416,2.829,-0.196,-0.223,90.891
+0 days 02:20:16.156000,GAS,10,88.391,55.0,3.0,,,False,HARD,14.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-0.526,-0.592,2.984,3.494,0.393,0.447,91.517
+0 days 02:21:43.645000,GAS,10,87.489,56.0,3.0,,,False,HARD,15.0,True,Alpine,1,14.0,True,22,Qatar Grand Prix,True,C1,True,-1.428,-1.606,2.082,2.438,0.125,0.143,90.673
+0 days 00:58:37.522000,SAI,55,98.089,1.0,1.0,,,False,MEDIUM,1.0,True,Williams,1,15.0,False,22,Qatar Grand Prix,True,C2,False,9.172,10.315,12.682,14.849,1.571,1.628,98.089
+0 days 01:00:09.640000,SAI,55,92.118,2.0,1.0,,,True,MEDIUM,2.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C2,True,3.201,3.6,6.711,7.858,1.13,1.242,92.176
+0 days 01:01:40.686000,SAI,55,91.046,3.0,1.0,,,True,MEDIUM,3.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C2,True,2.129,2.394,5.639,6.603,0.586,0.648,91.162
+0 days 01:03:11.573000,SAI,55,90.887,4.0,1.0,,,True,MEDIUM,4.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C2,True,1.97,2.216,5.48,6.416,0.583,0.646,91.061
+0 days 01:04:42.783000,SAI,55,91.21,5.0,1.0,,,False,MEDIUM,5.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C2,True,2.293,2.579,5.803,6.795,0.801,0.886,91.442
+0 days 01:06:13.993000,SAI,55,91.21,6.0,1.0,,,False,MEDIUM,6.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C2,True,2.293,2.579,5.803,6.795,0.618,0.682,91.499
+0 days 01:07:45.285000,SAI,55,91.292,7.0,1.0,,,False,MEDIUM,7.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C2,True,2.375,2.671,5.885,6.891,0.806,0.891,91.639
+0 days 01:09:16.643000,SAI,55,91.358,8.0,1.0,,,False,MEDIUM,8.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C2,True,2.441,2.745,5.951,6.968,0.801,0.885,91.763
+0 days 01:10:48.024000,SAI,55,91.381,9.0,1.0,,,False,MEDIUM,9.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C2,True,2.464,2.771,5.974,6.995,0.902,0.997,91.844
+0 days 01:12:19.323000,SAI,55,91.299,10.0,1.0,,,False,MEDIUM,10.0,True,Williams,1,13.0,True,22,Qatar Grand Prix,True,C2,True,2.382,2.679,5.892,6.899,1.031,1.142,91.82
+0 days 01:14:05.962000,SAI,55,106.639,11.0,1.0,,0 days 01:14:02.198000,False,MEDIUM,11.0,True,Williams,167,15.0,False,22,Qatar Grand Prix,True,C2,False,17.722,19.931,21.232,24.86,5.041,4.962,107.218
+0 days 01:15:58.226000,SAI,55,112.264,12.0,2.0,0 days 01:14:30.369000,,False,HARD,1.0,True,Williams,1,19.0,False,22,Qatar Grand Prix,True,C1,False,23.347,26.257,26.857,31.446,21.692,23.95,112.901
+0 days 01:17:27.990000,SAI,55,89.764,13.0,2.0,,,True,HARD,2.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,0.847,0.953,4.357,5.101,0.154,0.172,90.459
+0 days 01:18:57.537000,SAI,55,89.547,14.0,2.0,,,True,HARD,3.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,0.63,0.709,4.14,4.847,-0.146,-0.163,90.3
+0 days 01:20:27.894000,SAI,55,90.357,15.0,2.0,,,False,HARD,4.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.44,1.619,4.95,5.796,0.613,0.683,91.168
+0 days 01:21:58.892000,SAI,55,90.998,16.0,2.0,,,False,HARD,5.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,2.081,2.34,5.591,6.546,0.541,0.598,91.866
+0 days 01:23:31.159000,SAI,55,92.267,17.0,2.0,,,False,HARD,6.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,3.35,3.768,6.86,8.032,2.727,3.046,93.193
+0 days 01:25:01.074000,SAI,55,89.915,18.0,2.0,,,False,HARD,7.0,True,Williams,1,16.0,True,22,Qatar Grand Prix,True,C1,True,0.998,1.122,4.508,5.278,0.573,0.641,90.899
+0 days 01:26:30.728000,SAI,55,89.654,19.0,2.0,,,False,HARD,8.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.737,0.829,4.247,4.973,0.156,0.174,90.696
+0 days 01:28:00.534000,SAI,55,89.806,20.0,2.0,,,False,HARD,9.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.889,1.0,4.399,5.151,0.324,0.362,90.906
+0 days 01:29:30.773000,SAI,55,90.239,21.0,2.0,,,False,HARD,10.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.322,1.487,4.832,5.658,0.869,0.972,91.397
+0 days 01:31:00.907000,SAI,55,90.134,22.0,2.0,,,False,HARD,11.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.217,1.369,4.727,5.535,0.642,0.717,91.35
+0 days 01:32:31.205000,SAI,55,90.298,23.0,2.0,,,False,HARD,12.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.381,1.553,4.891,5.727,0.857,0.958,91.572
+0 days 01:34:01.134000,SAI,55,89.929,24.0,2.0,,,False,HARD,13.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.012,1.138,4.522,5.295,0.537,0.601,91.261
+0 days 01:35:31.052000,SAI,55,89.918,25.0,2.0,,,False,HARD,14.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.001,1.126,4.511,5.282,0.398,0.445,91.307
+0 days 01:37:01.035000,SAI,55,89.983,26.0,2.0,,,False,HARD,15.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.066,1.199,4.576,5.358,0.548,0.613,91.43
+0 days 01:38:30.982000,SAI,55,89.947,27.0,2.0,,,False,HARD,16.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.03,1.158,4.54,5.316,0.519,0.58,91.452
+0 days 01:40:00.853000,SAI,55,89.871,28.0,2.0,,,False,HARD,17.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.954,1.073,4.464,5.227,0.533,0.597,91.434
+0 days 01:41:30.777000,SAI,55,89.924,29.0,2.0,,,False,HARD,18.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.007,1.133,4.517,5.289,0.644,0.721,91.545
+0 days 01:43:00.771000,SAI,55,89.994,30.0,2.0,,,False,HARD,19.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.077,1.211,4.587,5.371,0.711,0.796,91.673
+0 days 01:44:35.312000,SAI,55,94.541,31.0,2.0,,0 days 01:44:31.340000,False,HARD,20.0,True,Williams,1,15.0,False,22,Qatar Grand Prix,True,C1,False,5.624,6.325,9.134,10.695,5.595,6.29,96.278
+0 days 01:46:27.452000,SAI,55,112.14,32.0,3.0,0 days 01:44:59.836000,,False,HARD,1.0,True,Williams,1,18.0,False,22,Qatar Grand Prix,True,C1,False,23.223,26.118,26.733,31.301,23.221,26.115,113.935
+0 days 01:47:56.708000,SAI,55,89.256,33.0,3.0,,,True,HARD,2.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,0.339,0.381,3.849,4.507,0.648,0.731,91.109
+0 days 01:49:26.443000,SAI,55,89.735,34.0,3.0,,,False,HARD,3.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.818,0.92,4.328,5.068,1.024,1.154,91.646
+0 days 01:50:58.043000,SAI,55,91.6,35.0,3.0,,,False,HARD,4.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,2.683,3.017,6.193,7.251,3.364,3.813,93.568
+0 days 01:52:28.589000,SAI,55,90.546,36.0,3.0,,,False,HARD,5.0,True,Williams,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.629,1.832,5.139,6.017,2.254,2.553,92.572
+0 days 01:53:58.301000,SAI,55,89.712,37.0,3.0,,,False,HARD,6.0,True,Williams,1,16.0,True,22,Qatar Grand Prix,True,C1,True,0.795,0.894,4.305,5.041,1.267,1.433,91.796
+0 days 01:55:29.194000,SAI,55,90.893,38.0,3.0,,,False,HARD,7.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.976,2.222,5.486,6.423,2.44,2.759,93.035
+0 days 01:56:59.504000,SAI,55,90.31,39.0,3.0,,,False,HARD,8.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.393,1.567,4.903,5.741,2.364,2.688,92.51
+0 days 01:58:28.545000,SAI,55,89.041,40.0,3.0,,,True,HARD,9.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.124,0.139,3.634,4.255,1.033,1.174,91.299
+0 days 01:59:57.129000,SAI,55,88.584,41.0,3.0,,,True,HARD,10.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.333,-0.375,3.177,3.72,0.633,0.72,90.9
+0 days 02:01:25.963000,SAI,55,88.834,42.0,3.0,,,False,HARD,11.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.083,-0.093,3.427,4.013,0.498,0.564,91.208
+0 days 02:02:54.708000,SAI,55,88.745,43.0,3.0,,,False,HARD,12.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.172,-0.193,3.338,3.908,0.741,0.842,91.177
+0 days 02:04:23.811000,SAI,55,89.103,44.0,3.0,,,False,HARD,13.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.186,0.209,3.696,4.328,1.009,1.145,91.592
+0 days 02:05:52.713000,SAI,55,88.902,45.0,3.0,,,False,HARD,14.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.015,-0.017,3.495,4.092,0.989,1.125,91.449
+0 days 02:07:23.201000,SAI,55,90.488,46.0,3.0,,,False,HARD,15.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.571,1.767,5.081,5.949,2.739,3.121,93.093
+0 days 02:08:52.804000,SAI,55,89.603,47.0,3.0,,,False,HARD,16.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.686,0.772,4.196,4.913,1.351,1.531,92.266
+0 days 02:10:25.080000,SAI,55,92.276,48.0,3.0,,,False,HARD,17.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,3.359,3.778,6.869,8.043,4.683,5.346,94.997
+0 days 02:11:54.295000,SAI,55,89.215,49.0,3.0,,,False,HARD,18.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.298,0.335,3.808,4.459,1.163,1.321,91.994
+0 days 02:13:23.272000,SAI,55,88.977,50.0,3.0,,,False,HARD,19.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.06,0.067,3.57,4.18,0.818,0.928,91.814
+0 days 02:14:52.136000,SAI,55,88.864,51.0,3.0,,,False,HARD,20.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.053,-0.06,3.457,4.048,0.855,0.971,91.759
+0 days 02:16:21.001000,SAI,55,88.865,52.0,3.0,,,False,HARD,21.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.052,-0.058,3.458,4.049,1.03,1.173,91.818
+0 days 02:17:49.746000,SAI,55,88.745,53.0,3.0,,,False,HARD,22.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.172,-0.193,3.338,3.908,0.684,0.777,91.756
+0 days 02:19:18.606000,SAI,55,88.86,54.0,3.0,,,False,HARD,23.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.057,-0.064,3.453,4.043,0.841,0.955,91.928
+0 days 02:20:47.396000,SAI,55,88.79,55.0,3.0,,,False,HARD,24.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.127,-0.143,3.383,3.961,0.792,0.9,91.916
+0 days 02:22:15.935000,SAI,55,88.539,56.0,3.0,,,True,HARD,25.0,True,Williams,1,15.0,True,22,Qatar Grand Prix,True,C1,True,-0.378,-0.425,3.132,3.667,1.175,1.345,91.723
+0 days 00:58:38.321000,CAM,51,98.888,1.0,1.0,,,False,MEDIUM,1.0,True,Haas F1 Team,1,17.0,False,22,Qatar Grand Prix,True,C2,False,9.971,11.214,13.481,15.784,2.37,2.456,98.888
+0 days 01:00:10.428000,CAM,51,92.107,2.0,1.0,,,True,MEDIUM,2.0,True,Haas F1 Team,1,17.0,True,22,Qatar Grand Prix,True,C2,True,3.19,3.588,6.7,7.845,1.119,1.23,92.165
+0 days 01:01:41.341000,CAM,51,90.913,3.0,1.0,,,True,MEDIUM,3.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,1.996,2.245,5.506,6.447,0.453,0.501,91.029
+0 days 01:03:12.175000,CAM,51,90.834,4.0,1.0,,,True,MEDIUM,4.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,1.917,2.156,5.427,6.354,0.53,0.587,91.008
+0 days 01:04:43.362000,CAM,51,91.187,5.0,1.0,,,False,MEDIUM,5.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,2.27,2.553,5.78,6.768,0.778,0.861,91.419
+0 days 01:06:14.727000,CAM,51,91.365,6.0,1.0,,,False,MEDIUM,6.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,2.448,2.753,5.958,6.976,0.773,0.853,91.654
+0 days 01:07:46.194000,CAM,51,91.467,7.0,1.0,,,False,MEDIUM,7.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,2.55,2.868,6.06,7.095,0.981,1.084,91.814
+0 days 01:09:17.537000,CAM,51,91.343,8.0,1.0,,,False,MEDIUM,8.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,2.426,2.728,5.936,6.95,0.786,0.868,91.748
+0 days 01:10:48.789000,CAM,51,91.252,9.0,1.0,,,False,MEDIUM,9.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,2.335,2.626,5.845,6.844,0.773,0.854,91.715
+0 days 01:12:25.521000,CAM,51,96.732,10.0,1.0,,0 days 01:12:21.489000,False,MEDIUM,10.0,True,Haas F1 Team,1,18.0,False,22,Qatar Grand Prix,True,C2,False,7.815,8.789,11.325,13.26,6.464,7.161,97.253
+0 days 01:14:29.850000,CAM,51,124.329,11.0,2.0,0 days 01:12:51.437000,,False,HARD,1.0,True,Haas F1 Team,167,20.0,False,22,Qatar Grand Prix,True,C1,False,35.412,39.826,38.922,45.572,22.731,22.373,124.908
+0 days 01:15:59.274000,CAM,51,89.424,12.0,2.0,,,True,HARD,2.0,True,Haas F1 Team,1,20.0,True,22,Qatar Grand Prix,True,C1,True,0.507,0.57,4.017,4.703,-1.148,-1.267,90.061
+0 days 01:17:28.730000,CAM,51,89.456,13.0,2.0,,,False,HARD,3.0,True,Haas F1 Team,1,19.0,True,22,Qatar Grand Prix,True,C1,True,0.539,0.606,4.049,4.741,-0.154,-0.172,90.151
+0 days 01:18:58.177000,CAM,51,89.447,14.0,2.0,,,False,HARD,4.0,True,Haas F1 Team,1,19.0,True,22,Qatar Grand Prix,True,C1,True,0.53,0.596,4.04,4.73,-0.246,-0.274,90.2
+0 days 01:20:28.323000,CAM,51,90.146,15.0,2.0,,,False,HARD,5.0,True,Haas F1 Team,1,19.0,True,22,Qatar Grand Prix,True,C1,True,1.229,1.382,4.739,5.549,0.402,0.448,90.957
+0 days 01:21:59.385000,CAM,51,91.062,16.0,2.0,,,False,HARD,6.0,True,Haas F1 Team,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.145,2.412,5.655,6.621,0.605,0.669,91.93
+0 days 01:23:31.753000,CAM,51,92.368,17.0,2.0,,,False,HARD,7.0,True,Haas F1 Team,1,18.0,True,22,Qatar Grand Prix,True,C1,True,3.451,3.881,6.961,8.15,2.828,3.158,93.294
+0 days 01:25:03.017000,CAM,51,91.264,18.0,2.0,,,False,HARD,8.0,True,Haas F1 Team,1,17.0,True,22,Qatar Grand Prix,True,C1,True,2.347,2.64,5.857,6.858,1.922,2.151,92.248
+0 days 01:26:32.830000,CAM,51,89.813,19.0,2.0,,,False,HARD,9.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,0.896,1.008,4.406,5.159,0.315,0.352,90.855
+0 days 01:28:03.180000,CAM,51,90.35,20.0,2.0,,,False,HARD,10.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.433,1.612,4.943,5.788,0.868,0.97,91.45
+0 days 01:29:33.051000,CAM,51,89.871,21.0,2.0,,,False,HARD,11.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,0.954,1.073,4.464,5.227,0.501,0.561,91.029
+0 days 01:31:03.359000,CAM,51,90.308,22.0,2.0,,,False,HARD,12.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.391,1.564,4.901,5.738,0.816,0.912,91.524
+0 days 01:32:33.164000,CAM,51,89.805,23.0,2.0,,,False,HARD,13.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,0.888,0.999,4.398,5.149,0.364,0.407,91.079
+0 days 01:34:03.525000,CAM,51,90.361,24.0,2.0,,,False,HARD,14.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.444,1.624,4.954,5.8,0.969,1.084,91.693
+0 days 01:35:33.734000,CAM,51,90.209,25.0,2.0,,,False,HARD,15.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.292,1.453,4.802,5.622,0.689,0.77,91.598
+0 days 01:37:03.826000,CAM,51,90.092,26.0,2.0,,,False,HARD,16.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.175,1.321,4.685,5.485,0.657,0.735,91.539
+0 days 01:38:34.006000,CAM,51,90.18,27.0,2.0,,,False,HARD,17.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.263,1.42,4.773,5.589,0.752,0.841,91.685
+0 days 01:40:04.345000,CAM,51,90.339,28.0,2.0,,,False,HARD,18.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.422,1.599,4.932,5.775,1.001,1.12,91.902
+0 days 01:41:34.589000,CAM,51,90.244,29.0,2.0,,,False,HARD,19.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,1.327,1.492,4.837,5.663,0.964,1.08,91.865
+0 days 01:43:07.185000,CAM,51,92.596,30.0,2.0,,,False,HARD,20.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,3.679,4.138,7.189,8.417,3.313,3.711,94.275
+0 days 01:44:38.403000,CAM,51,91.218,31.0,2.0,,,False,HARD,21.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C1,True,2.301,2.588,5.811,6.804,2.272,2.554,92.955
+0 days 01:46:08.500000,CAM,51,90.097,32.0,2.0,,,False,HARD,22.0,True,Haas F1 Team,1,15.0,True,22,Qatar Grand Prix,True,C1,True,1.18,1.327,4.69,5.491,1.178,1.325,91.892
+0 days 01:47:38.326000,CAM,51,89.826,33.0,2.0,,,False,HARD,23.0,True,Haas F1 Team,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.909,1.022,4.419,5.174,1.218,1.375,91.679
+0 days 01:49:08.050000,CAM,51,89.724,34.0,2.0,,,False,HARD,24.0,True,Haas F1 Team,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.807,0.908,4.317,5.055,1.013,1.142,91.635
+0 days 01:50:37.851000,CAM,51,89.801,35.0,2.0,,,False,HARD,25.0,True,Haas F1 Team,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.884,0.994,4.394,5.145,1.565,1.774,91.769
+0 days 01:52:07.567000,CAM,51,89.716,36.0,2.0,,,False,HARD,26.0,True,Haas F1 Team,1,15.0,True,22,Qatar Grand Prix,True,C1,True,0.799,0.899,4.309,5.045,1.424,1.613,91.742
+0 days 01:53:42.225000,CAM,51,94.658,37.0,2.0,,0 days 01:53:38.321000,False,HARD,27.0,True,Haas F1 Team,1,15.0,False,22,Qatar Grand Prix,True,C1,False,5.741,6.457,9.251,10.832,6.213,7.025,96.742
+0 days 01:55:35.575000,CAM,51,113.35,38.0,3.0,0 days 01:54:09.306000,,False,MEDIUM,1.0,True,Haas F1 Team,1,16.0,False,22,Qatar Grand Prix,True,C2,False,24.433,27.478,27.943,32.717,24.897,28.147,115.492
+0 days 01:57:03.171000,CAM,51,87.596,39.0,3.0,,,True,MEDIUM,2.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,-1.321,-1.486,2.189,2.563,-0.35,-0.398,89.796
+0 days 01:58:31.179000,CAM,51,88.008,40.0,3.0,,,False,MEDIUM,3.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,-0.909,-1.022,2.601,3.045,0.0,0.0,90.266
+0 days 01:59:59.652000,CAM,51,88.473,41.0,3.0,,,False,MEDIUM,4.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,-0.444,-0.499,3.066,3.59,0.522,0.594,90.789
+0 days 02:01:28.513000,CAM,51,88.861,42.0,3.0,,,False,MEDIUM,5.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,-0.056,-0.063,3.454,4.044,0.525,0.594,91.235
+0 days 02:02:57.020000,CAM,51,88.507,43.0,3.0,,,False,MEDIUM,6.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,-0.41,-0.461,3.1,3.63,0.503,0.572,90.939
+0 days 02:04:25.665000,CAM,51,88.645,44.0,3.0,,,False,MEDIUM,7.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,-0.272,-0.306,3.238,3.791,0.551,0.625,91.134
+0 days 02:05:55.894000,CAM,51,90.229,45.0,3.0,,,False,MEDIUM,8.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,1.312,1.476,4.822,5.646,2.316,2.634,92.776
+0 days 02:07:25.532000,CAM,51,89.638,46.0,3.0,,,False,MEDIUM,9.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,0.721,0.811,4.231,4.954,1.889,2.153,92.243
+0 days 02:08:56.425000,CAM,51,90.893,47.0,3.0,,,False,MEDIUM,10.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,1.976,2.222,5.486,6.423,2.641,2.993,93.556
+0 days 02:10:26.146000,CAM,51,89.721,48.0,3.0,,,False,MEDIUM,11.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,0.804,0.904,4.314,5.051,2.128,2.429,92.442
+0 days 02:11:55.216000,CAM,51,89.07,49.0,3.0,,,False,MEDIUM,12.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,0.153,0.172,3.663,4.289,1.018,1.156,91.849
+0 days 02:13:24.535000,CAM,51,89.319,50.0,3.0,,,False,MEDIUM,13.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,0.402,0.452,3.912,4.58,1.16,1.316,92.156
+0 days 02:14:53.614000,CAM,51,89.079,51.0,3.0,,,False,MEDIUM,14.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,0.162,0.182,3.672,4.299,1.07,1.216,91.974
+0 days 02:16:22.711000,CAM,51,89.097,52.0,3.0,,,False,MEDIUM,15.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,0.18,0.202,3.69,4.32,1.262,1.437,92.05
+0 days 02:17:52.273000,CAM,51,89.562,53.0,3.0,,,False,MEDIUM,16.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,0.645,0.725,4.155,4.865,1.501,1.705,92.573
+0 days 02:19:22.914000,CAM,51,90.641,54.0,3.0,,,False,MEDIUM,17.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,1.724,1.939,5.234,6.128,2.622,2.979,93.709
+0 days 02:20:56.660000,CAM,51,93.746,55.0,3.0,,,False,MEDIUM,18.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,4.829,5.431,8.339,9.764,5.748,6.532,96.872
+0 days 02:22:33.304000,CAM,51,96.644,56.0,3.0,,,False,MEDIUM,19.0,True,Haas F1 Team,1,16.0,True,22,Qatar Grand Prix,True,C2,True,7.727,8.69,11.237,13.157,9.28,10.622,99.828
+0 days 00:58:37.989000,ALB,23,98.556,1.0,1.0,,,False,MEDIUM,1.0,True,Williams,1,16.0,False,22,Qatar Grand Prix,True,C2,False,9.639,10.84,13.149,15.396,2.038,2.112,98.556
+0 days 01:00:10.334000,ALB,23,92.345,2.0,1.0,,,True,MEDIUM,2.0,True,Williams,1,16.0,True,22,Qatar Grand Prix,True,C2,True,3.428,3.855,6.938,8.123,1.357,1.491,92.403
+0 days 01:01:43.013000,ALB,23,92.679,3.0,1.0,,,False,MEDIUM,3.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C2,True,3.762,4.231,7.272,8.515,2.219,2.453,92.795
+0 days 01:03:14.190000,ALB,23,91.177,4.0,1.0,,,True,MEDIUM,4.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C2,True,2.26,2.542,5.77,6.756,0.873,0.967,91.351
+0 days 01:04:45.170000,ALB,23,90.98,5.0,1.0,,,True,MEDIUM,5.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C2,True,2.063,2.32,5.573,6.525,0.571,0.632,91.212
+0 days 01:06:16.332000,ALB,23,91.162,6.0,1.0,,,False,MEDIUM,6.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C2,True,2.245,2.525,5.755,6.738,0.57,0.629,91.451
+0 days 01:07:47.920000,ALB,23,91.588,7.0,1.0,,,False,MEDIUM,7.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C2,True,2.671,3.004,6.181,7.237,1.102,1.218,91.935
+0 days 01:09:19.481000,ALB,23,91.561,8.0,1.0,,,False,MEDIUM,8.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C2,True,2.644,2.974,6.154,7.205,1.004,1.109,91.966
+0 days 01:10:52.564000,ALB,23,93.083,9.0,1.0,,,False,MEDIUM,9.0,True,Williams,1,19.0,True,22,Qatar Grand Prix,True,C2,True,4.166,4.685,7.676,8.988,2.604,2.878,93.546
+0 days 01:12:24.281000,ALB,23,91.717,10.0,1.0,,,False,MEDIUM,10.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.8,3.149,6.31,7.388,1.449,1.605,92.238
+0 days 01:14:06.968000,ALB,23,102.687,11.0,1.0,,,False,MEDIUM,11.0,True,Williams,167,16.0,False,22,Qatar Grand Prix,True,C2,False,13.77,15.486,17.28,20.233,1.089,1.072,103.266
+0 days 01:15:38.125000,ALB,23,91.157,12.0,1.0,,,False,MEDIUM,12.0,True,Williams,1,13.0,True,22,Qatar Grand Prix,True,C2,True,2.24,2.519,5.75,6.732,0.585,0.646,91.794
+0 days 01:17:09.130000,ALB,23,91.005,13.0,1.0,,,False,MEDIUM,13.0,True,Williams,1,13.0,True,22,Qatar Grand Prix,True,C2,True,2.088,2.348,5.598,6.554,1.395,1.557,91.7
+0 days 01:18:40.030000,ALB,23,90.9,14.0,1.0,,,True,MEDIUM,14.0,True,Williams,1,12.0,True,22,Qatar Grand Prix,True,C2,True,1.983,2.23,5.493,6.432,1.207,1.346,91.653
+0 days 01:20:11.752000,ALB,23,91.722,15.0,1.0,,,False,MEDIUM,15.0,True,Williams,1,12.0,True,22,Qatar Grand Prix,True,C2,True,2.805,3.155,6.315,7.394,1.978,2.204,92.533
+0 days 01:21:47.003000,ALB,23,95.251,16.0,1.0,,0 days 01:21:43.089000,False,MEDIUM,16.0,True,Williams,1,14.0,False,22,Qatar Grand Prix,True,C2,False,6.334,7.123,9.844,11.526,4.794,5.3,96.119
+0 days 01:23:39.265000,ALB,23,112.262,17.0,2.0,0 days 01:22:10.922000,,False,HARD,1.0,True,Williams,1,19.0,False,22,Qatar Grand Prix,True,C1,False,23.345,26.255,26.855,31.444,22.722,25.376,113.188
+0 days 01:25:09.135000,ALB,23,89.87,18.0,2.0,,,True,HARD,2.0,True,Williams,1,19.0,True,22,Qatar Grand Prix,True,C1,True,0.953,1.072,4.463,5.226,0.528,0.591,90.854
+0 days 01:26:38.992000,ALB,23,89.857,19.0,2.0,,,True,HARD,3.0,True,Williams,1,19.0,True,22,Qatar Grand Prix,True,C1,True,0.94,1.057,4.45,5.21,0.359,0.401,90.899
+0 days 01:28:10.206000,ALB,23,91.214,20.0,2.0,,,False,HARD,4.0,True,Williams,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.297,2.583,5.807,6.799,1.732,1.936,92.314
+0 days 01:29:39.752000,ALB,23,89.546,21.0,2.0,,,True,HARD,5.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,0.629,0.707,4.139,4.846,0.176,0.197,90.704
+0 days 01:31:09.554000,ALB,23,89.802,22.0,2.0,,,False,HARD,6.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,0.885,0.995,4.395,5.146,0.31,0.346,91.018
+0 days 01:32:39.532000,ALB,23,89.978,23.0,2.0,,,False,HARD,7.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.061,1.193,4.571,5.352,0.537,0.6,91.252
+0 days 01:34:09.639000,ALB,23,90.107,24.0,2.0,,,False,HARD,8.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.19,1.338,4.7,5.503,0.715,0.8,91.439
+0 days 01:35:39.923000,ALB,23,90.284,25.0,2.0,,,False,HARD,9.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.367,1.537,4.877,5.71,0.764,0.853,91.673
+0 days 01:37:11.052000,ALB,23,91.129,26.0,2.0,,,False,HARD,10.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,2.212,2.488,5.722,6.7,1.694,1.894,92.576
+0 days 01:38:43.180000,ALB,23,92.128,27.0,2.0,,,False,HARD,11.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,3.211,3.611,6.721,7.869,2.7,3.019,93.633
+0 days 01:40:13.936000,ALB,23,90.756,28.0,2.0,,,False,HARD,12.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.839,2.068,5.349,6.263,1.418,1.587,92.319
+0 days 01:41:44.659000,ALB,23,90.723,29.0,2.0,,,False,HARD,13.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.806,2.031,5.316,6.224,1.443,1.616,92.344
+0 days 01:43:15.310000,ALB,23,90.651,30.0,2.0,,,False,HARD,14.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.734,1.95,5.244,6.14,1.368,1.532,92.33
+0 days 01:44:47.663000,ALB,23,92.353,31.0,2.0,,,False,HARD,15.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,3.436,3.864,6.946,8.133,3.407,3.83,94.09
+0 days 01:46:18.848000,ALB,23,91.185,32.0,2.0,,,False,HARD,16.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,2.268,2.551,5.778,6.765,2.266,2.548,92.98
+0 days 01:47:56.699000,ALB,23,97.851,33.0,2.0,,0 days 01:47:52.699000,False,HARD,17.0,True,Williams,1,17.0,False,22,Qatar Grand Prix,True,C1,False,8.934,10.048,12.444,14.57,9.243,10.431,99.704
+0 days 01:50:00.643000,ALB,23,123.944,34.0,3.0,0 days 01:48:32.292000,,False,HARD,1.0,True,Williams,1,19.0,False,22,Qatar Grand Prix,True,C1,False,35.027,39.393,38.537,45.122,35.233,39.717,125.855
+0 days 01:51:32.983000,ALB,23,92.34,35.0,3.0,,,False,HARD,2.0,True,Williams,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.423,3.85,6.933,8.118,4.104,4.651,94.308
+0 days 01:53:01.729000,ALB,23,88.746,36.0,3.0,,,True,HARD,3.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,-0.171,-0.192,3.339,3.91,0.454,0.514,90.772
+0 days 01:54:30.570000,ALB,23,88.841,37.0,3.0,,,False,HARD,4.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,-0.076,-0.085,3.434,4.021,0.396,0.448,90.925
+0 days 01:55:59.922000,ALB,23,89.352,38.0,3.0,,,False,HARD,5.0,True,Williams,1,18.0,True,22,Qatar Grand Prix,True,C1,True,0.435,0.489,3.945,4.619,0.899,1.016,91.494
+0 days 01:57:28.735000,ALB,23,88.813,39.0,3.0,,,False,HARD,6.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,-0.104,-0.117,3.406,3.988,0.867,0.986,91.013
+0 days 01:58:57.233000,ALB,23,88.498,40.0,3.0,,,True,HARD,7.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,-0.419,-0.471,3.091,3.619,0.49,0.557,90.756
+0 days 02:00:26.441000,ALB,23,89.208,41.0,3.0,,,False,HARD,8.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.291,0.327,3.801,4.45,1.257,1.429,91.524
+0 days 02:01:55.471000,ALB,23,89.03,42.0,3.0,,,False,HARD,9.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.113,0.127,3.623,4.242,0.694,0.786,91.404
+0 days 02:03:24.402000,ALB,23,88.931,43.0,3.0,,,False,HARD,10.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.014,0.016,3.524,4.126,0.927,1.053,91.363
+0 days 02:04:53.351000,ALB,23,88.949,44.0,3.0,,,False,HARD,11.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.032,0.036,3.542,4.147,0.855,0.971,91.438
+0 days 02:06:22.357000,ALB,23,89.006,45.0,3.0,,,False,HARD,12.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.089,0.1,3.599,4.214,1.093,1.243,91.553
+0 days 02:07:51.479000,ALB,23,89.122,46.0,3.0,,,False,HARD,13.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.205,0.231,3.715,4.35,1.373,1.565,91.727
+0 days 02:09:20.654000,ALB,23,89.175,47.0,3.0,,,False,HARD,14.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.258,0.29,3.768,4.412,0.923,1.046,91.838
+0 days 02:10:49.814000,ALB,23,89.16,48.0,3.0,,,False,HARD,15.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.243,0.273,3.753,4.394,1.567,1.789,91.881
+0 days 02:12:18.917000,ALB,23,89.103,49.0,3.0,,,False,HARD,16.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.186,0.209,3.696,4.328,1.051,1.194,91.882
+0 days 02:13:50.051000,ALB,23,91.134,50.0,3.0,,,False,HARD,17.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,2.217,2.493,5.727,6.706,2.975,3.375,93.971
+0 days 02:15:19.012000,ALB,23,88.961,51.0,3.0,,,False,HARD,18.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.044,0.049,3.554,4.161,0.952,1.082,91.856
+0 days 02:16:47.702000,ALB,23,88.69,52.0,3.0,,,False,HARD,19.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,-0.227,-0.255,3.283,3.844,0.855,0.973,91.643
+0 days 02:18:16.539000,ALB,23,88.837,53.0,3.0,,,False,HARD,20.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,-0.08,-0.09,3.43,4.016,0.776,0.881,91.848
+0 days 02:19:45.356000,ALB,23,88.817,54.0,3.0,,,False,HARD,21.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,-0.1,-0.112,3.41,3.993,0.798,0.907,91.885
+0 days 02:21:14.486000,ALB,23,89.13,55.0,3.0,,,False,HARD,22.0,True,Williams,1,17.0,True,22,Qatar Grand Prix,True,C1,True,0.213,0.24,3.723,4.359,1.132,1.286,92.256
+0 days 00:58:40.573000,PER,11,101.14,1.0,1.0,,,False,HARD,1.0,True,Cadillac,1,21.0,False,22,Qatar Grand Prix,True,C1,False,12.223,13.747,15.733,18.421,4.622,4.789,101.14
+0 days 01:00:12.905000,PER,11,92.332,2.0,1.0,,,True,HARD,2.0,True,Cadillac,1,21.0,True,22,Qatar Grand Prix,True,C1,True,3.415,3.841,6.925,8.108,1.344,1.477,92.39
+0 days 01:01:45.476000,PER,11,92.571,3.0,1.0,,,False,HARD,3.0,True,Cadillac,1,22.0,True,22,Qatar Grand Prix,True,C1,True,3.654,4.109,7.164,8.388,2.111,2.334,92.687
+0 days 01:03:17.501000,PER,11,92.025,4.0,1.0,,,True,HARD,4.0,True,Cadillac,1,22.0,True,22,Qatar Grand Prix,True,C1,True,3.108,3.495,6.618,7.749,1.721,1.906,92.199
+0 days 01:04:49.446000,PER,11,91.945,5.0,1.0,,,True,HARD,5.0,True,Cadillac,1,22.0,True,22,Qatar Grand Prix,True,C1,True,3.028,3.405,6.538,7.655,1.536,1.699,92.177
+0 days 01:06:21.675000,PER,11,92.229,6.0,1.0,,,False,HARD,6.0,True,Cadillac,1,22.0,True,22,Qatar Grand Prix,True,C1,True,3.312,3.725,6.822,7.988,1.637,1.807,92.518
+0 days 01:07:54.189000,PER,11,92.514,7.0,1.0,,,False,HARD,7.0,True,Cadillac,1,22.0,True,22,Qatar Grand Prix,True,C1,True,3.597,4.045,7.107,8.321,2.028,2.241,92.861
+0 days 01:09:26.429000,PER,11,92.24,8.0,1.0,,,False,HARD,8.0,True,Cadillac,1,21.0,True,22,Qatar Grand Prix,True,C1,True,3.323,3.737,6.833,8.001,1.683,1.858,92.645
+0 days 01:10:58.661000,PER,11,92.232,9.0,1.0,,,False,HARD,9.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,3.315,3.728,6.825,7.991,1.753,1.937,92.695
+0 days 01:12:31.131000,PER,11,92.47,10.0,1.0,,,False,HARD,10.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.553,3.996,7.063,8.27,2.202,2.439,92.991
+0 days 01:14:12.994000,PER,11,101.863,11.0,1.0,,,False,HARD,11.0,True,Cadillac,167,17.0,False,22,Qatar Grand Prix,True,C1,False,12.946,14.56,16.456,19.268,0.265,0.261,102.442
+0 days 01:15:46.155000,PER,11,93.161,12.0,1.0,,,False,HARD,12.0,True,Cadillac,1,16.0,True,22,Qatar Grand Prix,True,C1,True,4.244,4.773,7.754,9.079,2.589,2.858,93.798
+0 days 01:17:18.817000,PER,11,92.662,13.0,1.0,,,False,HARD,13.0,True,Cadillac,1,16.0,True,22,Qatar Grand Prix,True,C1,True,3.745,4.212,7.255,8.495,3.052,3.406,93.357
+0 days 01:18:52.810000,PER,11,93.993,14.0,1.0,,,False,HARD,14.0,True,Cadillac,1,17.0,True,22,Qatar Grand Prix,True,C1,True,5.076,5.709,8.586,10.053,4.3,4.794,94.746
+0 days 01:20:25.739000,PER,11,92.929,15.0,1.0,,,False,HARD,15.0,True,Cadillac,1,16.0,True,22,Qatar Grand Prix,True,C1,True,4.012,4.512,7.522,8.807,3.185,3.549,93.74
+0 days 01:21:58.113000,PER,11,92.374,16.0,1.0,,,False,HARD,16.0,True,Cadillac,1,16.0,True,22,Qatar Grand Prix,True,C1,True,3.457,3.888,6.967,8.157,1.917,2.119,93.242
+0 days 01:23:30.880000,PER,11,92.767,17.0,1.0,,,False,HARD,17.0,True,Cadillac,1,16.0,True,22,Qatar Grand Prix,True,C1,True,3.85,4.33,7.36,8.618,3.227,3.604,93.693
+0 days 01:25:04.852000,PER,11,93.972,18.0,1.0,,,False,HARD,18.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,5.055,5.685,8.565,10.028,4.63,5.182,94.956
+0 days 01:26:37.080000,PER,11,92.228,19.0,1.0,,,False,HARD,19.0,True,Cadillac,1,17.0,True,22,Qatar Grand Prix,True,C1,True,3.311,3.724,6.821,7.986,2.73,3.05,93.27
+0 days 01:28:09.790000,PER,11,92.71,20.0,1.0,,,False,HARD,20.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,3.793,4.266,7.303,8.551,3.228,3.607,93.81
+0 days 01:29:47.541000,PER,11,97.751,21.0,1.0,,0 days 01:29:43.363000,False,HARD,21.0,True,Cadillac,1,19.0,False,22,Qatar Grand Prix,True,C1,False,8.834,9.935,12.344,14.453,8.381,9.378,98.909
+0 days 01:31:40.877000,PER,11,113.336,22.0,2.0,0 days 01:30:12.905000,,False,HARD,1.0,True,Cadillac,1,21.0,False,22,Qatar Grand Prix,True,C1,False,24.419,27.463,27.929,32.701,23.844,26.644,114.552
+0 days 01:33:10.941000,PER,11,90.064,23.0,2.0,,,True,HARD,2.0,True,Cadillac,1,21.0,True,22,Qatar Grand Prix,True,C1,True,1.147,1.29,4.657,5.453,0.623,0.697,91.338
+0 days 01:34:41.136000,PER,11,90.195,24.0,2.0,,,False,HARD,3.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,1.278,1.437,4.788,5.606,0.803,0.898,91.527
+0 days 01:36:11.238000,PER,11,90.102,25.0,2.0,,,False,HARD,4.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,1.185,1.333,4.695,5.497,0.582,0.65,91.491
+0 days 01:37:41.322000,PER,11,90.084,26.0,2.0,,,False,HARD,5.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,1.167,1.312,4.677,5.476,0.649,0.726,91.531
+0 days 01:39:12.869000,PER,11,91.547,27.0,2.0,,,False,HARD,6.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,2.63,2.958,6.14,7.189,2.119,2.37,93.052
+0 days 01:40:43.613000,PER,11,90.744,28.0,2.0,,,False,HARD,7.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,1.827,2.055,5.337,6.249,1.406,1.574,92.307
+0 days 01:42:14.447000,PER,11,90.834,29.0,2.0,,,False,HARD,8.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,1.917,2.156,5.427,6.354,1.554,1.741,92.455
+0 days 01:43:47.164000,PER,11,92.717,30.0,2.0,,,False,HARD,9.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.8,4.274,7.31,8.559,3.434,3.846,94.396
+0 days 01:45:17.275000,PER,11,90.111,31.0,2.0,,,False,HARD,10.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,1.194,1.343,4.704,5.508,1.165,1.31,91.848
+0 days 01:46:49.209000,PER,11,91.934,32.0,2.0,,,False,HARD,11.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.017,3.393,6.527,7.642,3.015,3.391,93.729
+0 days 01:48:20.016000,PER,11,90.807,33.0,2.0,,,False,HARD,12.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,1.89,2.126,5.4,6.323,2.199,2.482,92.66
+0 days 01:49:51.059000,PER,11,91.043,34.0,2.0,,,False,HARD,13.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,2.126,2.391,5.636,6.599,2.332,2.629,92.954
+0 days 01:51:22.768000,PER,11,91.709,35.0,2.0,,,False,HARD,14.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,2.792,3.14,6.302,7.379,3.473,3.936,93.677
+0 days 01:52:53.951000,PER,11,91.183,36.0,2.0,,,False,HARD,15.0,True,Cadillac,1,17.0,True,22,Qatar Grand Prix,True,C1,True,2.266,2.548,5.776,6.763,2.891,3.274,93.209
+0 days 01:54:27.826000,PER,11,93.875,37.0,2.0,,,False,HARD,16.0,True,Cadillac,1,17.0,True,22,Qatar Grand Prix,True,C1,True,4.958,5.576,8.468,9.915,5.43,6.139,95.959
+0 days 01:55:59.561000,PER,11,91.735,38.0,2.0,,,False,HARD,17.0,True,Cadillac,1,17.0,True,22,Qatar Grand Prix,True,C1,True,2.818,3.169,6.328,7.409,3.282,3.71,93.877
+0 days 01:57:31.959000,PER,11,92.398,39.0,2.0,,,False,HARD,18.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,3.481,3.915,6.991,8.186,4.452,5.062,94.598
+0 days 01:59:03.309000,PER,11,91.35,40.0,2.0,,,False,HARD,19.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,2.433,2.736,5.943,6.958,3.342,3.797,93.608
+0 days 02:00:34.032000,PER,11,90.723,41.0,2.0,,,False,HARD,20.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.806,2.031,5.316,6.224,2.772,3.152,93.039
+0 days 02:02:04.528000,PER,11,90.496,42.0,2.0,,,False,HARD,21.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.579,1.776,5.089,5.959,2.16,2.445,92.87
+0 days 02:03:37.368000,PER,11,92.84,43.0,2.0,,,False,HARD,22.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,3.923,4.412,7.433,8.703,4.836,5.495,95.272
+0 days 02:05:08.149000,PER,11,90.781,44.0,2.0,,,False,HARD,23.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C1,True,1.864,2.096,5.374,6.292,2.687,3.05,93.27
+0 days 02:06:47.334000,PER,11,99.185,45.0,2.0,,0 days 02:06:43.204000,False,HARD,24.0,True,Cadillac,1,18.0,False,22,Qatar Grand Prix,True,C1,False,10.268,11.548,13.778,16.132,11.272,12.822,101.732
+0 days 02:08:41.067000,PER,11,113.733,46.0,3.0,0 days 02:07:14.226000,,False,MEDIUM,1.0,True,Cadillac,1,18.0,False,22,Qatar Grand Prix,True,C2,False,24.816,27.909,28.326,33.166,25.984,29.612,116.338
+0 days 02:10:09.624000,PER,11,88.557,47.0,3.0,,,True,MEDIUM,2.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,-0.36,-0.405,3.15,3.688,0.305,0.346,91.22
+0 days 02:11:38.351000,PER,11,88.727,48.0,3.0,,,False,MEDIUM,3.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,-0.19,-0.214,3.32,3.887,1.134,1.295,91.448
+0 days 02:13:07.099000,PER,11,88.748,49.0,3.0,,,False,MEDIUM,4.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,-0.169,-0.19,3.341,3.912,0.696,0.79,91.527
+0 days 02:14:35.863000,PER,11,88.764,50.0,3.0,,,False,MEDIUM,5.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,-0.153,-0.172,3.357,3.931,0.605,0.686,91.601
+0 days 02:16:04.731000,PER,11,88.868,51.0,3.0,,,False,MEDIUM,6.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,-0.049,-0.055,3.461,4.052,0.859,0.976,91.763
+0 days 02:17:36.935000,PER,11,92.204,52.0,3.0,,,False,MEDIUM,7.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,3.287,3.697,6.797,7.958,4.369,4.974,95.157
+0 days 02:19:07.334000,PER,11,90.399,53.0,3.0,,,False,MEDIUM,8.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,1.482,1.667,4.992,5.845,2.338,2.655,93.41
+0 days 02:20:37.556000,PER,11,90.222,54.0,3.0,,,False,MEDIUM,9.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,1.305,1.468,4.815,5.638,2.203,2.503,93.29
+0 days 02:22:07.503000,PER,11,89.947,55.0,3.0,,,False,MEDIUM,10.0,True,Cadillac,1,18.0,True,22,Qatar Grand Prix,True,C2,True,1.03,1.158,4.54,5.316,1.949,2.215,93.073
+0 days 00:58:39.405000,BOT,77,99.972,1.0,1.0,,,False,MEDIUM,1.0,True,Cadillac,1,19.0,False,22,Qatar Grand Prix,True,C2,False,11.055,12.433,14.565,17.054,3.454,3.579,99.972
+0 days 01:00:11.713000,BOT,77,92.308,2.0,1.0,,,True,MEDIUM,2.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C2,True,3.391,3.814,6.901,8.08,1.32,1.451,92.366
+0 days 01:01:43.889000,BOT,77,92.176,3.0,1.0,,,True,MEDIUM,3.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C2,True,3.259,3.665,6.769,7.926,1.716,1.897,92.292
+0 days 01:03:15.311000,BOT,77,91.422,4.0,1.0,,,True,MEDIUM,4.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C2,True,2.505,2.817,6.015,7.043,1.118,1.238,91.596
+0 days 01:04:47.111000,BOT,77,91.8,5.0,1.0,,,False,MEDIUM,5.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C2,True,2.883,3.242,6.393,7.485,1.391,1.539,92.032
+0 days 01:06:19.565000,BOT,77,92.454,6.0,1.0,,,False,MEDIUM,6.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C2,True,3.537,3.978,7.047,8.251,1.862,2.055,92.743
+0 days 01:07:51.336000,BOT,77,91.771,7.0,1.0,,,False,MEDIUM,7.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C2,True,2.854,3.21,6.364,7.451,1.285,1.42,92.118
+0 days 01:09:23.816000,BOT,77,92.48,8.0,1.0,,,False,MEDIUM,8.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C2,True,3.563,4.007,7.073,8.282,1.923,2.124,92.885
+0 days 01:11:00.626000,BOT,77,96.81,9.0,1.0,,0 days 01:10:56.508000,False,MEDIUM,9.0,True,Cadillac,1,21.0,False,22,Qatar Grand Prix,True,C2,False,7.893,8.877,11.403,13.351,6.331,6.997,97.273
+0 days 01:12:56.904000,BOT,77,116.278,10.0,2.0,0 days 01:11:26.975000,,False,HARD,1.0,True,Cadillac,16,21.0,False,22,Qatar Grand Prix,True,C1,False,27.361,30.771,30.871,36.146,26.01,28.814,116.799
+0 days 01:14:39.710000,BOT,77,102.806,11.0,2.0,,,False,HARD,2.0,True,Cadillac,671,21.0,False,22,Qatar Grand Prix,True,C1,False,13.889,15.62,17.399,20.372,1.208,1.189,103.385
+0 days 01:16:10.273000,BOT,77,90.563,12.0,2.0,,,True,HARD,3.0,True,Cadillac,1,21.0,True,22,Qatar Grand Prix,True,C1,True,1.646,1.851,5.156,6.037,-0.009,-0.01,91.2
+0 days 01:17:40.971000,BOT,77,90.698,13.0,2.0,,,False,HARD,4.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,1.781,2.003,5.291,6.195,1.088,1.214,91.393
+0 days 01:19:12.161000,BOT,77,91.19,14.0,2.0,,,False,HARD,5.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,2.273,2.556,5.783,6.771,1.497,1.669,91.943
+0 days 01:20:43.076000,BOT,77,90.915,15.0,2.0,,,False,HARD,6.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,1.998,2.247,5.508,6.449,1.171,1.305,91.726
+0 days 01:22:14.007000,BOT,77,90.931,16.0,2.0,,,False,HARD,7.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,2.014,2.265,5.524,6.468,0.474,0.524,91.799
+0 days 01:23:45.217000,BOT,77,91.21,17.0,2.0,,,False,HARD,8.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,2.293,2.579,5.803,6.795,1.67,1.865,92.136
+0 days 01:25:16.290000,BOT,77,91.073,18.0,2.0,,,False,HARD,9.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,2.156,2.425,5.666,6.634,1.731,1.937,92.057
+0 days 01:26:47.391000,BOT,77,91.101,19.0,2.0,,,False,HARD,10.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,2.184,2.456,5.694,6.667,1.603,1.791,92.143
+0 days 01:28:18.948000,BOT,77,91.557,20.0,2.0,,,False,HARD,11.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,2.64,2.969,6.15,7.201,2.075,2.319,92.657
+0 days 01:29:51.984000,BOT,77,93.036,21.0,2.0,,,False,HARD,12.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,4.119,4.632,7.629,8.933,3.666,4.102,94.194
+0 days 01:31:25.230000,BOT,77,93.246,22.0,2.0,,,False,HARD,13.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,4.329,4.869,7.839,9.178,3.754,4.195,94.462
+0 days 01:32:56.781000,BOT,77,91.551,23.0,2.0,,,False,HARD,14.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.634,2.962,6.144,7.194,2.11,2.359,92.825
+0 days 01:34:29.901000,BOT,77,93.12,24.0,2.0,,,False,HARD,15.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,4.203,4.727,7.713,9.031,3.728,4.17,94.452
+0 days 01:36:02.471000,BOT,77,92.57,25.0,2.0,,,False,HARD,16.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.653,4.108,7.163,8.387,3.05,3.407,93.959
+0 days 01:37:35.815000,BOT,77,93.344,26.0,2.0,,,False,HARD,17.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,4.427,4.979,7.937,9.293,3.909,4.371,94.791
+0 days 01:39:07.945000,BOT,77,92.13,27.0,2.0,,,False,HARD,18.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.213,3.613,6.723,7.872,2.702,3.021,93.635
+0 days 01:40:39.968000,BOT,77,92.023,28.0,2.0,,,False,HARD,19.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.106,3.493,6.616,7.746,2.685,3.005,93.586
+0 days 01:42:13.116000,BOT,77,93.148,29.0,2.0,,,False,HARD,20.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,4.231,4.758,7.741,9.064,3.868,4.332,94.769
+0 days 01:43:50.931000,BOT,77,97.815,30.0,2.0,,0 days 01:43:46.875000,False,HARD,21.0,True,Cadillac,1,20.0,False,22,Qatar Grand Prix,True,C1,False,8.898,10.007,12.408,14.528,8.532,9.556,99.494
+0 days 01:45:45.897000,BOT,77,114.966,31.0,3.0,0 days 01:44:15.682000,,False,HARD,1.0,True,Cadillac,1,20.0,False,22,Qatar Grand Prix,True,C1,False,26.049,29.296,29.559,34.61,26.02,29.254,116.703
+0 days 01:47:16.958000,BOT,77,91.061,32.0,3.0,,,False,HARD,2.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,2.144,2.411,5.654,6.62,2.142,2.409,92.856
+0 days 01:48:49.364000,BOT,77,92.406,33.0,3.0,,,False,HARD,3.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,3.489,3.924,6.999,8.195,3.798,4.286,94.259
+0 days 01:50:19.936000,BOT,77,90.572,34.0,3.0,,,False,HARD,4.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,1.655,1.861,5.165,6.048,1.861,2.098,92.483
+0 days 01:51:52.467000,BOT,77,92.531,35.0,3.0,,,False,HARD,5.0,True,Cadillac,1,20.0,True,22,Qatar Grand Prix,True,C1,True,3.614,4.064,7.124,8.341,4.295,4.868,94.499
+0 days 01:53:25.833000,BOT,77,93.366,36.0,3.0,,,False,HARD,6.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,4.449,5.004,7.959,9.319,5.074,5.747,95.392
+0 days 01:54:58.768000,BOT,77,92.935,37.0,3.0,,,False,HARD,7.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,4.018,4.519,7.528,8.814,4.49,5.077,95.019
+0 days 01:56:32.415000,BOT,77,93.647,38.0,3.0,,,False,HARD,8.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,4.73,5.32,8.24,9.648,5.194,5.872,95.789
+0 days 01:58:03.510000,BOT,77,91.095,39.0,3.0,,,False,HARD,9.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.178,2.449,5.688,6.66,3.149,3.581,93.295
+0 days 01:59:42.725000,BOT,77,99.215,40.0,3.0,,,False,HARD,10.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,10.298,11.582,13.808,16.167,11.207,12.734,101.473
+0 days 02:01:17.687000,BOT,77,94.962,41.0,3.0,,,False,HARD,11.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,6.045,6.798,9.555,11.188,7.011,7.971,97.278
+0 days 02:02:49.034000,BOT,77,91.347,42.0,3.0,,,False,HARD,12.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.43,2.733,5.94,6.955,3.011,3.409,93.721
+0 days 02:04:19.766000,BOT,77,90.732,43.0,3.0,,,False,HARD,13.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,1.815,2.041,5.325,6.235,2.728,3.1,93.164
+0 days 02:05:50.433000,BOT,77,90.667,44.0,3.0,,,False,HARD,14.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,1.75,1.968,5.26,6.159,2.573,2.921,93.156
+0 days 02:07:21.184000,BOT,77,90.751,45.0,3.0,,,False,HARD,15.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,1.834,2.063,5.344,6.257,2.838,3.228,93.298
+0 days 02:09:00.202000,BOT,77,99.018,46.0,3.0,,,False,HARD,16.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,10.101,11.36,13.611,15.937,11.269,12.842,101.623
+0 days 02:10:32.354000,BOT,77,92.152,47.0,3.0,,,False,HARD,17.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.235,3.638,6.745,7.897,3.9,4.419,94.815
+0 days 02:12:03.477000,BOT,77,91.123,48.0,3.0,,,False,HARD,18.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.206,2.481,5.716,6.693,3.53,4.03,93.844
+0 days 02:13:34.514000,BOT,77,91.037,49.0,3.0,,,False,HARD,19.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.12,2.384,5.63,6.592,2.985,3.39,93.816
+0 days 02:15:05.939000,BOT,77,91.425,50.0,3.0,,,False,HARD,20.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.508,2.821,6.018,7.046,3.266,3.705,94.262
+0 days 02:16:36.907000,BOT,77,90.968,51.0,3.0,,,False,HARD,21.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.051,2.307,5.561,6.511,2.959,3.362,93.863
+0 days 02:18:09.729000,BOT,77,92.822,52.0,3.0,,,False,HARD,22.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.905,4.392,7.415,8.682,4.987,5.678,95.775
+0 days 02:19:41.405000,BOT,77,91.676,53.0,3.0,,,False,HARD,23.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,2.759,3.103,6.269,7.34,3.615,4.105,94.687
+0 days 02:21:13.963000,BOT,77,92.558,54.0,3.0,,,False,HARD,24.0,True,Cadillac,1,19.0,True,22,Qatar Grand Prix,True,C1,True,3.641,4.095,7.151,8.373,4.539,5.157,95.626
+0 days 00:58:38.722000,ALO,14,99.289,1.0,1.0,,,False,MEDIUM,1.0,True,Aston Martin,1,18.0,False,22,Qatar Grand Prix,True,C2,False,10.372,11.665,13.882,16.254,2.771,2.871,99.289
+0 days 01:00:10.856000,ALO,14,92.134,2.0,1.0,,,True,MEDIUM,2.0,True,Aston Martin,1,18.0,True,22,Qatar Grand Prix,True,C2,True,3.217,3.618,6.727,7.876,1.146,1.26,92.192
+0 days 01:01:41.907000,ALO,14,91.051,3.0,1.0,,,True,MEDIUM,3.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.134,2.4,5.644,6.608,0.591,0.653,91.167
+0 days 01:03:12.785000,ALO,14,90.878,4.0,1.0,,,True,MEDIUM,4.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,1.961,2.205,5.471,6.406,0.574,0.636,91.052
+0 days 01:04:44.125000,ALO,14,91.34,5.0,1.0,,,False,MEDIUM,5.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.423,2.725,5.933,6.947,0.931,1.03,91.572
+0 days 01:06:15.480000,ALO,14,91.355,6.0,1.0,,,False,MEDIUM,6.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.438,2.742,5.948,6.964,0.763,0.842,91.644
+0 days 01:07:47.057000,ALO,14,91.577,7.0,1.0,,,False,MEDIUM,7.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.66,2.992,6.17,7.224,1.091,1.206,91.924
+0 days 01:09:18.355000,ALO,14,91.298,8.0,1.0,,,False,MEDIUM,8.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.381,2.678,5.891,6.898,0.741,0.818,91.703
+0 days 01:10:49.826000,ALO,14,91.471,9.0,1.0,,,False,MEDIUM,9.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.554,2.872,6.064,7.1,0.992,1.096,91.934
+0 days 01:12:21.153000,ALO,14,91.327,10.0,1.0,,,False,MEDIUM,10.0,True,Aston Martin,1,15.0,True,22,Qatar Grand Prix,True,C2,True,2.41,2.71,5.92,6.932,1.059,1.173,91.848
+0 days 01:14:03.358000,ALO,14,102.205,11.0,1.0,,,False,MEDIUM,11.0,True,Aston Martin,167,13.0,False,22,Qatar Grand Prix,True,C2,False,13.288,14.944,16.798,19.668,0.607,0.597,102.784
+0 days 01:15:34.039000,ALO,14,90.681,12.0,1.0,,,True,MEDIUM,12.0,True,Aston Martin,1,12.0,True,22,Qatar Grand Prix,True,C2,True,1.764,1.984,5.274,6.175,0.109,0.12,91.318
+0 days 01:17:04.712000,ALO,14,90.673,13.0,1.0,,,True,MEDIUM,13.0,True,Aston Martin,1,12.0,True,22,Qatar Grand Prix,True,C2,True,1.756,1.975,5.266,6.166,1.063,1.186,91.368
+0 days 01:18:35.432000,ALO,14,90.72,14.0,1.0,,,False,MEDIUM,14.0,True,Aston Martin,1,11.0,True,22,Qatar Grand Prix,True,C2,True,1.803,2.028,5.313,6.221,1.027,1.145,91.473
+0 days 01:20:06.253000,ALO,14,90.821,15.0,1.0,,,False,MEDIUM,15.0,True,Aston Martin,1,10.0,True,22,Qatar Grand Prix,True,C2,True,1.904,2.141,5.414,6.339,1.077,1.2,91.632
+0 days 01:21:37.297000,ALO,14,91.044,16.0,1.0,,,False,MEDIUM,16.0,True,Aston Martin,1,9.0,True,22,Qatar Grand Prix,True,C2,True,2.127,2.392,5.637,6.6,0.587,0.649,91.912
+0 days 01:23:08.957000,ALO,14,91.66,17.0,1.0,,,False,MEDIUM,17.0,True,Aston Martin,1,9.0,True,22,Qatar Grand Prix,True,C2,True,2.743,3.085,6.253,7.321,2.12,2.368,92.586
+0 days 01:24:44.697000,ALO,14,95.74,18.0,1.0,,0 days 01:24:40.683000,False,MEDIUM,18.0,True,Aston Martin,1,12.0,False,22,Qatar Grand Prix,True,C2,False,6.823,7.673,10.333,12.099,6.398,7.161,96.724
+0 days 01:26:37.164000,ALO,14,112.467,19.0,2.0,0 days 01:25:09.258000,,False,MEDIUM,1.0,True,Aston Martin,1,18.0,False,22,Qatar Grand Prix,True,C2,False,23.55,26.485,27.06,31.684,22.969,25.664,113.509
+0 days 01:28:06.473000,ALO,14,89.309,20.0,2.0,,,True,MEDIUM,2.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,0.392,0.441,3.902,4.569,-0.173,-0.193,90.409
+0 days 01:29:36.191000,ALO,14,89.718,21.0,2.0,,,False,MEDIUM,3.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,0.801,0.901,4.311,5.048,0.348,0.389,90.876
+0 days 01:31:05.841000,ALO,14,89.65,22.0,2.0,,,False,MEDIUM,4.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,0.733,0.824,4.243,4.968,0.158,0.177,90.866
+0 days 01:32:35.559000,ALO,14,89.718,23.0,2.0,,,False,MEDIUM,5.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,0.801,0.901,4.311,5.048,0.277,0.31,90.992
+0 days 01:34:05.270000,ALO,14,89.711,24.0,2.0,,,False,MEDIUM,6.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,0.794,0.893,4.304,5.039,0.319,0.357,91.043
+0 days 01:35:35.050000,ALO,14,89.78,25.0,2.0,,,False,MEDIUM,7.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,0.863,0.971,4.373,5.12,0.26,0.29,91.169
+0 days 01:37:04.776000,ALO,14,89.726,26.0,2.0,,,False,MEDIUM,8.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,0.809,0.91,4.319,5.057,0.291,0.325,91.173
+0 days 01:38:34.572000,ALO,14,89.796,27.0,2.0,,,False,MEDIUM,9.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,0.879,0.989,4.389,5.139,0.368,0.412,91.301
+0 days 01:40:04.947000,ALO,14,90.375,28.0,2.0,,,False,MEDIUM,10.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,1.458,1.64,4.968,5.817,1.037,1.161,91.938
+0 days 01:41:36.754000,ALO,14,91.807,29.0,2.0,,,False,MEDIUM,11.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.89,3.25,6.4,7.494,2.527,2.83,93.428
+0 days 01:43:07.550000,ALO,14,90.796,30.0,2.0,,,False,MEDIUM,12.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,1.879,2.113,5.389,6.31,1.513,1.695,92.475
+0 days 01:44:38.942000,ALO,14,91.392,31.0,2.0,,,False,MEDIUM,13.0,True,Aston Martin,1,17.0,True,22,Qatar Grand Prix,True,C2,True,2.475,2.783,5.985,7.008,2.446,2.75,93.129
+0 days 01:46:09.685000,ALO,14,90.743,32.0,2.0,,,False,MEDIUM,14.0,True,Aston Martin,1,16.0,True,22,Qatar Grand Prix,True,C2,True,1.826,2.054,5.336,6.248,1.824,2.051,92.538
+0 days 01:47:39.819000,ALO,14,90.134,33.0,2.0,,,False,MEDIUM,15.0,True,Aston Martin,1,16.0,True,22,Qatar Grand Prix,True,C2,True,1.217,1.369,4.727,5.535,1.526,1.722,91.987
+0 days 01:49:09.949000,ALO,14,90.13,34.0,2.0,,,False,MEDIUM,16.0,True,Aston Martin,1,16.0,True,22,Qatar Grand Prix,True,C2,True,1.213,1.364,4.723,5.53,1.419,1.6,92.041
+0 days 01:50:45.689000,ALO,14,,35.0,2.0,,0 days 01:50:45.720000,False,MEDIUM,17.0,True,Aston Martin,1,16.0,False,22,Qatar Grand Prix,True,C2,False,,,,,,,
+0 days 00:58:39.818000,STR,18,100.385,1.0,1.0,,,False,MEDIUM,1.0,True,Aston Martin,1,20.0,False,22,Qatar Grand Prix,True,C2,False,11.468,12.897,14.978,17.537,3.867,4.007,100.385
+0 days 01:00:12.046000,STR,18,92.228,2.0,1.0,,,True,MEDIUM,2.0,True,Aston Martin,1,20.0,True,22,Qatar Grand Prix,True,C2,True,3.311,3.724,6.821,7.986,1.24,1.363,92.286
+0 days 01:01:44.240000,STR,18,92.194,3.0,1.0,,,True,MEDIUM,3.0,True,Aston Martin,1,20.0,True,22,Qatar Grand Prix,True,C2,True,3.277,3.685,6.787,7.947,1.734,1.917,92.31
+0 days 01:03:15.910000,STR,18,91.67,4.0,1.0,,,True,MEDIUM,4.0,True,Aston Martin,1,20.0,True,22,Qatar Grand Prix,True,C2,True,2.753,3.096,6.263,7.333,1.366,1.513,91.844
+0 days 01:04:48.132000,STR,18,92.222,5.0,1.0,,,False,MEDIUM,5.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,3.305,3.717,6.815,7.979,1.813,2.005,92.454
+0 days 01:06:20.065000,STR,18,91.933,6.0,1.0,,,False,MEDIUM,6.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,3.016,3.392,6.526,7.641,1.341,1.48,92.222
+0 days 01:07:52.315000,STR,18,92.25,7.0,1.0,,,False,MEDIUM,7.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,3.333,3.748,6.843,8.012,1.764,1.949,92.597
+0 days 01:09:29.196000,STR,18,96.881,8.0,1.0,,0 days 01:09:25.167000,False,MEDIUM,8.0,True,Aston Martin,1,22.0,False,22,Qatar Grand Prix,True,C2,False,7.964,8.957,11.474,13.434,6.324,6.983,97.286
+0 days 01:11:31.915000,STR,18,122.719,9.0,2.0,0 days 01:10:03.707000,,False,MEDIUM,1.0,True,Aston Martin,1,22.0,False,22,Qatar Grand Prix,True,C2,False,33.802,38.015,37.312,43.687,32.24,35.633,123.182
+0 days 01:13:05.725000,STR,18,93.81,10.0,2.0,,,False,MEDIUM,2.0,True,Aston Martin,16,22.0,False,22,Qatar Grand Prix,True,C2,False,4.893,5.503,8.403,9.839,3.542,3.924,94.331
+0 days 01:14:43.687000,STR,18,97.962,11.0,2.0,,,False,MEDIUM,3.0,True,Aston Martin,671,22.0,False,22,Qatar Grand Prix,True,C2,False,9.045,10.172,12.555,14.7,-3.636,-3.579,98.541
+0 days 01:16:13.901000,STR,18,90.214,12.0,2.0,,,True,MEDIUM,4.0,True,Aston Martin,1,22.0,True,22,Qatar Grand Prix,True,C2,True,1.297,1.459,4.807,5.628,-0.358,-0.395,90.851
+0 days 01:17:44.515000,STR,18,90.614,13.0,2.0,,,False,MEDIUM,5.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,1.697,1.909,5.207,6.097,1.004,1.12,91.309
+0 days 01:19:15.071000,STR,18,90.556,14.0,2.0,,,False,MEDIUM,6.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,1.639,1.843,5.149,6.029,0.863,0.962,91.309
+0 days 01:20:45.802000,STR,18,90.731,15.0,2.0,,,False,MEDIUM,7.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,1.814,2.04,5.324,6.234,0.987,1.1,91.542
+0 days 01:22:16.640000,STR,18,90.838,16.0,2.0,,,False,MEDIUM,8.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,1.921,2.16,5.431,6.359,0.381,0.421,91.706
+0 days 01:23:48.020000,STR,18,91.38,17.0,2.0,,,False,MEDIUM,9.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,2.463,2.77,5.973,6.994,1.84,2.055,92.306
+0 days 01:25:19.572000,STR,18,91.552,18.0,2.0,,,False,MEDIUM,10.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,2.635,2.963,6.145,7.195,2.21,2.474,92.536
+0 days 01:26:52.465000,STR,18,92.893,19.0,2.0,,,False,MEDIUM,11.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,3.976,4.472,7.486,8.765,3.395,3.793,93.935
+0 days 01:28:24.354000,STR,18,91.889,20.0,2.0,,,False,MEDIUM,12.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,2.972,3.342,6.482,7.59,2.407,2.69,92.989
+0 days 01:29:58.397000,STR,18,94.043,21.0,2.0,,,False,MEDIUM,13.0,True,Aston Martin,1,21.0,True,22,Qatar Grand Prix,True,C2,True,5.126,5.765,8.636,10.112,4.673,5.229,95.201
+0 days 01:31:33.938000,STR,18,95.541,22.0,2.0,,,False,MEDIUM,14.0,True,Aston Martin,1,20.0,False,22,Qatar Grand Prix,True,C2,False,6.624,7.45,10.134,11.866,6.049,6.759,96.757
+0 days 01:33:09.171000,STR,18,95.233,23.0,2.0,,,False,MEDIUM,15.0,True,Aston Martin,1,20.0,True,22,Qatar Grand Prix,True,C2,True,6.316,7.103,9.826,11.505,5.792,6.476,96.507
+0 days 01:34:48.571000,STR,18,99.4,24.0,2.0,,0 days 01:34:44.543000,False,MEDIUM,16.0,True,Aston Martin,1,21.0,False,22,Qatar Grand Prix,True,C2,False,10.483,11.79,13.993,16.384,10.008,11.196,100.732
+0 days 01:37:45.945000,STR,18,,25.0,3.0,0 days 01:36:03.618000,0 days 01:37:41.786000,False,HARD,1.0,True,Aston Martin,1,21.0,False,22,Qatar Grand Prix,True,C1,False,,,,,,,
+0 days 00:58:40.786000,LIN,41,101.353,1.0,1.0,,,False,MEDIUM,1.0,True,Racing Bulls,1,22.0,False,22,Qatar Grand Prix,True,C2,False,12.436,13.986,15.946,18.671,4.835,5.009,101.353
+0 days 01:00:13.165000,LIN,41,92.379,2.0,1.0,,,True,MEDIUM,2.0,True,Racing Bulls,1,22.0,True,22,Qatar Grand Prix,True,C2,True,3.462,3.894,6.972,8.163,1.391,1.529,92.437
+0 days 01:01:44.902000,LIN,41,91.737,3.0,1.0,,,True,MEDIUM,3.0,True,Racing Bulls,1,21.0,True,22,Qatar Grand Prix,True,C2,True,2.82,3.171,6.33,7.412,1.277,1.412,91.853
+0 days 01:03:16.146000,LIN,41,91.244,4.0,1.0,,,True,MEDIUM,4.0,True,Racing Bulls,1,21.0,True,22,Qatar Grand Prix,True,C2,True,2.327,2.617,5.837,6.834,0.94,1.041,91.418
+0 days 01:04:47.212000,LIN,41,91.066,5.0,1.0,,,True,MEDIUM,5.0,True,Racing Bulls,1,20.0,True,22,Qatar Grand Prix,True,C2,True,2.149,2.417,5.659,6.626,0.657,0.727,91.298
+0 days 01:06:17.773000,LIN,41,90.561,6.0,1.0,,,True,MEDIUM,6.0,True,Racing Bulls,1,19.0,True,22,Qatar Grand Prix,True,C2,True,1.644,1.849,5.154,6.035,-0.031,-0.034,90.85
+0 days 01:07:48.562000,LIN,41,90.789,7.0,1.0,,,False,MEDIUM,7.0,True,Racing Bulls,1,19.0,True,22,Qatar Grand Prix,True,C2,True,1.872,2.105,5.382,6.302,0.303,0.335,91.136
+0 days 01:09:19.862000,LIN,41,91.3,8.0,1.0,,,False,MEDIUM,8.0,True,Racing Bulls,1,19.0,True,22,Qatar Grand Prix,True,C2,True,2.383,2.68,5.893,6.9,0.743,0.82,91.705
+0 days 01:10:51.230000,LIN,41,91.368,9.0,1.0,,,False,MEDIUM,9.0,True,Racing Bulls,1,18.0,True,22,Qatar Grand Prix,True,C2,True,2.451,2.757,5.961,6.98,0.889,0.983,91.831
+0 days 01:12:22.514000,LIN,41,91.284,10.0,1.0,,,False,MEDIUM,10.0,True,Racing Bulls,1,16.0,True,22,Qatar Grand Prix,True,C2,True,2.367,2.662,5.877,6.881,1.016,1.126,91.805
+0 days 01:14:04.112000,LIN,41,101.598,11.0,1.0,,,False,MEDIUM,11.0,True,Racing Bulls,167,14.0,False,22,Qatar Grand Prix,True,C2,False,12.681,14.262,16.191,18.957,0.0,0.0,102.177
+0 days 01:15:47.182000,LIN,41,103.07,12.0,1.0,,0 days 01:15:43.177000,False,MEDIUM,12.0,True,Racing Bulls,1,17.0,False,22,Qatar Grand Prix,True,C2,False,14.153,15.917,17.663,20.681,12.498,13.799,103.707
